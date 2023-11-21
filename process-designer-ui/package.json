@@ -1,0 +1,56 @@
+{
+  "name": "process-designer-ui",
+  "version": "0.1.1",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve --open",
+    "build": "vue-cli-service build --mode production",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.1.0",
+    "@highlightjs/vue-plugin": "^2.1.0",
+    "axios": "^1.4.0",
+    "core-js": "^3.8.3",
+    "element-plus": "^2.3.4",
+    "highlightjs-vue": "^1.0.0",
+    "lucide-vue-next": "^0.216.0",
+    "nrm": "^1.2.5",
+    "selection-update": "^0.1.2",
+    "vue": "^3.2.13",
+    "vue-resource": "^1.5.3",
+    "vue-router": "^4.2.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.12.16",
+    "@bpmn-io/properties-panel": "/Users/itcast_web/Desktop/hiss/properties-panel",
+    "@vue/cli-plugin-babel": "~5.0.0",
+    "@vue/cli-service": "~5.0.0",
+    "bpmn-js": "^13.0.5",
+    "bpmn-js-properties-panel": "^1.22.1",
+    "sass-loader": "^13.2.2",
+    "vue-bpmn": "^0.3.0"
+  },
+  "eslintConfig": {
+    "root": true,
+    "env": {
+      "node": true
+    },
+    "extends": [
+      "plugin:vue/vue3-essential",
+      "eslint:recommended"
+    ],
+    "parserOptions": {
+      "parser": "@babel/eslint-parser"
+    },
+    "rules": {
+      "no-unused-vars": "off"
+    }
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ]
+}

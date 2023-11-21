@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 28" class="design-iconfont">
+  <g stroke="#262626" stroke-width="1.5" stroke-linejoin="round" fill="none" fill-rule="evenodd">
+    <path fill="#E3E3E3" d="M14 2.5L23.9592921 8.25 23.9592921 19.75 14 25.5 4.04070786 19.75 4.04070786 8.25z" transform="translate(.300915)"/>
+    <path stroke-linecap="round" d="M14 14.0114844L8.76513115 11.1145834" transform="translate(.300915)"/>
+    <path stroke-linecap="round" transform="matrix(-1 0 0 1 33.535783 0)" d="M19.2348688 14.0114844L14 11.1145834"/>
+    <path stroke-linecap="round" d="M14 14.0114844L14 20.1547594" transform="translate(.300915)"/>
+  </g>
+</svg>

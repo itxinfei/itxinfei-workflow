@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63 (92445) - https://sketch.com -->
+    <title>icon_ry_nor@2x</title>
+    <desc>Created with Sketch.</desc>
+    <g id="icon_ry_nor" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M6.63791464,8.59331058 L10.0558486,8.59331058 C11.7310794,8.59331058 13.0891222,9.95135343 13.0891222,11.6265842 C13.0891222,13.3018149 11.7310794,14.6598578 10.0558486,14.6598578 L6.63791464,14.6598578 L6.63791464,14.6598578 L6.63791464,8.59331058 Z" id="矩形" stroke="#262626" stroke-width="1.5" fill="#E3E3E3" stroke-linejoin="round"></path>
+        <line x1="6.63791464" y1="13.1169021" x2="6.63791464" y2="20.6766827" id="路径-13" stroke="#262626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></line>
+        <line x1="8.14862708" y1="14.9821008" x2="13.7416485" y2="20.6766827" id="路径-14" stroke="#262626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></line>
+        <path d="M22.7552074,8.10681456 C23.0238918,7.79156608 23.4972628,7.75381837 23.8125113,8.02250271 C24.0991008,8.26676119 24.1563509,8.68018227 23.962525,8.99018193 L23.8968232,9.0798066 L19.6890092,14.0168528 C19.4145191,14.3389132 18.9356024,14.3657516 18.6270412,14.0973679 L18.5473934,14.0168528 L14.3395795,9.0798066 C14.0708951,8.76455811 14.1086428,8.29118704 14.4238913,8.02250271 C14.7104808,7.77824422 15.1277502,7.78723535 15.4031154,8.02773962 L15.4811952,8.10681456 L19.118,12.373 L22.7552074,8.10681456 Z" id="路径-15" fill="#262626" fill-rule="nonzero"></path>
+        <line x1="19.1182013" y1="13.5303568" x2="19.1182013" y2="20.6766827" id="路径-16" stroke="#262626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></line>
+    </g>
+</svg>

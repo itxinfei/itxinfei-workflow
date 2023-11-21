@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63 (92445) - https://sketch.com -->
+    <title>icon_yhgl_nor@2x</title>
+    <desc>Created with Sketch.</desc>
+    <g id="icon_yhgl_nor" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <circle id="椭圆形" stroke="#262626" stroke-width="1.5" fill="#E3E3E3" stroke-linejoin="round" cx="14.5" cy="14.5" r="10.4563791"></circle>
+        <circle id="椭圆形备份" stroke="#262626" stroke-width="1.5" stroke-linejoin="round" cx="14.5" cy="12.8896484" r="4.28984243"></circle>
+        <path d="M14.514925,16.4294909 C17.8532927,16.4294909 20.8818749,18.1956613 22.5507123,21.0017497 L22.7031502,21.267845 L21.3896237,21.992171 C20.0186278,19.5059432 17.405665,17.9294909 14.514925,17.9294909 C11.7009486,17.9294909 9.15100009,19.4234618 7.7534171,21.7936981 L7.61298667,22.0419954 L6.29423947,21.3272186 C7.91641683,18.3343375 11.0480626,16.4294909 14.514925,16.4294909 Z" id="路径" fill="#262626" fill-rule="nonzero"></path>
+    </g>
+</svg>

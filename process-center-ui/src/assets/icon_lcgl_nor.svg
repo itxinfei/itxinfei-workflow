@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63 (92445) - https://sketch.com -->
+    <title>icon_lcgl_nor@2x</title>
+    <desc>Created with Sketch.</desc>
+    <g id="icon_lcgl_nor" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(3.500000, 4.000000)">
+            <circle id="椭圆形备份-2" stroke="#262626" stroke-width="1.5" fill="#E3E3E3" stroke-linejoin="round" cx="10.4195503" cy="3.4128893" r="3.4128893"></circle>
+            <circle id="椭圆形备份-3" stroke="#262626" stroke-width="1.5" fill="#E3E3E3" stroke-linejoin="round" cx="10.4195503" cy="17.5561998" r="2.25255807"></circle>
+            <circle id="椭圆形备份-4" stroke="#262626" stroke-width="1.5" fill="#E3E3E3" stroke-linejoin="round" cx="18.5865424" cy="17.5561998" r="2.25255807"></circle>
+            <circle id="椭圆形备份-5" stroke="#262626" stroke-width="1.5" fill="#E3E3E3" stroke-linejoin="round" cx="2.25255807" cy="17.5561998" r="2.25255807"></circle>
+            <path d="M18.5865424,9.78056508 C18.9662382,9.78056508 19.2800334,10.062719 19.3296958,10.4287945 L19.3365424,10.5305651 L19.3365424,15.3036418 L17.8365424,15.3036418 L17.836,11.28 L3.002,11.28 L3.00255807,15.3036418 L1.50255807,15.3036418 L1.50255807,10.5305651 C1.50255807,10.1508693 1.78471195,9.83707412 2.15078751,9.7874117 L2.25255807,9.78056508 L18.5865424,9.78056508 Z" id="路径-5" fill="#262626" fill-rule="nonzero"></path>
+            <polygon id="路径-6" fill="#262626" fill-rule="nonzero" points="11.1695503 6.56026204 11.1695503 15.658971 9.66955026 15.658971 9.66955026 6.56026204"></polygon>
+        </g>
+    </g>
+</svg>

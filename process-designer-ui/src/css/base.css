@@ -1,0 +1,218 @@
+/*html, body {*/
+/*    padding: 0px;*/
+/*    margin: 0px;*/
+/*    overflow: hidden;*/
+/*    height: 100%;*/
+/*    font-family: "阿里巴巴普惠体 Medium,微软雅黑,Avenir, Helvetica, Arial, sans-serif";*/
+/*    font-size: 14px;*/
+/*}*/
+
+.bjs-powered-by {
+    display: none;
+}
+
+#app {
+    height: 100%;
+}
+
+.hp-main-body {
+    padding: 0px;
+    margin: 0px;
+    height: 100%;
+}
+
+.hp-tab-area {
+    height: calc(100% - 2px)
+}
+
+.hp-tab-area .el-tabs__content {
+    height: calc(100% - 39px);
+    padding: 0px;
+}
+
+@keyframes hpDynamicActive {
+    to {
+        stroke-dashoffset: 100%;
+    }
+}
+
+.hp-highlight-active .djs-visual rect {
+    animation: hpDynamicActive 18S linear infinite;
+    animation-fill-mode: forwards;
+    stroke-dasharray: 4px, 4px;
+    /*-webkit-filter: drop-shadow(0 0 5px #afafaf);*/
+}
+
+/*.highlight-default .djs-visual rect{*/
+/*    -webkit-filter: drop-shadow(0 0 5px #afafaf);*/
+/*}*/
+.djs-shape {
+    -webkit-filter: drop-shadow(0 0 5px #afafaf);
+}
+
+.hp-highlight-complete {
+    -webkit-filter: drop-shadow(0 1px 3px #39c157);
+}
+
+.hp-highlight-cancel {
+    -webkit-filter: drop-shadow(0 1px 3px #ff0000);
+}
+
+.hp-highlight-pending {
+    -webkit-filter: drop-shadow(0 1px 3px #fb532f);
+}
+
+.hp-highlight-active {
+    -webkit-filter: drop-shadow(0 1px 10px #eda200);
+}
+
+@keyframes hpDynamicPending {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.3;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.hp-highlight-pending .djs-visual rect {
+    animation: hpDynamicPending 1s linear infinite;
+    /*-webkit-filter: drop-shadow(0 0 5px #afafaf);*/
+}
+
+/***********************  handler ************************************/
+.hp-handler-header {
+    border: none;
+    height: 70px;
+}
+
+.hp-handler-header .el-card {
+    border: none;
+}
+
+.hp-flow-title {
+    float: left;
+    font-weight: bold;
+    font-family: "阿里巴巴普惠体 Medium,微软雅黑";
+    font-size: 24px;
+    display: inline-block;
+    white-space: nowrap;
+    line-height: 30px;
+}
+
+.hp-flow-status-cancel {
+    float: right;
+    font-size: 12px;
+    padding: 0px 10px;
+    border-radius: 5px;
+    background-color: #ee6b30;
+    color: #fff;
+    margin-left: 15px;
+}
+
+.hp-flow-status-complate {
+    float: right;
+    font-size: 12px;
+    padding: 0px 10px;
+    border-radius: 5px;
+    background-color: #fe3b30;
+    color: #fff;
+    margin-left: 15px;
+}
+
+.hp-flow-status-active {
+    float: right;
+    font-size: 12px;
+    padding: 0px 10px;
+    border-radius: 5px;
+    background-color: #51ba83;
+    color: #fff;
+    margin-left: 15px;
+}
+
+.hp-flow-status-pre {
+    float: right;
+    font-size: 12px;
+    padding: 0px 10px;
+    border-radius: 5px;
+    background-color: #ff943e;
+    color: #fff;
+    margin-left: 15px;
+}
+
+.hp-flow-info {
+    float: right;
+    margin-right: 23px;
+    font-size: 12px;
+    color: #666666;
+    line-height: 39px;
+}
+
+.hp-flow-info span {
+    margin-left: 30px;
+}
+
+.hp-flow-button {
+    float: right;
+    /*left: 0;*/
+    /*margin: 0 auto;*/
+    /*position: fixed;*/
+    /*bottom: 10px;*/
+    /*z-index: 999;*/
+    /*width: 100%;*/
+}
+
+.hp-pane-body {
+    height: calc(100% - 2px);
+    padding: 0px;
+    margin: 0px;
+}
+
+.hp-comment-card {
+    width: 29%;
+    height: 100%;
+    float: right;
+    border: none;
+    border-left: 1px solid #dcdfe6;
+    overflow-y: auto;
+}
+
+.hp-comment-card .hp-comment-item {
+    --el-card-padding: 0px 20px;
+    width: 90%;
+    border: none;
+}
+
+.hp-form-card {
+    width: 70%;
+    height: 100%;
+    float: left;
+    border: none;
+    overflow-y: auto;
+}
+
+.hp-handler-body {
+    height: inherit;
+}
+
+.hp-tip-table {
+    font-size: 10px;
+}
+
+.hp-tab-area .el-icon {
+    display: block;
+    font-size: 18px;
+    float: left;
+    margin: 2px 5px 0px;
+}
+
+.hiss-handler-button {
+    /*color: #ffffff;*/
+    /*border: none;*/
+    /*background: #00b799;*/
+    /*background: linear-gradient(to right, #fa6c9f 0, #ffe140 80%, #ffe140 100%);*/
+    /*-webkit-filter: drop-shadow(0 1px 3px #666666);*/
+}

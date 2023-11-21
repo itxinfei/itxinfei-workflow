@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63 (92445) - https://sketch.com -->
+    <title>icon_yl_nor@2x</title>
+    <desc>Created with Sketch.</desc>
+    <g id="icon_yl_nor" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <circle id="椭圆形" stroke="#262626" stroke-width="1.5" fill="#E3E3E3" cx="15.7301125" cy="6.59810644" r="2.68270225"></circle>
+        <path d="M15.7301125,9.28070102 L15.7301125,22.927353 L4.81286933,22.927353 C4.2111169,19.1849165 4.90744585,16.0671918 6.90185617,13.5741789 C8.89626648,11.081166 11.8390186,9.65000671 15.7301125,9.28070102 Z" id="矩形" stroke="#262626" stroke-width="1.5" fill="#E3E3E3"></path>
+        <path d="M22.7287598,23.3195917 L22.7287598,16.6325684 C22.7287598,15.6558226 21.9369509,14.8640137 20.9602051,14.8640137 C19.9834593,14.8640137 19.1916504,15.6558226 19.1916504,16.6325684 L19.1916504,17.106207 L19.1916504,17.106207" id="路径-12" stroke="#262626" stroke-width="1.5" stroke-linecap="round"></path>
+        <line x1="15.6113941" y1="9.44738302" x2="20.3739574" y2="14.7503709" id="路径-8" stroke="#262626" stroke-width="1.5" fill="#E3E3E3" stroke-linecap="round"></line>
+    </g>
+</svg>

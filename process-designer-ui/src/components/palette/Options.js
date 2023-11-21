@@ -1,0 +1,20 @@
+export const DISABLE_REPLACE_ELEMENTS = [
+    'replace-with-rule-task',
+    'replace-with-task',
+    'replace-with-escalation-boundary',
+    'replace-with-non-interrupting-escalation-boundary',
+    'replace-with-non-interrupting-conditional-boundary',
+    'replace-with-conditional-boundary',
+    'replace-with-escalation-intermediate-throw',
+    'replace-with-conditional-intermediate-catch',
+    'replace-with-link-intermediate-throw',
+    'replace-with-link-intermediate-catch',
+    'replace-with-event-based-gateway',
+    'replace-with-complex-gateway',
+    'replace-with-conditional-start',
+    'replace-with-compensation-boundary',
+    'replace-with-compensation-end',
+    'replace-with-escalation-end',
+    'replace-with-terminate-end',
+    'replace-with-compensation-intermediate-throw'
+];

@@ -1,0 +1,63 @@
+{
+  "baseFromData": {
+    "icon": "chart-bubble", // 基础配置的图标
+    "color": "var(--color-main)", // 基础配置的颜色
+    "formTitle": "", // 表单名称
+    "groupId": "", // 分组的选项Id
+    "formDescribe": "" // 表单的描述
+  },
+  // 表单的配置项 对应的是一个数组  内部可以是控件的json  也可以是 分页的数组
+  "formData": [
+    {
+      "page": 1, // 预留的一个分页 分布表单 用的
+      "type": 1, // 1 正常控件，2 引用控件  属于预留字段
+      "id": "", // 引用控件的Id 非必填的 如果是 正常控件的话 应该是没有的
+      "data": [
+        {
+          "type": "input", // 控件的类型
+          "lab": "单行输入框", // 控件的名称
+          "icon": "icondanhangshuru", // 图标
+          // 控件的配置数据 根据不同额控件类型 对应不同的控件数据 这部分后面逐步添加  输入框的属性
+          "data": {
+            "title": "单行输入框", // 标题
+            "placeholder": "", // 提示语
+            "isMust": false, // 是否开启
+            "width": "80px",
+            "isDynamic": false // 是否是动态 前端动态添加多个输入框
+          }
+        },
+        {
+          "type": "childForm",
+          "lab": "子表单",
+          "icon": "icondanhangshuru", // 图标
+          "data": {
+            "title": "单行输入框", // 标题
+            "placeholder": "", // 提示语
+            "isMust": false, // 是否开启
+            "width": "80px",
+            "isDynamic": false, // 是否是动态 前端动态添加多个输入框
+            "formData": {} // 控件列表
+          }
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "type": "", // 1 正常控件，2 引用控件  属于预留字段
+      "data": [
+        {
+          "type": "input", // 控件的类型
+          "lab": "单行输入框", // 控件的名称
+          "icon": "icondanhangshuru", // 图标
+          // 控件的配置数据 根据不同额控件类型 对应不同的控件数据 这部分后面逐步添加
+          "data": {
+            "title": "单行输入框", // 标题
+            "placeholder": "", // 提示语
+            "isMust": false, // 是否开启
+            "width": "80px"
+          }
+        }
+      ]
+    }
+  ]
+}
