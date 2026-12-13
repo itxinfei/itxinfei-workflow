@@ -1,17 +1,16 @@
 
-<div align="center"><img src="README.assets/hiss_logo.png" /> </div>
+<div align="center"><img src="README.assets/心飞流程_logo.png" /> </div>
 
 <div align="center" style="font-size:24px"><b>基于Activit7+Lowcode低代码的课程与开源项目</b></div>
 
 <div align="center">
 
   <div style="display: flex; align-items: center;">
-    如果觉得 Hiss 流程中心 对您有帮助的话，请帮忙在右上角点个⭐ Star 和 Fork，您的支持是 Hiss 流程中心 变得更好最大的动力，请多多支持！
+    如果觉得 心飞流程 流程中心 对您有帮助的话，请帮忙在右上角点个⭐ Star 和 Fork，您的支持是 心飞流程 流程中心 变得更好最大的动力，请多多支持！
   </div>
 </div>
 
-官网介绍：[PPT](https://hiss-ppt.itheima.net/)
-官网系统：[Hiss Center](https://localhost:8081/)
+官网系统：[心飞流程 Center](https://localhost:8081/)
 
 
 
