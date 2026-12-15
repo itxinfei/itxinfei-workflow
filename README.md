@@ -239,6 +239,34 @@
 # 前端：cd process-center-ui && npm install && npm run dev
 ```
 
+## 界面截图
+
+> 以下为仓库自带在线演示站（`docs/demo/`，静态演示数据，不对接真实后端）的真实运行截图，2026-12-15 用 Chrome 实拍，未做修饰。
+
+<div align="center">
+<img src="docs/screenshots/demo-admin-01.png" alt="运营后台 · 流程概览" width="100%">
+</div>
+
+<p align="center"><sub>运营后台 · 流程概览</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/demo-admin-02.png" alt="运营后台 · 实例列表" width="100%">
+</div>
+
+<p align="center"><sub>运营后台 · 实例列表</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/demo-design-01.png" alt="流程设计端 · 流程设计" width="100%">
+</div>
+
+<p align="center"><sub>流程设计端 · 流程设计</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/demo-design-02.png" alt="流程设计端 · 表单设计" width="100%">
+</div>
+
+<p align="center"><sub>流程设计端 · 表单设计</sub></p>
+
 ## 边界
 
 - 这是 Activiti7 + 低代码的课程与开源项目，官网链接为本地地址（`localhost:8081`），未部署在线演示站。
