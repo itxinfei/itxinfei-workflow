@@ -1,7 +1,22 @@
 
-<div align="center"><img src="README.assets/心飞流程_logo.png" /> </div>
+<div align="center"><img src="README.assets/hiss_logo.png" /> </div>
 
 <div align="center" style="font-size:24px"><b>基于Activit7+Lowcode低代码的课程与开源项目</b></div>
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-workflow/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-workflow/badge/star.svg?theme=gvp" alt="star" /></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-workflow/members"><img src="https://gitee.com/itxinfei/itxinfei-workflow/badge/fork.svg?theme=gvp" alt="fork" /></a>
+</p>
+
+定位：一套基于 Activiti7 流程引擎 + Lowcode 低代码的流程中心，覆盖流程图设计、表单设计、审批办理与流程状态图，可作为 OA / 审批系统的学习与二次开发底座。
+
+### 痛点与解法
+
+| 你关心的 | 这套怎么解 |
+|---|---|
+| 审批流程写死在代码里，改一次发一次版 | Activiti7 流程引擎，流程可视化设计，改流程不改代码 |
+| 开发人员和业务人员对流程的理解对不上 | 多模式流程图：开发版、业务横版、业务竖版 |
+| 表单每个页面重写一遍 | Lowcode 低代码表单设计器，拖拽生成 |
+| 加签、抄送、驳回等办理功能自己实现成本高 | 内置 22 个办理功能的开发范例 |
 
 <div align="center">
 
@@ -202,6 +217,30 @@
 - jdk： 11
 - mysql : 8.0+
 - redis: 5.6+
+
+## 关键数字
+
+以下来自「项目学习收获」与环境要求，是工程与课程内容统计，不是性能压测数据：
+
+- **36 种** BPMN 图例，**22 个** Activiti7 办理功能（加签 / 抄送 / 驳回等）
+- **9 项**学习收获，覆盖流程图、条件 / 网关 / 协同分支、表单、XML 解析
+- **3 种**流程图绘制模式：开发版、业务横版、业务竖版
+- 环境：**node 16+ / JDK 11 / MySQL 8.0+ / Redis 5.6+**
+
+## 启动命令
+
+工程为前后端分离（流程中心后端 + Lowcode 前端），按下述环境准备后启动：
+
+```bash
+# 环境：JDK 11 / MySQL 8.0+ / Redis 5.6+ / node 16+
+# 后端：启动 hiss-center 服务（Spring Boot）
+# 前端：cd process-center-ui && npm install && npm run dev
+```
+
+## 边界
+
+- 这是 Activiti7 + 低代码的课程与开源项目，官网链接为本地地址（`localhost:8081`），未部署在线演示站。
+- README 中的演示图为课程设计器界面截图，非生产系统；未做生产级压测与安全审计。
 
 ## License
 
