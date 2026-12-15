@@ -1,0 +1,38 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.jpg
+  Cache-Control: public, max-age=604800
+/*.jpeg
+  Cache-Control: public, max-age=604800
+/*.png
+  Cache-Control: public, max-age=604800
+/*.gif
+  Cache-Control: public, max-age=604800
+/*.svg
+  Cache-Control: public, max-age=604800
+
+/demo/*.js
+  Cache-Control: public, max-age=31536000, immutable
+/demo/*.css
+  Cache-Control: public, max-age=31536000, immutable
+/demo/*.jpg
+  Cache-Control: public, max-age=31536000, immutable
+/demo/*.png
+  Cache-Control: public, max-age=31536000, immutable
+
+/demo/assets/gate/*.js
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+/demo/assets/gate/*.jpg
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/itxinfei-workflow/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
