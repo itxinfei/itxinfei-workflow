@@ -7,6 +7,8 @@
   <a href="https://gitee.com/itxinfei/itxinfei-workflow/members"><img src="https://gitee.com/itxinfei/itxinfei-workflow/badge/fork.svg?theme=gvp" alt="fork" /></a>
 </p>
 
+> 官网：<https://itxinfei-workflow.pages.dev/> ｜ 演示：<https://itxinfei-workflow.pages.dev/demo/>（访问码 itxinfei） ｜ 仓库：<https://gitee.com/itxinfei/itxinfei-workflow> · <https://github.com/itxinfei/itxinfei-workflow>
+
 定位：一套基于 Activiti7 流程引擎 + Lowcode 低代码的流程中心，覆盖流程图设计、表单设计、审批办理与流程状态图，可作为 OA / 审批系统的学习与二次开发底座。
 
 ### 痛点与解法
