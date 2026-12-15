@@ -8,8 +8,6 @@ import cn.itcast.hiss.process.activiti.properties.ScaffoldProperties;
 import cn.itcast.hiss.process.activiti.service.UserTaskService;
 import com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor;
 import com.baomidou.mybatisplus.extension.plugins.inner.PaginationInnerInterceptor;
-import com.fasterxml.jackson.databind.ObjectMapper;
-import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
 import org.activiti.api.runtime.shared.identity.UserGroupManager;
 import org.activiti.api.runtime.shared.security.SecurityManager;
 import org.apache.ibatis.session.SqlSessionFactory;
@@ -35,13 +33,6 @@ import java.util.List;
 @EnableConfigurationProperties({MailServerInfoProperties.class, ScaffoldProperties.class})
 @ComponentScan("cn.itcast.hiss.process.activiti")
 public class ActivitiHandlerAutoConfiguration {
-
-    @Bean
-    public ObjectMapper objectMapper() {
-        ObjectMapper objectMapper = new ObjectMapper();
-        objectMapper.registerModule(new JavaTimeModule());
-        return objectMapper;
-    }
 
     @Bean
     public UserGroupManager userGroupManager() {

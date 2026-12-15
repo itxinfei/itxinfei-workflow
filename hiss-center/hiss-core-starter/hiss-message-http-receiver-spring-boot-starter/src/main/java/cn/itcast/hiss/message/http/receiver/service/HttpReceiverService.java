@@ -5,8 +5,8 @@ import cn.itcast.hiss.message.Message;
 import cn.itcast.hiss.message.MessageContext;
 import cn.itcast.hiss.message.sender.Sender;
 
-import javax.servlet.http.HttpServletRequest;
-import javax.servlet.http.HttpServletResponse;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
 
 /*
  * @author miukoo

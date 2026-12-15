@@ -6,7 +6,7 @@ import cn.hutool.core.util.StrUtil;
 import org.activiti.core.el.ActivitiElContext;
 import org.activiti.core.el.CustomFunctionProvider;
 
-import javax.el.FunctionMapper;
+import jakarta.el.FunctionMapper;
 import java.lang.reflect.Method;
 
 /*
