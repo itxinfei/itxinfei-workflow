@@ -263,6 +263,8 @@
 
 <div align="center">
 <img src="docs/screenshots/demo-design-02.png" alt="流程设计端 · 表单设计" width="100%">
+
+<p align="center"><sub>以上截图取自在线演示环境（全假数据，非生产实例）</sub></p>
 </div>
 
 <p align="center"><sub>流程设计端 · 表单设计</sub></p>
