@@ -18,6 +18,8 @@ import org.springframework.stereotype.Component;
 @Component
 public class Form_QueryAutoFillDataHandler implements CmdHandler<FormSubmitDataMessage> {
 
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(Form_QueryAutoFillDataHandler.class);
+
     @Autowired
     private HissFormModelService hissFormModelService;
 
@@ -26,7 +28,7 @@ public class Form_QueryAutoFillDataHandler implements CmdHandler<FormSubmitDataM
         try{
             hissFormModelService.queryAutoFillData((FormSubmitDataMessage)params,messageContext);
         }catch (Exception e){
-            e.printStackTrace();
+            log.error("查询自动填充数据失败", e);
             messageContext.addError("msg","服务器处理错误："+e.getMessage());
         }
     }

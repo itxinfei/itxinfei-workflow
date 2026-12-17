@@ -120,7 +120,7 @@ public class CmdExecuterImpl implements CmdExecuter, DisposableBean {
                     future.get(messageReceiverAsyncExecutorProperties.getExecutorTimeout(), TimeUnit.MILLISECONDS);
                 }
             } catch (Exception e) {
-                e.printStackTrace();
+                log.error("异步任务结果检查失败", e);
                 messageContext.addError("error" + count++, e);
             } finally {
                 messageContext.removeFuture(future);

@@ -21,6 +21,7 @@ import java.util.Map;
  **/
 @Service
 public class ClientUserServiceImpl implements ClientUserService {
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(ClientUserServiceImpl.class);
     @Autowired
     private HissServerApperanceTemplate hissServerApperanceTemplate;
 
@@ -75,7 +76,7 @@ public class ClientUserServiceImpl implements ClientUserService {
                 }
             }
         }catch (Exception e){
-            e.printStackTrace();
+            log.error("从客户端查询用户名失败, tenantId={}, userId={}", tenantId, userId, e);
         }
         return userId;
     }

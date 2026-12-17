@@ -64,16 +64,13 @@ public class JavaClassEventExecuter implements HissEventExecuter {
                 log.error("未来找到对应的执行类：{}",className);
             }
         } catch (BpmnException e) {
-            e.printStackTrace();
             messageContext.addError(HissProcessConstants.BPMN_ERROR,e.getErrorCode());
             messageContext.addError(EventOperationTypeEnum.EXECUTE_CLASS.name(),"执行Java Class/Bean【"+className+"】 时出错："+e.getMessage());
             log.error("抛出bpmn错误代码：{}",className);
         }  catch (ClassNotFoundException e) {
-            e.printStackTrace();
             messageContext.addError(EventOperationTypeEnum.EXECUTE_CLASS.name(),"未来找到对应的执行类："+className);
             log.error("未来找到对应的执行类：{}",className);
         } catch (Exception e) {
-            e.printStackTrace();
             messageContext.addError(EventOperationTypeEnum.EXECUTE_CLASS.name(),"执行Java Class/Bean【"+className+"】 时出错："+e.getMessage());
             log.error("执行Java Class/Bean【{}】 时出错：{}",className,e);
         }

@@ -31,6 +31,8 @@ import java.util.UUID;
 @Transactional
 public class ActivitiDesignerServiceImpl implements ActivitiDesignerService {
 
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(ActivitiDesignerServiceImpl.class);
+
     @Autowired
     RepositoryService repositoryService;
     @Autowired
@@ -82,7 +84,7 @@ public class ActivitiDesignerServiceImpl implements ActivitiDesignerService {
                 messageContext.addResultAndCount("modelId", model.getId());
             }
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error("保存业务模式流程失败", e);
             messageContext.addError("msg", e.getMessage());
         }
     }
@@ -102,7 +104,7 @@ public class ActivitiDesignerServiceImpl implements ActivitiDesignerService {
             ParseBusinessUtil.getXml(configJson, xml);
             messageContext.addResultAndCount("msg","验证成功");
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error("验证流程设计失败", e);
             messageContext.addError("msg",e.getMessage());
         }
     }

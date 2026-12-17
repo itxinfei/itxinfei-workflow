@@ -27,6 +27,8 @@ import java.util.List;
 @Component
 public class MySQLDatabaseDriver implements DatabaseDriver<Connection> {
 
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(MySQLDatabaseDriver.class);
+
     private static Connection connection = null;
     @Autowired
     DataSource dataSource;
@@ -40,7 +42,7 @@ public class MySQLDatabaseDriver implements DatabaseDriver<Connection> {
         try {
             return dataSource.getConnection();
         } catch (SQLException e) {
-            e.printStackTrace();
+            log.error("获取数据库连接失败", e);
             throw new RuntimeException("获取数据库连接失败!....");
         }
     }
@@ -75,7 +77,7 @@ public class MySQLDatabaseDriver implements DatabaseDriver<Connection> {
         try {
             connection = dataSource.getConnection();
         } catch (SQLException e) {
-            e.printStackTrace();
+            log.error("数据库重连失败", e);
         }
     }
 
@@ -86,7 +88,7 @@ public class MySQLDatabaseDriver implements DatabaseDriver<Connection> {
             Statement stmt = con.createStatement();
             boolean execute = stmt.execute(sql);
         } catch (SQLException e) {
-            e.printStackTrace();
+            log.error("执行SQL失败, sql={}", sql, e);
             throw new SqlException("sql执行异常");
         }
     }
@@ -99,7 +101,7 @@ public class MySQLDatabaseDriver implements DatabaseDriver<Connection> {
             ResultSet resultSet = stmt.executeQuery(sql);
             resultSet.getInt(0);
         } catch (SQLException e) {
-            e.printStackTrace();
+            log.error("统计数量SQL执行失败, sql={}", sql, e);
             throw new SqlException("sql执行异常");
         }
         return 0;
@@ -120,7 +122,7 @@ public class MySQLDatabaseDriver implements DatabaseDriver<Connection> {
                 return resultSet.getLong(1);
             }
         } catch (SQLException e) {
-            e.printStackTrace();
+            log.error("执行插入并返回ID失败, sql={}", sql, e);
         }
         return null;
     }
@@ -155,7 +157,7 @@ public class MySQLDatabaseDriver implements DatabaseDriver<Connection> {
                 return object;
             }
         } catch (SQLException | IllegalAccessException | InstantiationException e) {
-            e.printStackTrace();
+            log.error("查询单条数据失败, sql={}, clazz={}", sql, clazz, e);
         }
         return null;
     }
@@ -212,7 +214,7 @@ public class MySQLDatabaseDriver implements DatabaseDriver<Connection> {
             }
             return list;
         } catch (SQLException | IllegalAccessException | InstantiationException e) {
-            e.printStackTrace();
+            log.error("批量查询数据失败, sql={}, clazz={}", sql, clazz, e);
         }
         return null;
     }
@@ -244,7 +246,7 @@ public class MySQLDatabaseDriver implements DatabaseDriver<Connection> {
             con.commit();
             return count;
         }catch (Exception e){
-            e.printStackTrace();
+            log.error("批量执行SQL事务失败，已回滚", e);
             con.rollback();
             throw e;
         }finally {
@@ -313,7 +315,7 @@ public class MySQLDatabaseDriver implements DatabaseDriver<Connection> {
                 LocalDateTime localDateTime = (LocalDateTime) value;
                 return java.util.Date.from(localDateTime.atZone( ZoneId.systemDefault()).toInstant());
             }catch (Exception e){
-                e.printStackTrace();
+                log.error("LocalDateTime转Date失败", e);
             }
         }
         // 其他类型转换逻辑...

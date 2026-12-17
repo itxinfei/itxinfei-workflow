@@ -3,6 +3,8 @@
   "version": "0.1.1",
   "private": true,
   "scripts": {
+    "ui:check": "node scripts/ui-style.mjs",
+    "ui:baseline": "node scripts/ui-style.mjs --update-baseline",
     "serve": "vue-cli-service serve --open",
     "build": "vue-cli-service build --mode production",
     "lint": "vue-cli-service lint"
@@ -22,6 +24,11 @@
     "vue-router": "^4.2.0"
   },
   "devDependencies": {
+    "stylelint-declaration-strict-value": "^1.13.0",
+    "stylelint": "^16.26.1",
+    "postcss-html": "^2.0.1",
+    "postcss-less": "^9.0.0",
+    "postcss-scss": "^4.0.9",
     "@babel/core": "^7.12.16",
     "@bpmn-io/properties-panel": "/Users/itcast_web/Desktop/hiss/properties-panel",
     "@vue/cli-plugin-babel": "~5.0.0",

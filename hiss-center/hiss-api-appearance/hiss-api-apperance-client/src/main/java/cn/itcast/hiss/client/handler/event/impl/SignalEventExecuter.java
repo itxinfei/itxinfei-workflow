@@ -48,7 +48,6 @@ public class SignalEventExecuter implements HissEventExecuter, ApplicationContex
                 try{
                     complex.getSecond().onSignal(hissActivitiEvent);
                 }catch (Exception e){
-                    e.printStackTrace();
                     messageContext.addError(EventOperationTypeEnum.SIGNAL_EVENT_NOTICE.name(),"执行SIGNAL【"+signalName+"】 时出错："+e.getMessage());
                     log.error("执行SIGNAL【{}】 时出错：{}",signalName,e);
                 }

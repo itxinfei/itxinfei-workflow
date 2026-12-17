@@ -89,7 +89,7 @@ public class DefaultMessageSenderExecuterImpl implements MessageSenderExecuter, 
                     future.get(messageSenderAsyncExecutorProperties.getExecutorTimeout(), TimeUnit.MILLISECONDS);
                 }
             } catch (Exception e) {
-                e.printStackTrace();
+                log.error("异步消息结果检查失败", e);
                 messageContext.addError("error"+count++,e);
             }finally {
                 messageContext.removeFuture(future);
@@ -111,7 +111,7 @@ public class DefaultMessageSenderExecuterImpl implements MessageSenderExecuter, 
             log.debug("开始发送{}类型的消息",sender.typeName());
             sender.send(messageContext,message);
         }catch (Exception e){
-            e.printStackTrace();
+            log.error("发送消息失败, sender={}", sender.typeName(), e);
             messageContext.addError(sender.typeName(),e);
         }
     }
@@ -168,7 +168,7 @@ public class DefaultMessageSenderExecuterImpl implements MessageSenderExecuter, 
             if(!executorService.awaitTermination(messageSenderAsyncExecutorProperties.getCloseAwaitTime(), TimeUnit.SECONDS)) {
                 executorService.shutdownNow();
                 if(!executorService.awaitTermination(messageSenderAsyncExecutorProperties.getCloseAwaitTime(), TimeUnit.SECONDS)) {
-                    System.err.println("Thread pool did not terminate");
+                    log.error("线程池未在指定时间内终止");
                 }
             }
         } catch(InterruptedException ie) {

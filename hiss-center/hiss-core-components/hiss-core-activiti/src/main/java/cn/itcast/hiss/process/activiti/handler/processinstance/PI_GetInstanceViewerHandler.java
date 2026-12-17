@@ -547,7 +547,7 @@ public class PI_GetInstanceViewerHandler implements CmdHandler<ProcessViewerMode
                 List<IdentityLink> list = taskService.getIdentityLinksForTask(activeNodeInfo.getTaskId());
                 activeNodeInfo.setCandidateUser(list.stream().filter(item->item.getType().equals("candidate")).collect(Collectors.toMap(IdentityLink::getUserId, IdentityLink::getType, (oldValue, newValue) -> newValue)));
             }catch (Exception e){
-                e.printStackTrace();
+                log.error("获取任务候选人失败, taskId={}", activeNodeInfo.getTaskId(), e);
             }
         }
     }

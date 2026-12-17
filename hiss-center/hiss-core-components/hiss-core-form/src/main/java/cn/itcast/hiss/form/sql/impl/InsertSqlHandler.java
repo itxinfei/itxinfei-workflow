@@ -24,6 +24,7 @@ import java.util.List;
  */
 @Component
 public class InsertSqlHandler implements HissSqlExchangeHandler {
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(InsertSqlHandler.class);
 
     @Override
     public String exchangeSql(BasePojo... objects) {
@@ -70,7 +71,7 @@ public class InsertSqlHandler implements HissSqlExchangeHandler {
                             objectValues.add(formatValue(value));
                         }
                     } catch (IllegalAccessException e) {
-                        e.printStackTrace();
+                        log.error("反射读取字段值失败", e);
                     }
                 }
                 values.add("(" + String.join(",", objectValues) + ")");

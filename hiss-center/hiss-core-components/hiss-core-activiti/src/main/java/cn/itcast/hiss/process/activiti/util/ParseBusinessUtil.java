@@ -34,6 +34,7 @@ import java.util.*;
  * @version 1.0
  **/
 public class ParseBusinessUtil {
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(ParseBusinessUtil.class);
     public static final Map<String,String>  CONDITION_SYMBOL = new HashMap<>();
     static {
         CONDITION_SYMBOL.put("eq","==");
@@ -74,7 +75,7 @@ public class ParseBusinessUtil {
                 }
             }
         } catch (XMLStreamException e) {
-            e.printStackTrace();
+            log.error("解析BPMN XML获取首个开始节点失败", e);
         }
         return null;
     }

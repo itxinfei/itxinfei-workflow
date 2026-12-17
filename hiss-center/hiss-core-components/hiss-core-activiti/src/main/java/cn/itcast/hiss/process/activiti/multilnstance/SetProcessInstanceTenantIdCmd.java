@@ -29,6 +29,8 @@ import java.util.List;
  **/
 public class SetProcessInstanceTenantIdCmd implements Command<Void>, Serializable {
 
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(SetProcessInstanceTenantIdCmd.class);
+
     private static final long serialVersionUID = 1L;
 
     protected String processInstanceId;
@@ -48,7 +50,7 @@ public class SetProcessInstanceTenantIdCmd implements Command<Void>, Serializabl
         if (processInstanceId == null) {
             throw new ActivitiIllegalArgumentException("processInstanceId is null");
         }
-        System.out.println("===============更新内容："+processInstanceId+"\t: "+tenantId+"\t: "+name);
+        log.info("===============更新内容：{}\t: {}\t: {}",processInstanceId,tenantId,name);
 
         updateProcessTenantService.updateTanantAndName(processInstanceId,tenantId,name);
 

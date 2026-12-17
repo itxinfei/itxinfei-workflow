@@ -25,6 +25,8 @@ import java.util.concurrent.ConcurrentHashMap;
 @Component
 public class Form_SubmitFormHandler implements CmdHandler<FormSubmitDataMessage> {
 
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(Form_SubmitFormHandler.class);
+
     @Autowired
     private HissFormModelService hissFormModelService;
     @Autowired
@@ -41,7 +43,7 @@ public class Form_SubmitFormHandler implements CmdHandler<FormSubmitDataMessage>
                 hissProcessFormMapper.updateDataIdBy(palyload.getFormId(),dataId,palyload.getModelId());
             }
         }catch (Exception e){
-            e.printStackTrace();
+            log.error("提交表单数据失败", e);
             messageContext.addError("msg","服务器处理错误："+e.getMessage());
         }
     }

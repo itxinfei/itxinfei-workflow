@@ -88,7 +88,7 @@ public class SyncTcpMessageLock {
                         }
                     }
                 } catch (Exception e) {
-                    e.printStackTrace();
+                    log.error("同步TCP消息结果转换失败", e);
                 }
             }
             syncTcpMessageLock.notice();

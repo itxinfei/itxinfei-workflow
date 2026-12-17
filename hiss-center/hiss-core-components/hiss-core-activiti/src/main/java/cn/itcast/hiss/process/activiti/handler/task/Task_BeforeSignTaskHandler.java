@@ -31,6 +31,8 @@ import java.util.concurrent.ConcurrentHashMap;
 @Component
 public class Task_BeforeSignTaskHandler implements CmdHandler<AddExecutionTaskMessage> {
 
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(Task_BeforeSignTaskHandler.class);
+
     @Autowired
     private TaskService taskService;
     @Autowired
@@ -92,7 +94,7 @@ public class Task_BeforeSignTaskHandler implements CmdHandler<AddExecutionTaskMe
                 }
             });
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error("前加签失败", e);
             messageContext.setResult(new ConcurrentHashMap<>() {
                 {
                     put("msg", "加签失败");

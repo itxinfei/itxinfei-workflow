@@ -640,7 +640,7 @@ public class ActivitiServiceImpl implements ActivitiService {
             }
             messageContext.addResultAndCount("msg", operatorName + "成功");
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error("流程跳转操作失败", e);
             messageContext.addError("msg", operatorName + "失败");
         }
     }
@@ -783,7 +783,7 @@ public class ActivitiServiceImpl implements ActivitiService {
                 }
             });
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error("并行加签失败", e);
             messageContext.setResult(new ConcurrentHashMap<>() {
                 {
                     put("msg", "加签失败");
@@ -804,7 +804,7 @@ public class ActivitiServiceImpl implements ActivitiService {
             runtimeService.trigger(params.getPalyload().getExecutionId());
             messageContext.addResultAndCount("msg", "已触发");
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error("信号触发失败", e);
             messageContext.addError("msg", "信化触发失败");
         }
     }
@@ -1204,7 +1204,7 @@ public class ActivitiServiceImpl implements ActivitiService {
                     return;
                 }
             }catch (ActivitiException e){
-                e.printStackTrace();
+                log.error("流程模型发布失败", e);
                 messageContext.addError("msg", "发布出错："+e.getMessage());
                 return;
             }

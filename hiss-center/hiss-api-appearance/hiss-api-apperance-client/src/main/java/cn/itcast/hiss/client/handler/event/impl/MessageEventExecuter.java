@@ -48,7 +48,6 @@ public class MessageEventExecuter implements HissEventExecuter, ApplicationConte
                 try{
                     complex.getSecond().onMessage(hissActivitiEvent);
                 }catch (Exception e){
-                    e.printStackTrace();
                     messageContext.addError(EventOperationTypeEnum.MESSAGE_EVENT_NOTICE.name(),"执行MESSAGE【"+signalName+"】 时出错："+e.getMessage());
                     log.error("执行MESSAGE【{}】 时出错：{}",signalName,e);
                 }

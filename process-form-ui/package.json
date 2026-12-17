@@ -5,6 +5,8 @@
   "type": "module",
   "main": "./src/main.ts",
   "scripts": {
+    "ui:check": "node scripts/ui-style.mjs",
+    "ui:baseline": "node scripts/ui-style.mjs --update-baseline",
     "dev": "vite --open --mode mock",
     "dev:linux": "vite --mode release",
     "dev:pro": "vite --mode development",
@@ -43,6 +45,7 @@
     "vue-router": "~4.1.5"
   },
   "devDependencies": {
+    "stylelint-declaration-strict-value": "^1.10.11",
     "@commitlint/cli": "^17.0.3",
     "@commitlint/config-conventional": "^17.0.3",
     "@types/echarts": "^4.9.10",

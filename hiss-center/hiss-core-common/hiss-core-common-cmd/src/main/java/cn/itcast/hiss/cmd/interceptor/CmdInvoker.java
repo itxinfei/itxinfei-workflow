@@ -25,6 +25,7 @@ import java.util.Map;
 @Order(1000)
 public class CmdInvoker extends CmdInterceptor {
 
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(CmdInvoker.class);
 
     /**
      * 执行的方法
@@ -51,7 +52,7 @@ public class CmdInvoker extends CmdInterceptor {
                 flowHandler.invoke(message, messageContext);
             }
         }catch (Exception e){
-            e.printStackTrace();
+            log.error("消息处理类执行失败", e);
             messageContext.addError("msg","服务器内部错误，请稍后重试");
         }
     }

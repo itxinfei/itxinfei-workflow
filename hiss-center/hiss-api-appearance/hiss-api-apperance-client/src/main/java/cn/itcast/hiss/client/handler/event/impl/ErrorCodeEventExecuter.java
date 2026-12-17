@@ -48,7 +48,6 @@ public class ErrorCodeEventExecuter implements HissEventExecuter, ApplicationCon
                 try{
                     complex.getSecond().onErrorCode(hissActivitiEvent);
                 }catch (Exception e){
-                    e.printStackTrace();
                     messageContext.addError(EventOperationTypeEnum.ERROR_CODE_EVENT_NOTICE.name(),"执行ErrorCode【"+signalName+"】 时出错："+e.getMessage());
                     log.error("执行ErrorCode【{}】 时出错：{}",signalName,e);
                 }

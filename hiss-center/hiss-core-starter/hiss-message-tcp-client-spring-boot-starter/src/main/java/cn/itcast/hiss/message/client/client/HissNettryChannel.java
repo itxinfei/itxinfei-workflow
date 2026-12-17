@@ -57,7 +57,7 @@ public class HissNettryChannel {
             future.addListener((ChannelFutureListener) f -> {
                 Throwable cause = f.cause();
                 if (cause != null) {
-                    cause.printStackTrace();
+                    log.error("连接服务器{}:{}失败", host, port, cause);
                     if (connectCount.get() <= messageTcpClientProperties.getMaxConnectCount()) {
                         int time = connectCount.get() * messageTcpClientProperties.getRetryInterval();
                         log.info("连接服务器{}:{}，{}s后进行第{}次重试....", host,
@@ -85,7 +85,7 @@ public class HissNettryChannel {
                 HissSubmitHandlerManager.submitAll();
             });
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error("异步连接服务器{}:{}异常", host, port, e);
         }
     }
 

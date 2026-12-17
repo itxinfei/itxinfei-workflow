@@ -43,7 +43,7 @@ public class HissUserTaskActivityBehavior extends MappingAwareUserTaskBehavior {
 
     @Override
     public void trigger(DelegateExecution execution, String signalName, Object signalData) {
-        System.out.println("====HissUserTaskActivityBehavior=====trigger======");
+        log.info("====HissUserTaskActivityBehavior=====trigger======");
         super.trigger(execution, signalName, signalData);
     }
 

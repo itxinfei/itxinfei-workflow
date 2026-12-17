@@ -55,7 +55,7 @@ public class GlobalEventListener implements ActivitiEventListener {
                 hissActivitiEvent.setOperationType(EventOperationTypeEnum.GLOBAL_EVENT_NOTICE);
                 String tenantId = getTenantId(event, hissActivitiEvent);
                 if (StrUtil.isEmpty(tenantId)) {
-                    System.out.println("====tenantId为空=========" + JSON.toJSONString(event));
+                    log.info("====tenantId为空=========", event);
                 } else {
                     notifyClient(tenantId, hissActivitiEvent);
                 }

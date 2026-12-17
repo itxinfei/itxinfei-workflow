@@ -51,7 +51,7 @@ public class HissVariableHandlerScan implements ApplicationListener<ContextRefre
                     }
                 }
             } catch (Exception e) {
-                e.printStackTrace();
+                log.error("扫描变量处理器失败", e);
             }
         });
         //扫描所有的上报处理类
@@ -60,7 +60,7 @@ public class HissVariableHandlerScan implements ApplicationListener<ContextRefre
             try {
                 HissSubmitHandlerManager.addSubmitHandler(v);
             } catch (Exception e) {
-                e.printStackTrace();
+                log.error("扫描上报处理类失败", e);
             }
         });
     }

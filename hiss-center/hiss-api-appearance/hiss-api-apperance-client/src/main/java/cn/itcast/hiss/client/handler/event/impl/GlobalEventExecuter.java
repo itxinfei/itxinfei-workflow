@@ -56,7 +56,6 @@ public class GlobalEventExecuter implements HissEventExecuter, ApplicationListen
                     complex.getSecond().onEvent(hissActivitiEvent);
                     messageContext.addResultAndCount("msg","通知成功");
                 } catch (Exception e) {
-                    e.printStackTrace();
                     messageContext.addError(EventOperationTypeEnum.GLOBAL_EVENT_NOTICE.name(), "执行GlobalEvent【" + eventName + "】 时出错：" + e.getMessage());
                     log.error("执行GlobalEvent【{}】 时出错：{}", eventName, e);
                 }

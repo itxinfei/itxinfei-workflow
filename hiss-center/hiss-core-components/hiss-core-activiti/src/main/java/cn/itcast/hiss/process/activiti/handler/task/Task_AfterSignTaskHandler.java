@@ -31,6 +31,8 @@ import java.util.concurrent.ConcurrentHashMap;
 @Component
 public class Task_AfterSignTaskHandler implements CmdHandler<AddExecutionTaskMessage> {
 
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(Task_AfterSignTaskHandler.class);
+
     @Autowired
     private TaskService taskService;
 
@@ -93,7 +95,7 @@ public class Task_AfterSignTaskHandler implements CmdHandler<AddExecutionTaskMes
                 }
             });
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error("后加签失败", e);
             messageContext.setResult(new ConcurrentHashMap<>() {
                 {
                     put("msg", "加签失败");

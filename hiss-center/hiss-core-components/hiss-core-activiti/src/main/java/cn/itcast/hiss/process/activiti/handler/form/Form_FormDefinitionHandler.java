@@ -35,7 +35,7 @@ public class Form_FormDefinitionHandler implements CmdHandler<CreateFormDefiniti
         try{
             hissFormModelService.saveFormDefinition((CreateFormDefinitionMessage) params,messageContext);
         }catch (Exception e){
-            e.printStackTrace();
+            log.error("创建表单定义失败", e);
             messageContext.addError("msg","服务器处理错误："+e.getMessage());
         }
     }

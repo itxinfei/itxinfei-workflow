@@ -14,6 +14,7 @@ import java.util.Set;
  */
 @Data
 public class MessageBuilder<T> implements Message<T> {
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(MessageBuilder.class);
     String id;
     MessageAuth messageAuth;
     T palyload;
@@ -150,7 +151,7 @@ public class MessageBuilder<T> implements Message<T> {
             }
             message.setMessageConfig(this.messageConfig);
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error("构建消息对象失败, clazz={}", clazz, e);
         }
         return message;
     }

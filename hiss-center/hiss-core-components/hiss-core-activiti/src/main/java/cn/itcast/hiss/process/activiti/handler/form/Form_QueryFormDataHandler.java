@@ -22,6 +22,8 @@ import org.springframework.stereotype.Component;
 @Component
 public class Form_QueryFormDataHandler implements CmdHandler<FormSubmitDataMessage> {
 
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(Form_QueryFormDataHandler.class);
+
     @Autowired
     private HissFormModelService hissFormModelService;
 
@@ -30,7 +32,7 @@ public class Form_QueryFormDataHandler implements CmdHandler<FormSubmitDataMessa
         try{
             hissFormModelService.queryFormData((FormSubmitDataMessage)params,messageContext);
         }catch (Exception e){
-            e.printStackTrace();
+            log.error("查询表单回显数据失败", e);
             messageContext.addError("msg","服务器处理错误："+e.getMessage());
         }
     }

@@ -50,7 +50,7 @@ public class ServerTcpSender extends Sender {
         channelFuture.addListener((ChannelFutureListener) f->{
             Throwable cause = f.cause();
             if(cause!=null){
-                cause.printStackTrace();
+                log.error("TCP消息发送失败", cause);
             }
         });
         // 阻塞等待结果

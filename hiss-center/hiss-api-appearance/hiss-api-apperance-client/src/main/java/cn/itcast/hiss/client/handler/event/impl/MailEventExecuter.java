@@ -46,7 +46,6 @@ public class MailEventExecuter implements HissEventExecuter, ApplicationContextA
             try{
                 activitiMailListener.onMail(hissActivitiEvent);
             }catch (Exception e){
-                e.printStackTrace();
                 messageContext.addError(EventOperationTypeEnum.SIGNAL_EVENT_NOTICE.name(),"执行MAIL【"+signalName+"】 时出错："+e.getMessage());
                 log.error("执行MAIL【{}】 时出错：{}",signalName,e);
             }

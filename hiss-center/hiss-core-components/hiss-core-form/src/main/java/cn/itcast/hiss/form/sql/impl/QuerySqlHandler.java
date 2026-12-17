@@ -20,6 +20,7 @@ import java.util.List;
  */
 @Component
 public class QuerySqlHandler implements HissSqlExchangeHandler {
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(QuerySqlHandler.class);
 
     @Override
     public String exchangeSql(BasePojo... objects) {
@@ -50,7 +51,7 @@ public class QuerySqlHandler implements HissSqlExchangeHandler {
                         }
                     }
                 } catch (IllegalAccessException e) {
-                    e.printStackTrace();
+                    log.error("反射读取字段值失败", e);
                 }
             }
 
