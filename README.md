@@ -1,15 +1,52 @@
+<p align="center"><img src="docs/brand/banner.png" alt="心飞流程 · ITXINFEI WORKFLOW" width="100%"/></p>
 
-<div align="center"><img src="README.assets/hiss_logo.png" /> </div>
+<h1 align="center">心飞流程</h1>
 
-<div align="center" style="font-size:24px"><b>基于Activit7+Lowcode低代码的课程与开源项目</b></div>
 <p align="center">
-  <a href="https://gitee.com/itxinfei/itxinfei-workflow/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-workflow/badge/star.svg?theme=gvp" alt="star" /></a>
-  <a href="https://gitee.com/itxinfei/itxinfei-workflow/members"><img src="https://gitee.com/itxinfei/itxinfei-workflow/badge/fork.svg?theme=gvp" alt="fork" /></a>
+  <b>基于 Activiti 8 流程引擎 + Lowcode 低代码的流程中心教学工程：运营后台 / 流程设计端 / 移动审批三端，覆盖流程图设计、表单设计、审批办理与流程状态图</b><br/>
+  526 个 Java 文件、260 个 Vue 组件，Spring Boot 4.0.10 + JDK 25 + Activiti 8.8.2，Vue 3.5 + Vite 8
 </p>
 
-> 官网：<https://itxinfei-workflow.pages.dev/> ｜ 演示：<https://itxinfei-workflow.pages.dev/demo/>（访问码 itxinfei） ｜ 仓库：<https://gitee.com/itxinfei/itxinfei-workflow> · <https://github.com/itxinfei/itxinfei-workflow>
+<p align="center">
+  <b>GitHub Pages</b>　
+  <a href="https://itxinfei.github.io/itxinfei-workflow/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-workflow/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-workflow/demo/design/"><b>🎨 流程设计端演示</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-workflow/demo/mobile/"><b>📱 移动审批演示</b></a>
+</p>
 
-定位：一套基于 Activiti7 流程引擎 + Lowcode 低代码的流程中心，覆盖流程图设计、表单设计、审批办理与流程状态图，可作为 OA / 审批系统的学习与二次开发底座。
+<p align="center">
+  <b>Cloudflare</b>　
+  <a href="https://itxinfei-workflow.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-workflow.pages.dev/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei-workflow.pages.dev/demo/design/"><b>🎨 流程设计端演示</b></a> ·
+  <a href="https://itxinfei-workflow.pages.dev/demo/mobile/"><b>📱 移动审批演示</b></a>
+</p>
+
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-workflow" target="_blank">Gitee</a> ·
+  <a href="https://github.com/itxinfei/itxinfei-workflow" target="_blank">GitHub</a> ·
+  <a href="https://gitee.com/itxinfei/itxinfei-workflow/releases">版本发布</a>
+</p>
+
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-workflow/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-workflow/badge/star.svg?theme=gvp" alt="star"></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-workflow/members"><img src="https://gitee.com/itxinfei/itxinfei-workflow/badge/fork.svg?theme=gvp" alt="fork"></a>
+</p>
+
+<p align="center">
+  <img src="docs/badges/jdk.svg" alt="Java 25"/>
+  <img src="docs/badges/spring-boot.svg" alt="Spring Boot 4.0.10"/>
+  <img src="docs/badges/license.svg" alt="License Apache-2.0"/>
+</p>
+
+<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
+
+<p align="center"><sub>演示站为静态 mock 数据，不对接真实后端；入口访问码 <code>itxinfei</code>（Cloudflare 与 GitHub Pages 一致），演示账号 <code>admin / demo123456</code> 已预填，各端登录页直接点「登录」即可。完整后端需按「启动命令」本地部署。GitHub Pages 为备用镜像。</sub></p>
+
+---
+
+定位：一套基于 Activiti 流程引擎 + Lowcode 低代码的流程中心，覆盖流程图设计、表单设计、审批办理与流程状态图，可作为 OA / 审批系统的学习与二次开发底座。
 
 ### 痛点与解法
 
@@ -27,7 +64,7 @@
   </div>
 </div>
 
-官网系统：[心飞流程 Center](https://localhost:8081/)
+在线演示：<https://itxinfei-workflow.pages.dev/demo/>（访问码 `itxinfei`，静态 mock 数据）
 
 
 
@@ -215,29 +252,39 @@
 
 ### 环境要求：
 
-- node: 16+
-- jdk： 11
-- mysql : 8.0+
-- redis: 5.6+
+> 以下为当前根 POM 与前端工程的实测基线（2026-12 复核）；下方课程正文中若出现 JDK 11 / node 16 等旧版本描述，为课程教学当时版本，实际构建以本节与 `hiss-center/pom.xml`、各前端 `package.json` / `.nvmrc` 为准。
+
+- JDK：25（`hiss-center/pom.xml` 中 `java.version=25`、`maven.compiler.release=25`）
+- Spring Boot：4.0.10（`spring-boot-starter-parent`）
+- Activiti：8.8.2（`activiti.version`）
+- 前端：Node.js 24.16.0（根 `.nvmrc`）、Vue 3.5.46、Vite 8.4.1
+- MySQL：8.0+
+- Redis：5.6+
 
 ## 关键数字
 
 以下来自「项目学习收获」与环境要求，是工程与课程内容统计，不是性能压测数据：
 
-- **36 种** BPMN 图例，**22 个** Activiti7 办理功能（加签 / 抄送 / 驳回等）
+- **36 种** BPMN 图例，**22 个** Activiti 办理功能（加签 / 抄送 / 驳回等）
 - **9 项**学习收获，覆盖流程图、条件 / 网关 / 协同分支、表单、XML 解析
 - **3 种**流程图绘制模式：开发版、业务横版、业务竖版
-- 环境：**node 16+ / JDK 11 / MySQL 8.0+ / Redis 5.6+**
+- 工程规模（实测）：**526 个 Java 文件**（`hiss-center`，1 个启动类、24 个 Mapper）、**260 个 Vue 组件**、484 个 JS/TS 文件；**3 个演示端**（admin / design / mobile）
+- 环境基线：**JDK 25 / Spring Boot 4.0.10 / Activiti 8.8.2 / Node 24.16.0 / Vue 3.5 / Vite 8 / MySQL 8.0+ / Redis 5.6+**
 
 ## 启动命令
 
 工程为前后端分离（流程中心后端 + Lowcode 前端），按下述环境准备后启动：
 
 ```bash
-# 环境：JDK 11 / MySQL 8.0+ / Redis 5.6+ / node 16+
-# 后端：启动 hiss-center 服务（Spring Boot）
-# 前端：cd process-center-ui && npm install && npm run dev
+# 环境：JDK 25 / MySQL 8.0+ / Redis 5.6+ / Node 24.16.0
+# 后端：cd hiss-center && mvn clean install，再启动 hiss-server 启动类（Spring Boot 4.0.10）
+# 前端（三端，分别安装启动）：
+#   cd process-center-ui  && npm install && npm run dev   # 运营后台（object-admin-pure）
+#   cd process-designer-ui && npm install && npm run dev   # 流程设计器
+#   cd process-form-ui     && npm install && npm run dev   # 表单设计器
 ```
+
+> 各前端工程的 `package.json` 名称与端口以其自身配置为准；`properties-panel/` 为 bpmn-js 属性面板依赖库，不是独立启动应用。
 
 ## 界面截图
 
@@ -271,8 +318,8 @@
 
 ## 边界
 
-- 这是 Activiti7 + 低代码的课程与开源项目，官网链接为本地地址（`localhost:8081`），未部署在线演示站。
-- README 中的演示图为课程设计器界面截图，非生产系统；未做生产级压测与安全审计。
+- 这是 Activiti + 低代码的课程与开源项目，`docs/demo/` 提供 admin / design / mobile 三端静态 mock 演示（访问码 `itxinfei`，账号 `admin/demo123456`），不对接真实后端。
+- README 中 `README.assets/` 的课程设计器截图为教学界面，`docs/screenshots/` 为在线演示站实拍，均非生产系统；未做生产级压测与安全审计。
 
 ## License
 
