@@ -1,4 +1,9 @@
 // 项目入口文件
+// vite-plugin-mock 3.x 不再自动注入 prod mock（旧版 prodEnabled/injectCode 已移除），
+// 等价行为：PROD 构建下手动挂载 mock（dev 走 viteMockServe 中间件，二者不冲突）
+if (import.meta.env.PROD) {
+  await import('../mockProdServer')
+}
 import { createApp } from 'vue'
 
 import TDesign from 'tdesign-vue-next'

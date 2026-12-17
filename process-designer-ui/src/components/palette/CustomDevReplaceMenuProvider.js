@@ -1,4 +1,4 @@
-import ReplaceMenuProvider, {Translate} from 'bpmn-js/lib/features/popup-menu/ReplaceMenuProvider';
+import ReplaceMenuProvider from 'bpmn-js/lib/features/popup-menu/ReplaceMenuProvider';
 
 import {
   isEventSubProcess

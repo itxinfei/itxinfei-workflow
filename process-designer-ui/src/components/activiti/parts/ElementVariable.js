@@ -1,7 +1,7 @@
 import {html} from 'htm/preact';
 import {isTextFieldEntryEdited, TextFieldEntry} from "@bpmn-io/properties-panel";
 import {useService} from "bpmn-js-properties-panel";
-import {getMultiInstance, updateMultiInstance} from "@/components/activiti/util";
+import {updateMultiInstance} from "@/components/activiti/util";
 import {getBusinessObject} from "bpmn-js/lib/util/ModelUtil";
 
 const component = {

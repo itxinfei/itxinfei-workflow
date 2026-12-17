@@ -1,0 +1,53 @@
+{
+  "note": "样式存量基线（7.7）。基线内放行，新增即失败；清一页下调一次，不要用它洗新违规。",
+  "fingerprint": "文件|规则|该行声明文本",
+  "generatedAt": "2026-12-17T09:12:48.545Z",
+  "total": 35,
+  "metrics": {
+    "inlineStyle": {
+      "files": 10,
+      "occurrences": 39
+    },
+    "tableTags": {
+      "files": 0,
+      "occurrences": 0
+    }
+  },
+  "counts": {
+    "src/App.vue|CssSyntaxError|import { computed, watch } from 'vue'": 1,
+    "src/components/switchBar/switchBar.vue|CssSyntaxError|>{{ item.name": 1,
+    "src/components/switchBar/switchBarindex.vue|CssSyntaxError|>{{ item.name": 1,
+    "src/components/switchBar/switchBartop.vue|CssSyntaxError|>{{ item.name": 1,
+    "src/pages/form/components/BaseForm.vue|CssSyntaxError|import { ref, reactive, watch, onMounted, watchEffect } from 'vue'": 1,
+    "src/pages/form/components/FlowForm.vue|CssSyntaxError|<div>{{ item.lab }}</div>": 1,
+    "src/pages/form/components/FlowHeader.vue|CssSyntaxError|<template>": 1,
+    "src/pages/form/components/SubForm.vue|CssSyntaxError|{{ it.data.title || it.lab }}": 1,
+    "src/pages/form/components/attrComponents/Button.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Checkbox.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/DateArea.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Department.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/DivisionLine.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/FileUpload.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/ImgUpload.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Input.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Line.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Location.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Member.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/NumberInput.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Position.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/ProvincesArea.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Radio.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Rate.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Select.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Slider.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Subform.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/Switch.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/TextArea.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/attrComponents/TimeSelect.vue|CssSyntaxError|{{ attributeset.lab }}": 1,
+    "src/pages/form/components/renderFromCom/Amap.vue|CssSyntaxError|<span>{{ posLnglat }}</span>": 1,
+    "src/pages/form/components/renderFromCom/SubRenderForm.vue|CssSyntaxError|><span>{{ item.data.prefix }}</span></template": 1,
+    "src/pages/form/index.less|CssSyntaxError|// top: 68px;": 1,
+    "src/pages/form/index.vue|CssSyntaxError|import { ref, shallowRef, onMounted } from 'vue'": 1,
+    "src/pages/form/renderForm.vue|CssSyntaxError|{{ BaseFormData.formTitle || '' }}": 1
+  }
+}

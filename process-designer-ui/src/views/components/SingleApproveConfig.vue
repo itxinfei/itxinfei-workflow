@@ -106,7 +106,7 @@
 </template>
 
 <script>
-import {queryTenantSingleUserVariable, queryTenantSingleUserVariableType} from "@/api/BusinessForDesignApi";
+import {queryTenantSingleUserVariable} from "@/api/BusinessForDesignApi";
 import FormConfig from './FormConfig'
 import SelectVariableDialog from './SelectVariableDialog'
 import SelectQuery from './SelectQuery'

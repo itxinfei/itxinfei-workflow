@@ -1,17 +1,17 @@
-import { ConfigEnv, UserConfig, loadEnv } from 'vite'
+import { defineConfig, loadEnv, type ConfigEnv, type UserConfig } from 'vite'
 import { viteMockServe } from 'vite-plugin-mock'
-import createVuePlugin from '@vitejs/plugin-vue'
+import vue from '@vitejs/plugin-vue'
 import vueJsx from '@vitejs/plugin-vue-jsx'
 import svgLoader from 'vite-svg-loader'
 
 import path from 'path'
-// import { withScopeId } from 'vue'
+import { fileURLToPath } from 'url'
 
-const CWD = process.cwd()
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 // https://vitejs.dev/config/
-export default ({ mode }: ConfigEnv): UserConfig => {
-  const { VITE_BASE_URL } = loadEnv(mode, CWD)
+export default defineConfig(({ mode }: ConfigEnv): UserConfig => {
+  const { VITE_BASE_URL } = loadEnv(mode, __dirname)
   return {
     base: VITE_BASE_URL,
     define: {},
@@ -26,6 +26,7 @@ export default ({ mode }: ConfigEnv): UserConfig => {
         less: {
           modifyVars: {
             hack: `true; @import (reference) "${path.resolve(
+              __dirname,
               'src/style/variables.less'
             )}";`
           },
@@ -36,18 +37,14 @@ export default ({ mode }: ConfigEnv): UserConfig => {
     },
 
     plugins: [
-      createVuePlugin(),
+      vue(),
       vueJsx(),
+      // vite-plugin-mock 3.x：只剩 dev 模式中间件（serve 时自动启用），
+      // prod mock 改由入口 main.ts 在 PROD 构建下动态 import mockProdServer
       viteMockServe({
         mockPath: 'mock',
-        localEnabled: false,
-        prodEnabled: true,
-        supportTs: true,
-        logger: true,
-        injectCode: `
-          import { setupProdMockServer } from '../mockProdServer';
-          setupProdMockServer();
-        `
+        enable: true,
+        logger: true
       }),
       svgLoader()
     ],
@@ -84,4 +81,4 @@ export default ({ mode }: ConfigEnv): UserConfig => {
     //   }
     // }
   }
-}
+})

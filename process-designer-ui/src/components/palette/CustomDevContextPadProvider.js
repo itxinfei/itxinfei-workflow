@@ -1,5 +1,5 @@
 
-import ContextPadProvider, {ContextPadConfig, Translate} from 'bpmn-js/lib/features/context-pad/ContextPadProvider';
+import ContextPadProvider from 'bpmn-js/lib/features/context-pad/ContextPadProvider';
 import {
   assign,
   forEach,

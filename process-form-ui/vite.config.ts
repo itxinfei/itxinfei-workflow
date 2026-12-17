@@ -1,9 +1,8 @@
 import { ConfigEnv, UserConfig, loadEnv } from 'vite'
-import createVuePlugin from '@vitejs/plugin-vue'
+import vue from '@vitejs/plugin-vue'
 import vueJsx from '@vitejs/plugin-vue-jsx'
 import svgLoader from 'vite-svg-loader'
-
-import path from 'path'
+import { fileURLToPath, URL } from 'node:url'
 
 const CWD = process.cwd()
 
@@ -14,7 +13,7 @@ export default ({ mode }: ConfigEnv): UserConfig => {
     define: {},
     resolve: {
       alias: {
-        '@': path.resolve(__dirname, './src')
+        '@': fileURLToPath(new URL('./src', import.meta.url))
       }
     },
 
@@ -22,9 +21,7 @@ export default ({ mode }: ConfigEnv): UserConfig => {
       preprocessorOptions: {
         less: {
           modifyVars: {
-            hack: `true; @import (reference) "${path.resolve(
-              'src/style/index.less'
-            )}";`
+            hack: `true; @import (reference) "${fileURLToPath(new URL('./src/style/index.less', import.meta.url))}";`
           },
           math: 'strict',
           javascriptEnabled: true
@@ -32,7 +29,7 @@ export default ({ mode }: ConfigEnv): UserConfig => {
       }
     },
 
-    plugins: [createVuePlugin(), vueJsx(), svgLoader()],
+    plugins: [vue(), vueJsx(), svgLoader()],
 
     server: {
       port: 3000,

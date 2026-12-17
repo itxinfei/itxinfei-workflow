@@ -1,4 +1,4 @@
-import ElementFactory, {Translate} from 'bpmn-js/lib/features/modeling/ElementFactory';
+import ElementFactory from 'bpmn-js/lib/features/modeling/ElementFactory';
 
 import {
   append as svgAppend,
