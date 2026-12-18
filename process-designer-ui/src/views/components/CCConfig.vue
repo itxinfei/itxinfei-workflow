@@ -12,12 +12,12 @@
         </div>
         <el-input v-model="name" placeholder="输入节点的名称..." clearable />
         <br/>
-        <div v-if="hissBusinessSingleMode=='manual'">
+        <div v-if="itxinfeiBusinessSingleMode=='manual'">
           <div class="title top30">
             <b>{{ cc?'抄送':'知会' }}对象</b>
             <span>常用的{{ cc?'抄送':'知会' }}人</span>
           </div>
-          <el-radio-group v-model="hissBusinessSingleUser" @change="singleUserChange">
+          <el-radio-group v-model="itxinfeiBusinessSingleUser" @change="singleUserChange">
             <el-radio v-for="item in singleUserVariableList" :label="item.key">{{item.description}}</el-radio>
           </el-radio-group>
           <br/>
@@ -108,9 +108,9 @@ export default {
       name:'',
       showTab:'base',
       drawer:false,
-      hissBusinessSingleMode:'manual',
-      hissBusinessMultipleMode:'sequential',
-      hissBusinessSingleUser: '',
+      itxinfeiBusinessSingleMode:'manual',
+      itxinfeiBusinessMultipleMode:'sequential',
+      itxinfeiBusinessSingleUser: '',
       singleUserVariableList:[],// 可用的自定变量
       singleUserVariableTypeList:[],// 自定义的变量类型
       // 当前是那种模式
@@ -199,9 +199,9 @@ export default {
       }
 
       let nodeConfig = this.config.nodeConfig[this.id]||{};
-      nodeConfig.hissBusinessSingleUser=this.hissBusinessSingleUser
-      nodeConfig.hissBusinessSingleMode=this.hissBusinessSingleMode
-      nodeConfig.hissBusinessMultipleMode=this.hissBusinessMultipleMode
+      nodeConfig.itxinfeiBusinessSingleUser=this.itxinfeiBusinessSingleUser
+      nodeConfig.itxinfeiBusinessSingleMode=this.itxinfeiBusinessSingleMode
+      nodeConfig.itxinfeiBusinessMultipleMode=this.itxinfeiBusinessMultipleMode
       nodeConfig.selectMode=JSON.parse(JSON.stringify(this.selectMode))
       updateElementName(this.bpmnModeler,this.element,this.businessObject,this.name)
       this.config.nodeConfig[this.id]=nodeConfig
@@ -224,9 +224,9 @@ export default {
       let nodeConfig = this.config.nodeConfig[this.id]||{};
       this.selectMode=nodeConfig.selectMode||{}
       this.name = this.businessObject.get('name')
-      this.hissBusinessSingleUser=nodeConfig.hissBusinessSingleUser||''
-      this.hissBusinessSingleMode=nodeConfig.hissBusinessSingleMode||'manual'
-      this.hissBusinessMultipleMode=nodeConfig.hissBusinessMultipleMode||'sequential'
+      this.itxinfeiBusinessSingleUser=nodeConfig.itxinfeiBusinessSingleUser||''
+      this.itxinfeiBusinessSingleMode=nodeConfig.itxinfeiBusinessSingleMode||'manual'
+      this.itxinfeiBusinessMultipleMode=nodeConfig.itxinfeiBusinessMultipleMode||'sequential'
       if(this.drawer){
         this.$nextTick(()=>{
           this.$refs.fConfig.initForm(this.id)
@@ -248,7 +248,7 @@ export default {
       this.selectMode={}
       for (let i = 0; i < this.singleUserVariableList.length; i++) {
         let temp = this.singleUserVariableList[i];
-        if(temp.key==this.hissBusinessSingleUser){
+        if(temp.key==this.itxinfeiBusinessSingleUser){
           let modeName = temp.methodType.type;
           for (let j = 0; j < this.singleUserVariableTypeList.length; j++) {
             let tempType = this.singleUserVariableTypeList[j]

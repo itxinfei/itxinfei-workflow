@@ -13,7 +13,7 @@
     <div class="newBox" style="margin-bottom:20px">
       <SwitchBar
         ref="tabBar"
-        :data="hissProcessStatus"
+        :data="itxinfeiProcessStatus"
         @change-id="changeId"
       ></SwitchBar>
     </div>
@@ -40,7 +40,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 // 基本数据
-import { hissProcessStatus } from "@/utils/commonData";
+import { itxinfeiProcessStatus } from "@/utils/commonData";
 // 接口
 // tab切换
 import SwitchBar from "@/components/switchBar/switchBar.vue";

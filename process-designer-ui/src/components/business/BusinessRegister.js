@@ -55,9 +55,9 @@ function BusinessRegister(){
         this.groups[group.id] = group;
     };
    this.findGroup = function (groups,element, translate,injector){
-       var type = element.hissType;
+       var type = element.itxinfeiType;
        if(element.businessObject){
-           type = element.businessObject.get('hissType')
+           type = element.businessObject.get('itxinfeiType')
        }
        // console.log("===============================findGroup=:"+type)
        // console.log(element)

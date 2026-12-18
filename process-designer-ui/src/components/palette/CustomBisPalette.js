@@ -35,10 +35,10 @@ PaletteProvider.prototype.getPaletteEntries = function(element) { // 此方法�
 
     function createListener(event) {
       var shape = elementFactory.createShape(assign({ type: type }, options));
-      if(options&&options.hissType){
-        shape.di.bpmnElement.$attrs['hissType' ] = options.hissType;
-        shape.di.bpmnElement.$attrs['hissTypeName' ] = businessConfig[options.hissType]['name'];
-        shape.di.bpmnElement.$attrs['hissColor' ] = businessConfig[options.hissType]['bgColor'];
+      if(options&&options.itxinfeiType){
+        shape.di.bpmnElement.$attrs['itxinfeiType' ] = options.itxinfeiType;
+        shape.di.bpmnElement.$attrs['itxinfeiTypeName' ] = businessConfig[options.itxinfeiType]['name'];
+        shape.di.bpmnElement.$attrs['itxinfeiColor' ] = businessConfig[options.itxinfeiType]['bgColor'];
       }
       create.start(event, shape);
     }
@@ -66,8 +66,8 @@ PaletteProvider.prototype.getPaletteEntries = function(element) { // 此方法�
 
   for(var key in businessConfig){
     let obj = businessConfig[key]
-    const action = createAction('bpmn:UserTask', 'hiss', 'hiss-task-'+key,obj.title,{hissType:key })
-    actions['hiss-'+key]=action;
+    const action = createAction('bpmn:UserTask', 'itxinfei', 'itxinfei-workflow-task-'+key,obj.title,{itxinfeiType:key })
+    actions['itxinfei-workflow-'+key]=action;
   }
 
   assign(actions, {

@@ -1,8 +1,8 @@
 <!-- // 绘制业务流程 -->
 <template>
-  <div class="hiss-container-box">
+  <div class="itxinfei-workflow-container-box">
     <el-container>
-      <el-header class="hiss-header" style="padding-top: 9px">
+      <el-header class="itxinfei-workflow-header" style="padding-top: 9px">
         <el-button-group style="line-height: 50px; float: left">
           <el-tooltip content="保存" placement="bottom" effect="light">
             <el-button size="small" @click="handleSaveShow">
@@ -162,18 +162,18 @@
           inactive-text="源码模式"
         />
       </el-header>
-      <el-main class="hiss-main">
+      <el-main class="itxinfei-workflow-main">
         <div
           :class="{ show: designViewer, hide: !designViewer, designBody: true }"
         >
-          <div id="container" class="hiss-container"></div>
+          <div id="container" class="itxinfei-workflow-container"></div>
           <div id="properties"></div>
         </div>
         <div
           :class="{
             hide: designViewer,
             show: !designViewer,
-            'hiss-code-body': true,
+            'itxinfei-workflow-code-body': true,
           }"
         >
           <highlightjs
@@ -391,7 +391,7 @@ export default {
     };
   },
   mounted() {
-    window["hiss_bis_dir"] = this.designDir;
+    window["itxinfei_bis_dir"] = this.designDir;
     window["bisConfig"] = this.getConfig;
     window.document.title = "业务人员流程设计器";
     this.containerEl = document.getElementById("container");
@@ -421,36 +421,36 @@ export default {
       e.preventDefault();
       if (is(e.element, "bpmn:UserTask")) {
         let businessObject = getBusinessObject(e.element);
-        let hissType = businessObject.get("hissType");
+        let itxinfeiType = businessObject.get("itxinfeiType");
         e.element.translate = this.bpmnModeler.get("translate");
-        if ("starter" == hissType) {
+        if ("starter" == itxinfeiType) {
           this.$refs.starter.show(this.bpmnModeler, businessObject, e.element);
         }
-        if ("condition" == hissType) {
+        if ("condition" == itxinfeiType) {
           this.$refs.condition.show(
             this.bpmnModeler,
             businessObject,
             e.element
           );
         }
-        if ("singleApprove" == hissType) {
+        if ("singleApprove" == itxinfeiType) {
           this.$refs.singleApprove.show(
             this.bpmnModeler,
             businessObject,
             e.element
           );
         }
-        if ("multipleApprove" == hissType) {
+        if ("multipleApprove" == itxinfeiType) {
           this.$refs.multipleApprove.show(
             this.bpmnModeler,
             businessObject,
             e.element
           );
         }
-        if ("cc" == hissType) {
+        if ("cc" == itxinfeiType) {
           this.$refs.cc.show(this.bpmnModeler, businessObject, e.element);
         }
-        if ("notifier" == hissType) {
+        if ("notifier" == itxinfeiType) {
           this.$refs.notifier.show(this.bpmnModeler, businessObject, e.element);
         }
         this.selectElement.id = e.element.id;
@@ -487,7 +487,7 @@ export default {
   },
   methods: {
     handleDir() {
-      window["hiss_bis_dir"] = this.designDir;
+      window["itxinfei_bis_dir"] = this.designDir;
     },
     // 部署一个流程
     handlerDeployment() {
@@ -641,14 +641,14 @@ export default {
         'xmlns:tns="http://www.activiti.org/testm1685269119653" ' +
         'xmlns:xsd="http://www.w3.org/2001/XMLSchema" ' +
         'xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ' +
-        'expressionLanguage="http://www.w3.org/1999/XPath" id="hiss_flow_' +
+        'expressionLanguage="http://www.w3.org/1999/XPath" id="itxinfei_flow_' +
         new Date().getTime() +
         '" name="" ' +
         'targetNamespace="http://www.activiti.org/testm1685269119653" typeLanguage="http://www.w3.org/2001/XMLSchema">' +
-        '<process id="hiss_process_' +
+        '<process id="itxinfei_process_' +
         new Date().getTime() +
-        '" name="hiss_process" isExecutable="true">' +
-        '    <bpmn:userTask id="Activity_158gpps" hissType="starter" hissTypeName="发起人" hissColor="#509eff" />\n' +
+        '" name="itxinfei_process" isExecutable="true">' +
+        '    <bpmn:userTask id="Activity_158gpps" itxinfeiType="starter" itxinfeiTypeName="发起人" itxinfeiColor="#509eff" />\n' +
         "</process>\n" +
         '  <bpmndi:BPMNDiagram id="BPMNDiagram_1">\n' +
         '    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1">\n' +
@@ -668,7 +668,7 @@ export default {
     },
     updateProcessId() {
       let rootElement;
-      let id = "hiss_process_12_" + new Date().getTime();
+      let id = "itxinfei_process_12_" + new Date().getTime();
       let elementRegistry = this.bpmnModeler.get("elementRegistry");
       let elements = elementRegistry._elements;
       for (let key in elements) {
@@ -853,27 +853,27 @@ export default {
 .show {
   display: block;
 }
-.hiss-header {
+.itxinfei-workflow-header {
   border: none;
   background-color: #fefefe;
   height: 42px;
 }
-.hiss-code-body {
+.itxinfei-workflow-code-body {
   border-top: 1px solid #dfdfdf;
   height: calc(100vh - 55px);
   text-align: left;
   background-color: #f6f6f6;
 }
-.hiss-container-box {
+.itxinfei-workflow-container-box {
   height: 100vh;
   width: 100%;
   position: relative;
 }
-.hiss-main {
+.itxinfei-workflow-main {
   padding: 0px;
   margin: 0px;
 }
-.hiss-container {
+.itxinfei-workflow-container {
   border-top: 1px solid #dfdfdf;
   width: 100%;
   height: calc(100vh - 55px);
@@ -890,84 +890,84 @@ export default {
   border: 1px solid red;
   fill: #cc0000;
 }
-.hiss-task-p-starter:before {
+.itxinfei-workflow-task-p-starter:before {
   content: "\00a0\00a0\00a0";
   padding: 0px 2px;
   background: url("data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjEiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTkgMjF2LTJhNCA0IDAgMCAwLTQtNEg5YTQgNCAwIDAgMC00IDR2MiIgLz4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjciIHI9IjQiIC8+Cjwvc3ZnPgo=")
     no-repeat center center;
   background-size: 22px 22px;
 }
-.hiss-task-starter {
+.itxinfei-workflow-task-starter {
   width: 36px;
   height: 36px;
   background: url("data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjEiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTkgMjF2LTJhNCA0IDAgMCAwLTQtNEg5YTQgNCAwIDAgMC00IDR2MiIgLz4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjciIHI9IjQiIC8+Cjwvc3ZnPgo=")
     no-repeat center center;
   background-size: 36px 36px;
 }
-.hiss-task-p-single:before {
+.itxinfei-workflow-task-p-single:before {
   content: "\00a0\00a0\00a0";
   padding: 0px 2px;
   background: url("data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjEiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8bGluZSB4MT0iMTciIHgyPSIyMyIgeTE9IjUiIHkyPSI1IiAvPgogIDxwYXRoIGQ9Ik01IDIyaDE0IiAvPgogIDxwYXRoIGQ9Ik0xOS4yNyAxMy43M0EyLjUgMi41IDAgMCAwIDE3LjUgMTNoLTExQTIuNSAyLjUgMCAwIDAgNCAxNS41VjE3YTEgMSAwIDAgMCAxIDFoMTRhMSAxIDAgMCAwIDEtMXYtMS41YzAtLjY2LS4yNi0xLjMtLjczLTEuNzdaIiAvPgogIDxwYXRoIGQ9Ik0xNCAxM1Y4LjVDMTQgNyAxNSA3IDE1IDVhMyAzIDAgMCAwLTMtM2MtMS42NiAwLTMgMS0zIDNzMSAyIDEgMy41VjEzIiAvPgo8L3N2Zz4K")
     no-repeat center center;
   background-size: 22px 22px;
 }
-.hiss-task-singleApprove {
+.itxinfei-workflow-task-singleApprove {
   width: 36px;
   height: 36px;
   background: url("data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjEiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8bGluZSB4MT0iMTciIHgyPSIyMyIgeTE9IjUiIHkyPSI1IiAvPgogIDxwYXRoIGQ9Ik01IDIyaDE0IiAvPgogIDxwYXRoIGQ9Ik0xOS4yNyAxMy43M0EyLjUgMi41IDAgMCAwIDE3LjUgMTNoLTExQTIuNSAyLjUgMCAwIDAgNCAxNS41VjE3YTEgMSAwIDAgMCAxIDFoMTRhMSAxIDAgMCAwIDEtMXYtMS41YzAtLjY2LS4yNi0xLjMtLjczLTEuNzdaIiAvPgogIDxwYXRoIGQ9Ik0xNCAxM1Y4LjVDMTQgNyAxNSA3IDE1IDVhMyAzIDAgMCAwLTMtM2MtMS42NiAwLTMgMS0zIDNzMSAyIDEgMy41VjEzIiAvPgo8L3N2Zz4K")
     no-repeat center center;
   background-size: 36px 36px;
 }
-.hiss-task-p-multiple:before {
+.itxinfei-workflow-task-p-multiple:before {
   content: "\00a0\00a0\00a0";
   padding: 0px 2px;
   background: url("data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjEiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8bGluZSB4MT0iMTciIHgyPSIyMyIgeTE9IjUiIHkyPSI1IiAvPgogIDxsaW5lIHgxPSIyMCIgeDI9IjIwIiB5MT0iMiIgeTI9IjgiIC8+CiAgPHBhdGggZD0iTTUgMjJoMTQiIC8+CiAgPHBhdGggZD0iTTE5LjI3IDEzLjczQTIuNSAyLjUgMCAwIDAgMTcuNSAxM2gtMTFBMi41IDIuNSAwIDAgMCA0IDE1LjVWMTdhMSAxIDAgMCAwIDEgMWgxNGExIDEgMCAwIDAgMS0xdi0xLjVjMC0uNjYtLjI2LTEuMy0uNzMtMS43N1oiIC8+CiAgPHBhdGggZD0iTTE0IDEzVjguNUMxNCA3IDE1IDcgMTUgNWEzIDMgMCAwIDAtMy0zYy0xLjY2IDAtMyAxLTMgM3MxIDIgMSAzLjVWMTMiIC8+Cjwvc3ZnPgo=")
     no-repeat center center;
   background-size: 22px 22px;
 }
-.hiss-task-multipleApprove {
+.itxinfei-workflow-task-multipleApprove {
   width: 36px;
   height: 36px;
   background: url("data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjEiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8bGluZSB4MT0iMTciIHgyPSIyMyIgeTE9IjUiIHkyPSI1IiAvPgogIDxsaW5lIHgxPSIyMCIgeDI9IjIwIiB5MT0iMiIgeTI9IjgiIC8+CiAgPHBhdGggZD0iTTUgMjJoMTQiIC8+CiAgPHBhdGggZD0iTTE5LjI3IDEzLjczQTIuNSAyLjUgMCAwIDAgMTcuNSAxM2gtMTFBMi41IDIuNSAwIDAgMCA0IDE1LjVWMTdhMSAxIDAgMCAwIDEgMWgxNGExIDEgMCAwIDAgMS0xdi0xLjVjMC0uNjYtLjI2LTEuMy0uNzMtMS43N1oiIC8+CiAgPHBhdGggZD0iTTE0IDEzVjguNUMxNCA3IDE1IDcgMTUgNWEzIDMgMCAwIDAtMy0zYy0xLjY2IDAtMyAxLTMgM3MxIDIgMSAzLjVWMTMiIC8+Cjwvc3ZnPgo=")
     no-repeat center center;
   background-size: 36px 36px;
 }
-.hiss-task-p-notifier:before {
+.itxinfei-workflow-task-p-notifier:before {
   content: "\00a0\00a0\00a0";
   padding: 0px 2px;
   background: url("data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjEiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTUuNTA3MjUsMy41MDcyNWEzLjAxMzksMy4wMTM5IDAgMCAxIDAsMi45ODU1Ii8+CiAgPHBhdGggZD0ibTE4LjgwNzgzLDEuNzc0NjFhNi4xNjg3LDYuNTUxMDYgMCAwIDEgMCw2LjQ1MDc5Ii8+CiAgPHBhdGggIGQ9Im0yMi4xMTI5LDAuOTA3NDhhOC4yNDIwMiw4LjI0MjAyIDAgMCAxIDAuMDA1MTgsOC4xODUwMyIvPgogIDxwYXRoIGQ9Ik0xOSAyMXYtMmE0IDQgMCAwIDAtNC00SDlhNCA0IDAgMCAwLTQgNHYyIiAvPgogIDxjaXJjbGUgY3g9IjEyIiBjeT0iNyIgcj0iNCIgLz4KPC9zdmc+Cg==")
     no-repeat center center;
   background-size: 22px 22px;
 }
-.hiss-task-notifier {
+.itxinfei-workflow-task-notifier {
   width: 36px;
   height: 36px;
   background: url("data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjEiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTUuNTA3MjUsMy41MDcyNWEzLjAxMzksMy4wMTM5IDAgMCAxIDAsMi45ODU1Ii8+CiAgPHBhdGggZD0ibTE4LjgwNzgzLDEuNzc0NjFhNi4xNjg3LDYuNTUxMDYgMCAwIDEgMCw2LjQ1MDc5Ii8+CiAgPHBhdGggIGQ9Im0yMi4xMTI5LDAuOTA3NDhhOC4yNDIwMiw4LjI0MjAyIDAgMCAxIDAuMDA1MTgsOC4xODUwMyIvPgogIDxwYXRoIGQ9Ik0xOSAyMXYtMmE0IDQgMCAwIDAtNC00SDlhNCA0IDAgMCAwLTQgNHYyIiAvPgogIDxjaXJjbGUgY3g9IjEyIiBjeT0iNyIgcj0iNCIgLz4KPC9zdmc+Cg==")
     no-repeat center center;
   background-size: 36px 36px;
 }
-.hiss-task-p-cc:before {
+.itxinfei-workflow-task-p-cc:before {
   content: "\00a0\00a0\00a0";
   padding: 0px 2px;
   background: url("data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjEiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cG9seWdvbiBwb2ludHM9IjMgMTEgMjIgMiAxMyAyMSAxMSAxMyAzIDExIiAvPgo8L3N2Zz4K")
     no-repeat center center fixed;
   background-size: 22px 22px;
 }
-.hiss-task-cc {
+.itxinfei-workflow-task-cc {
   width: 36px;
   height: 36px;
   background: url("data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjEiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cG9seWdvbiBwb2ludHM9IjMgMTEgMjIgMiAxMyAyMSAxMSAxMyAzIDExIiAvPgo8L3N2Zz4K")
     no-repeat center center;
   background-size: 36px 36px;
 }
-.hiss-task-p-condition:before {
+.itxinfei-workflow-task-p-condition:before {
   content: "\00a0\00a0\00a0";
   padding: 0px 2px;
   background: url("data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjEiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjE4IiByPSIzIiAvPgogIDxjaXJjbGUgY3g9IjYiIGN5PSI2IiByPSIzIiAvPgogIDxjaXJjbGUgY3g9IjE4IiBjeT0iNiIgcj0iMyIgLz4KICA8cGF0aCBkPSJNMTggOXYxYTIgMiAwIDAgMS0yIDJIOGEyIDIgMCAwIDEtMi0yVjkiIC8+CiAgPHBhdGggZD0iTTEyIDEydjMiIC8+Cjwvc3ZnPgo=")
     no-repeat center center;
   background-size: 22px 22px;
 }
-.hiss-task-condition {
+.itxinfei-workflow-task-condition {
   width: 36px;
   height: 36px;
   background: url("data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9ImN1cnJlbnRDb2xvciIKICBzdHJva2Utd2lkdGg9IjEiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjE4IiByPSIzIiAvPgogIDxjaXJjbGUgY3g9IjYiIGN5PSI2IiByPSIzIiAvPgogIDxjaXJjbGUgY3g9IjE4IiBjeT0iNiIgcj0iMyIgLz4KICA8cGF0aCBkPSJNMTggOXYxYTIgMiAwIDAgMS0yIDJIOGEyIDIgMCAwIDEtMi0yVjkiIC8+CiAgPHBhdGggZD0iTTEyIDEydjMiIC8+Cjwvc3ZnPgo=")

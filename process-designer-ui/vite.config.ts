@@ -2,14 +2,14 @@
  * 作者：心飞为你飞
  * 主页：https://gitee.com/itxinfei
  * 仓库：https://gitee.com/itxinfei/itxinfei-workflow
- * 描述：vite 构建配置（vue-cli 时代 vue.config.js 的迁移替代，生产出 UMD 库 hiss.js）
+ * 描述：vite 构建配置（vue-cli 时代 vue.config.js 的迁移替代，生产出 UMD 库 itxinfei.js）
  */
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { libInjectCss } from 'vite-plugin-lib-inject-css'
 import { fileURLToPath, URL } from 'node:url'
 
-// 生产构建以 UMD 库形式输出 hiss.js，落到宿主工程 process-center-ui/public/，
+// 生产构建以 UMD 库形式输出 itxinfei.js，落到宿主工程 process-center-ui/public/，
 // 与原 vue.config.js 的 entry/output/outputDir 语义一致；开发态输出 dist 便于调试。
 const isProdBuild = process.env.VITE_MODE === 'production' || process.argv.includes('build')
 
@@ -34,8 +34,8 @@ export default defineConfig(({ mode }) => {
       lib: {
         entry: prod ? './src/build.js' : './src/main.js',
         formats: ['umd'],
-        name: 'hiss',
-        fileName: () => 'hiss.js',
+        name: 'itxinfei',
+        fileName: () => 'itxinfei.js',
       },
       outDir: prod ? '../process-center-ui/public/' : 'dist',
     },

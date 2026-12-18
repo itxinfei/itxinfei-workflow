@@ -10,7 +10,7 @@ export const tabData = [
   }
 ]
 
-export const hissProcessStatus = [
+export const itxinfeiProcessStatus = [
   {
     id: null,
     value: '全部'

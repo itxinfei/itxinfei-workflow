@@ -1,14 +1,14 @@
 <template>
   <el-dialog v-model="dialogFormVisible" :title="buttonName">
     <el-form :model="dialogForm" :rules="dialogFormRules" ref="dialogFormRef">
-      <el-form-item v-if="!integration" label="审批人" prop="hissCreateUserName" :label-width="120">
-        <el-input v-model="dialogForm.hissCreateUserName" autocomplete="off" />
+      <el-form-item v-if="!integration" label="审批人" prop="itxinfeiCreateUserName" :label-width="120">
+        <el-input v-model="dialogForm.itxinfeiCreateUserName" autocomplete="off" />
       </el-form-item>
-      <el-form-item v-if="!integration" label="审批人ID" prop="hissCreateUserId" :label-width="120">
-        <el-input v-model="dialogForm.hissCreateUserId" autocomplete="off" />
+      <el-form-item v-if="!integration" label="审批人ID" prop="itxinfeiCreateUserId" :label-width="120">
+        <el-input v-model="dialogForm.itxinfeiCreateUserId" autocomplete="off" />
       </el-form-item>
-      <el-form-item v-if="!integration" label="审批人Group" prop="hissCreateUserGroups" :label-width="120">
-        <el-input v-model="dialogForm.hissCreateUserGroups" autocomplete="off" />
+      <el-form-item v-if="!integration" label="审批人Group" prop="itxinfeiCreateUserGroups" :label-width="120">
+        <el-input v-model="dialogForm.itxinfeiCreateUserGroups" autocomplete="off" />
       </el-form-item>
 
       <!-- 选择用户，如果是管理者模式，则输入，否则选择-->
@@ -157,19 +157,19 @@ export default {
       dialogFormVisible:false,
       //
       dialogForm:{
-        hissCreateUserId:"1671403256519077890",
-        hissCreateUserName:"王财务",
-        hissCreateUserGroups:'',
+        itxinfeiCreateUserId:"1671403256519077890",
+        itxinfeiCreateUserName:"王财务",
+        itxinfeiCreateUserGroups:'',
         jumpTaskOrActivityId:"#start",
         type:'MSG',
       },
       dialogFormRules:{
-        hissCreateUserName:[{
+        itxinfeiCreateUserName:[{
           required: true,
           message: '审批人是必填的',
           trigger: 'blur',
         }],
-        hissCreateUserId:[{
+        itxinfeiCreateUserId:[{
           required: true,
           message: '审批人ID是必填的',
           trigger: 'blur',
@@ -180,8 +180,8 @@ export default {
   },
   mounted(){
     const localData = messauthManager.getMessageAuth()
-    this.dialogForm.hissCreateUserId = localData.currentUser.userId || ''
-    this.dialogForm.hissCreateUserName = localData.currentUser.userName || ''
+    this.dialogForm.itxinfeiCreateUserId = localData.currentUser.userId || ''
+    this.dialogForm.itxinfeiCreateUserName = localData.currentUser.userName || ''
   },
   watch:{
     flowInfo:function (newVal,oldVal){
@@ -276,9 +276,9 @@ export default {
           // 构建用户信息
           let messageAuth = {
             currentUser:{
-              userId:this.dialogForm.hissCreateUserId,
-              userName:this.dialogForm.hissCreateUserName,
-              userGroups:this.dialogForm.hissCreateUserGroups
+              userId:this.dialogForm.itxinfeiCreateUserId,
+              userName:this.dialogForm.itxinfeiCreateUserName,
+              userGroups:this.dialogForm.itxinfeiCreateUserGroups
             }
           }
           // 构建变量信息
@@ -290,7 +290,7 @@ export default {
             }
           }
           // 查找task信息
-          let task = this.findTaskUserName(this.dialogForm.hissCreateUserId);
+          let task = this.findTaskUserName(this.dialogForm.itxinfeiCreateUserId);
           if(!task&&this.flowInfo){
             this.dialogFormVisible=false
             this.$notify.warning({

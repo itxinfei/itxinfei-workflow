@@ -83,7 +83,7 @@ const transform: AxiosTransform = {
       formatRequestDate(data)
     }
     // 自动拼接头信息
-    const messageAuth = { tenant: 'tenant_hiss' }
+    const messageAuth = { tenant: 'tenant_itxinfei' }
     let temp = localStorage.getItem('user')
     try {
       temp = eval(`(${temp})`)

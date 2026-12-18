@@ -30,11 +30,11 @@
           <b>流程发起人设置</b>
           <span>当前流程发起时，发起节点的办理人自动填充为谁</span>
         </div>
-        <el-radio-group v-model="hissBusinessStarterUserType">
+        <el-radio-group v-model="itxinfeiBusinessStarterUserType">
           <el-radio label="currentLoginUser">当前登录人</el-radio>
           <el-radio label="fixedUser">固定发起人</el-radio>
         </el-radio-group><br/>
-        <el-button v-if="hissBusinessStarterUserType=='fixedUser'" icon="Plus"  @click="this.$.refs.fixedUser.show()">选择人员</el-button>
+        <el-button v-if="itxinfeiBusinessStarterUserType=='fixedUser'" icon="Plus"  @click="this.$.refs.fixedUser.show()">选择人员</el-button>
         <el-tag
             v-for="tag in fixedUserResult"
             :key="tag.name"
@@ -92,7 +92,7 @@ export default {
       drawer:false,
       fixedUserResult:[],
       useUserResult:[{id:'',name:'所有人'}],
-      hissBusinessStarterUserType:'currentLoginUser'
+      itxinfeiBusinessStarterUserType:'currentLoginUser'
     }
   },
   watch:{
@@ -112,7 +112,7 @@ export default {
       let nodeConfig = this.config.nodeConfig[this.id]||{};
       nodeConfig.fixedUser=this.fixedUserResult
       nodeConfig.useUser=this.useUserResult
-      nodeConfig.hissBusinessStarterUserType=this.hissBusinessStarterUserType
+      nodeConfig.itxinfeiBusinessStarterUserType=this.itxinfeiBusinessStarterUserType
       updateElementName(this.bpmnModeler,this.element,this.businessObject,this.name)
       this.config.nodeConfig[this.id]=nodeConfig
       this.$refs.fConfig.saveForm()
@@ -136,7 +136,7 @@ export default {
       if(this.useUserResult.length==0){
         this.useUserResult.push({id:'',name:'所有人'})
       }
-      this.hissBusinessStarterUserType=nodeConfig.hissBusinessStarterUserType||'currentLoginUser'
+      this.itxinfeiBusinessStarterUserType=nodeConfig.itxinfeiBusinessStarterUserType||'currentLoginUser'
       this.name = this.businessObject.get('name')
       if(this.drawer){
         this.$nextTick(()=>{

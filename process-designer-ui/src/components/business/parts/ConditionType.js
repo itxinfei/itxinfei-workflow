@@ -7,7 +7,7 @@ import {jsx} from "@bpmn-io/properties-panel/preact/jsx-runtime";
 const component = {
   id: 'conditionType',
   component: FieldCommonSelect,
-  filedName:Constants.hissBusinessConditionType,
+  filedName:Constants.itxinfeiBusinessConditionType,
   filedType:'string',
   defaultValue:Constants.values.defaultCondition,
   getOptions :function(translate) {

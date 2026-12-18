@@ -95,7 +95,7 @@ const router = useRouter()
 // --------------
 const toHandleProcess = (id) => {
   const params = { id }
-  router.push({ name: 'hissProcessHandle', query: params })
+  router.push({ name: 'itxinfeiProcessHandle', query: params })
 }
 const toDeleteProcess = (id) => {
   emit('handleDelete', id)

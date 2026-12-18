@@ -1,7 +1,7 @@
 <!-- 表单列表 -->
 <template>
-  <el-card class="hiss-form-search-card" shadow="hover">
-    <div class="hiss-form-search">
+  <el-card class="itxinfei-workflow-form-search-card" shadow="hover">
+    <div class="itxinfei-workflow-form-search">
       <el-row :gutter="10">
         <template v-for="(item, index) in tableField">
           <el-col
@@ -26,7 +26,7 @@
     </div>
     <el-button
       type="primary"
-      class="hiss-form-new-b"
+      class="itxinfei-workflow-form-new-b"
       icon="Plus"
       @click="handleAdd"
       >新 增</el-button
@@ -61,7 +61,7 @@
       </template>
     </el-table-column>
   </el-table>
-  <div class="hiss-page-body">
+  <div class="itxinfei-workflow-page-body">
     <el-pagination
       v-model:current-page="page.current"
       v-model:page-size="page.pageSize"
@@ -235,37 +235,37 @@ export default {
 </script>
 
 <style scoped>
-.hiss-form-search-card {
+.itxinfei-workflow-form-search-card {
   margin-bottom: 18px;
 }
 .el-form-item {
   margin-bottom: 0px;
 }
-.hiss-form-new-b {
+.itxinfei-workflow-form-new-b {
   float: right;
   margin-bottom: 18px;
 }
-.hiss-form-search {
+.itxinfei-workflow-form-search {
   width: 90%;
   float: left;
   overflow: hidden;
   margin-bottom: 18px;
 }
-.hiss-page-body {
+.itxinfei-workflow-page-body {
   margin: 15px 5px;
   text-align: right;
   overflow: hidden;
 }
-.hiss-page-body .el-pagination {
+.itxinfei-workflow-page-body .el-pagination {
   float: right;
   overflow: hidden;
 }
-.hiss-form-title {
+.itxinfei-workflow-form-title {
   float: left;
   height: 40px;
   line-height: 40px;
 }
-.hiss-form-config {
+.itxinfei-workflow-form-config {
   float: right;
   font-size: 11px;
   font-weight: normal;

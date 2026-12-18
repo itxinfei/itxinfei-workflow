@@ -1,8 +1,8 @@
 <!-- // 绘制开发者流程 -->
 <template>
-  <div class="hiss-container-box">
+  <div class="itxinfei-workflow-container-box">
     <el-container>
-      <el-header class="hiss-header" style="padding-top: 9px">
+      <el-header class="itxinfei-workflow-header" style="padding-top: 9px">
         <el-button-group style="line-height: 50px; float: left">
           <el-tooltip content="保存" placement="bottom" effect="light">
             <el-button size="small" @click="handleSaveShow">
@@ -140,18 +140,18 @@
           inactive-text="源码模式"
         />
       </el-header>
-      <el-main class="hiss-main">
+      <el-main class="itxinfei-workflow-main">
         <div
           :class="{ show: designViewer, hide: !designViewer, designBody: true }"
         >
-          <div id="container" class="hiss-container"></div>
-          <div id="properties" class="hiss-properties"></div>
+          <div id="container" class="itxinfei-workflow-container"></div>
+          <div id="properties" class="itxinfei-workflow-properties"></div>
         </div>
         <div
           :class="{
             hide: designViewer,
             show: !designViewer,
-            'hiss-code-body': true,
+            'itxinfei-workflow-code-body': true,
           }"
         >
           <highlightjs
@@ -366,7 +366,7 @@ export default {
       e.preventDefault();
       if (is(e.element, "bpmn:UserTask")) {
         let businessObject = getBusinessObject(e.element);
-        let hissType = businessObject.get("hissType");
+        let itxinfeiType = businessObject.get("itxinfeiType");
         e.element.translate = this.bpmnModeler.get("translate");
         this.$refs.userTask.show(this.bpmnModeler, businessObject, e.element);
         this.selectElement.id = e.element.id;
@@ -444,13 +444,13 @@ export default {
         'xmlns:tns="http://www.activiti.org/testm1685269119653" ' +
         'xmlns:xsd="http://www.w3.org/2001/XMLSchema" ' +
         'xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ' +
-        'expressionLanguage="http://www.w3.org/1999/XPath" id="hiss_flow_' +
+        'expressionLanguage="http://www.w3.org/1999/XPath" id="itxinfei_flow_' +
         new Date().getTime() +
         '" name="" ' +
         'targetNamespace="http://www.activiti.org/testm1685269119653" typeLanguage="http://www.w3.org/2001/XMLSchema">' +
-        '<process id="hiss_process_' +
+        '<process id="itxinfei_process_' +
         new Date().getTime() +
-        '" name="hiss_process" isExecutable="true">' +
+        '" name="itxinfei_process" isExecutable="true">' +
         '   <startEvent id="StartEvent_1"/>' +
         '<userTask id="Activity_1xi315o">\n' +
         "      <incoming>Flow_109kst5</incoming>\n" +
@@ -482,7 +482,7 @@ export default {
     },
     updateProcessId() {
       let rootElement;
-      let id = "hiss_process_12_" + new Date().getTime();
+      let id = "itxinfei_process_12_" + new Date().getTime();
       let elementRegistry = this.bpmnModeler.get("elementRegistry");
       let elements = elementRegistry._elements;
       for (let key in elements) {
@@ -679,33 +679,33 @@ body {
 .show {
   display: block;
 }
-.hiss-header {
+.itxinfei-workflow-header {
   border: none;
   background-color: #fefefe;
   height: 42px;
 }
-.hiss-code-body {
+.itxinfei-workflow-code-body {
   border-top: 1px solid #dfdfdf;
   height: calc(100vh - 55px);
   text-align: left;
   background-color: #f6f6f6;
 }
-.hiss-container-box {
+.itxinfei-workflow-container-box {
   height: 100vh;
   width: 100%;
   position: relative;
 }
-.hiss-main {
+.itxinfei-workflow-main {
   padding: 0px;
   margin: 0px;
 }
-.hiss-container {
+.itxinfei-workflow-container {
   border-top: 1px solid #dfdfdf;
   width: calc(100% - 263px);
   height: calc(100vh - 55px);
   float: left;
 }
-.hiss-properties {
+.itxinfei-workflow-properties {
   border: 1px solid #dfdfdf;
   height: calc(100vh - 53px);
   width: 260px;

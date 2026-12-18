@@ -32,130 +32,130 @@
         <div class="hp-flow-button">
           <el-tooltip :content="buttons.approve.label+'当前任务节点的信息，流程将流转到下一个节点执行'"
                       placement="bottom" effect="light">
-            <el-button v-show="approveShow()" size="small" type="success" @click="handlerApprove" class="hiss-handler-button hiss-approve">
+            <el-button v-show="approveShow()" size="small" type="success" @click="handlerApprove" class="itxinfei-workflow-handler-button itxinfei-workflow-approve">
               <Stamp :size="14"/>
               {{ buttons.approve.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="buttons.reject.label+'当前任务节点的信息'" placement="bottom" effect="light">
-            <el-button v-show="rejectShow()" size="small" type="success" @click="handlerReject" class="hiss-handler-button hiss-reject">
+            <el-button v-show="rejectShow()" size="small" type="success" @click="handlerReject" class="itxinfei-workflow-handler-button itxinfei-workflow-reject">
               <XCircle :size="14"/>
               {{ buttons.reject.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="buttons.rollback.label+'当前任务，并回退到之前任意节点'" placement="bottom"
                       effect="light">
-            <el-button v-show="rollbackShow()" size="small" type="success" @click="handlerRollback" class="hiss-handler-button hiss-rollback">
+            <el-button v-show="rollbackShow()" size="small" type="success" @click="handlerRollback" class="itxinfei-workflow-handler-button itxinfei-workflow-rollback">
               <EyeOff :size="14"/>
               {{ buttons.rollback.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="'把当前任务'+buttons.delegate.label+'给另外一个用户审批'" placement="bottom"
                       effect="light">
-            <el-button v-show="delegateShow()" size="small" type="success" @click="handlerDelegate" class="hiss-handler-button hiss-delegate">
+            <el-button v-show="delegateShow()" size="small" type="success" @click="handlerDelegate" class="itxinfei-workflow-handler-button itxinfei-workflow-delegate">
               <Figma :size="14"/>
               {{ buttons.delegate.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip content="把当前信息转给另外一个人查看" placement="bottom" effect="light">
-            <el-button v-show="ccShow()" size="small" type="success" @click="handlerCc" class="hiss-handler-button hiss-cc">
+            <el-button v-show="ccShow()" size="small" type="success" @click="handlerCc" class="itxinfei-workflow-handler-button itxinfei-workflow-cc">
               <CreativeCommons :size="14"/>
               {{ buttons.cc.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip content="把当前信息转给另外一个人查看，需要他人知晓" placement="bottom" effect="light">
-            <el-button v-show="notificationShow()" size="small" type="success" @click="handlerNotification" class="hiss-handler-button hiss-notification">
+            <el-button v-show="notificationShow()" size="small" type="success" @click="handlerNotification" class="itxinfei-workflow-handler-button itxinfei-workflow-notification">
               <XCircle :size="14"/>
               {{ buttons.notification.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="'对于'+buttons.notification.label+'的信息进行知晓处理'" placement="bottom"
                       effect="light">
-            <el-button v-show="readShow()" size="small" type="success" @click="handlerRead" class="hiss-handler-button hiss-read">
+            <el-button v-show="readShow()" size="small" type="success" @click="handlerRead" class="itxinfei-workflow-handler-button itxinfei-workflow-read">
               <UserPlus :size="14"/>
               {{ buttons.read.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="'多人审批时，'+buttons.claim.label+'一个未分配的任务'" placement="bottom" effect="light">
-            <el-button v-show="claimShow()" size="small" type="success" @click="handlerClaim" class="hiss-handler-button hiss-claim">
+            <el-button v-show="claimShow()" size="small" type="success" @click="handlerClaim" class="itxinfei-workflow-handler-button itxinfei-workflow-claim">
               <CornerUpLeft :size="14"/>
               {{ buttons.claim.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="'多人审批时，'+buttons.unclaim.label+'一个任务'" placement="bottom" effect="light">
-            <el-button v-show="unclaimShow()" size="small" type="success" @click="handlerUnclaim" class="hiss-handler-button hiss-unclaim">
+            <el-button v-show="unclaimShow()" size="small" type="success" @click="handlerUnclaim" class="itxinfei-workflow-handler-button itxinfei-workflow-unclaim">
               <CornerUpRight :size="14"/>
               {{ buttons.unclaim.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip content="把当前任务转给另一人，审批之后当前人再审批" placement="bottom" effect="light">
-            <el-button v-show="beforeSignShow()" size="small" type="warning" @click="handlerBeforeSign" class="hiss-handler-button hiss-before-sign">
+            <el-button v-show="beforeSignShow()" size="small" type="warning" @click="handlerBeforeSign" class="itxinfei-workflow-handler-button itxinfei-workflow-before-sign">
               <UserPlus :size="14"/>
               {{ buttons.before_sign.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip content="当前审批人审批后，还要加签的人审批" placement="bottom" effect="light">
-            <el-button v-show="afterSignShow()" size="small" type="warning" @click="handlerAfterSign" class="hiss-handler-button hiss-after-sign">
+            <el-button v-show="afterSignShow()" size="small" type="warning" @click="handlerAfterSign" class="itxinfei-workflow-handler-button itxinfei-workflow-after-sign">
               <UserPlus :size="14"/>
               {{ buttons.after_sign.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip content="当前并行审批人员中加签新的人审批" placement="bottom" effect="light">
-            <el-button v-show="parallelSignShow()" size="small" type="warning" @click="handlerParallelSign" class="hiss-handler-button hiss-parallel-sign">
+            <el-button v-show="parallelSignShow()" size="small" type="warning" @click="handlerParallelSign" class="itxinfei-workflow-handler-button itxinfei-workflow-parallel-sign">
               <UserPlus :size="14"/>
               {{ buttons.parallel_sign.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="buttons.jump.label+'当前流程节点中任意节点'" placement="bottom" effect="light">
-            <el-button v-show="jumpShow()" size="small" type="success" @click="handlerJump" class="hiss-handler-button hiss-jump">
+            <el-button v-show="jumpShow()" size="small" type="success" @click="handlerJump" class="itxinfei-workflow-handler-button itxinfei-workflow-jump">
               <RedoDot :size="14"/>
               {{ buttons.jump.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="buttons.trigger.label+'流程的事件、信号'" placement="bottom" effect="light">
-            <el-button v-show="triggerShow()" size="small" type="success" @click="handlerTrigger" class="hiss-handler-button hiss-trigger">
+            <el-button v-show="triggerShow()" size="small" type="success" @click="handlerTrigger" class="itxinfei-workflow-handler-button itxinfei-workflow-trigger">
               <Euro :size="14"/>
               {{ buttons.trigger.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="buttons.send.label+'流程给下一个人办理，既发起流程'" placement="bottom" effect="light">
-            <el-button size="small" v-show="sendShow()" @click="handlerFormSend" type="danger" class="hiss-handler-button hiss-send">
+            <el-button size="small" v-show="sendShow()" @click="handlerFormSend" type="danger" class="itxinfei-workflow-handler-button itxinfei-workflow-send">
               <Send :size="14"/>
               {{ buttons.send.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="buttons.draft.label+'只保存数据，不发起流程'" placement="bottom" effect="light">
-            <el-button size="small" v-show="draftShow()" @click="handlerFormDraft" type="info" warning plain class="hiss-handler-button hiss-draft">
+            <el-button size="small" v-show="draftShow()" @click="handlerFormDraft" type="info" warning plain class="itxinfei-workflow-handler-button itxinfei-workflow-draft">
               <Save :size="14"/>
               {{ buttons.draft.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="buttons.submit.label+'-重新提交表单数据，并发起审批'" placement="bottom" effect="light">
-            <el-button size="small" v-show="submitShow()" @click="handlerActionSubmit" type="danger" warning plain class="hiss-handler-button hiss-submit">
+            <el-button size="small" v-show="submitShow()" @click="handlerActionSubmit" type="danger" warning plain class="itxinfei-workflow-handler-button itxinfei-workflow-submit">
               <Crop :size="14"/>
               {{ buttons.submit.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="buttons.cancel.label+'一个任务'" placement="bottom" effect="light">
-            <el-button v-show="cancelShow()" size="small" type="success" @click="handlerCancel" class="hiss-handler-button hiss-cancel">
+            <el-button v-show="cancelShow()" size="small" type="success" @click="handlerCancel" class="itxinfei-workflow-handler-button itxinfei-workflow-cancel">
               <Delete :size="14"/>
               {{ buttons.cancel.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="'发起人'+buttons.withdraw.label+'发起的流程'" placement="bottom" effect="light">
-            <el-button v-show="withdrawShow()" size="small" type="success" @click="handlerWithdraw" class="hiss-handler-button bg-gradient1 hiss-withdraw">
+            <el-button v-show="withdrawShow()" size="small" type="success" @click="handlerWithdraw" class="itxinfei-workflow-handler-button bg-gradient1 itxinfei-workflow-withdraw">
               <Scaling :size="14"/>
               {{ buttons.withdraw.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="'发起人'+buttons.expedite.label+'当前办理人'" placement="bottom" effect="light">
-            <el-button v-show="expediteShow()" size="small" type="success" @click="handlerActionExpedite" class="hiss-handler-button bg-gradient1 hiss-expedite">
+            <el-button v-show="expediteShow()" size="small" type="success" @click="handlerActionExpedite" class="itxinfei-workflow-handler-button bg-gradient1 itxinfei-workflow-expedite">
               <AlarmCheck :size="14"/>
               {{ buttons.expedite.label }}
             </el-button>
           </el-tooltip>
           <el-tooltip :content="'重新发起该流程'" placement="bottom" effect="light">
-            <el-button v-show="restartShow()" size="small" type="success" @click="handlerActionRestart" class="hiss-handler-button bg-gradient1 hiss-restart">
+            <el-button v-show="restartShow()" size="small" type="success" @click="handlerActionRestart" class="itxinfei-workflow-handler-button bg-gradient1 itxinfei-workflow-restart">
               <ArrowUpRightFromCircle :size="14"/>
               {{ buttons.restart.label }}
             </el-button>

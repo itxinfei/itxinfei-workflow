@@ -1,0 +1,51 @@
+package com.itxinfei.workflow.process.activiti.handler.client.process.instance;
+
+import com.itxinfei.workflow.cmd.handler.CmdHandler;
+import com.itxinfei.workflow.handler.HandlerIdClientEnum;
+import com.itxinfei.workflow.message.Message;
+import com.itxinfei.workflow.message.MessageContext;
+import com.itxinfei.workflow.message.sys.ProcessInstanceMessage;
+import com.itxinfei.workflow.message.sys.pojo.ProcessInstance;
+import com.itxinfei.workflow.process.activiti.mapper.WorkflowUserAppMapper;
+import com.itxinfei.workflow.process.activiti.service.ProcessInstanceService;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+
+import java.util.List;
+
+
+/**
+ *
+ * @author: itxinfei
+ * @describe: 流程实例数据查询
+ * @date: 2022/12/28 10:10
+ */
+@Component
+@Slf4j
+public class CLI_ProcessInstanceListHandler implements CmdHandler<ProcessInstanceMessage> {
+    @Autowired
+    private WorkflowUserAppMapper itxinfeiUserAppMapper;
+    @Autowired
+    private ProcessInstanceService processInstanceService;
+
+    @Override
+    public void invoke(Message params, MessageContext messageContext) {
+        ProcessInstance palyload = (ProcessInstance)params.getPalyload();
+        boolean canQuery = isAdmin(params);
+        if(!canQuery){
+            List<String> userAppIdsList = itxinfeiUserAppMapper.getUserAppIdsList(palyload.getAdminId());
+            canQuery = userAppIdsList.contains(palyload.getTenantId());
+        }
+        if(canQuery) {
+            processInstanceService.listProcessInstance((ProcessInstanceMessage) params, messageContext);
+        }else{
+            messageContext.addError("msg","无权限操作");
+        }
+    }
+
+    @Override
+    public String getId() {
+        return HandlerIdClientEnum.CLI_PROCESS_INSTANCE_LIST.getId();
+    }
+}

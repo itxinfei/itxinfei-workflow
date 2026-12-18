@@ -62,7 +62,7 @@ const normalRouter = [
       },
       {
         path: 'newBis',
-        name: 'hissBisProcessAdd',
+        name: 'itxinfeiBisProcessAdd',
         component: () => import('@/pages/process/bis/newBis.vue'),
         meta: {
           title: '流程设计',
@@ -71,7 +71,7 @@ const normalRouter = [
       },
       {
         path: 'editBis',
-        name: 'hissBisProcessEdit',
+        name: 'itxinfeiBisProcessEdit',
         component: () => import('@/pages/process/bis/editBis.vue'),
         meta: {
           title: '流程设计',
@@ -80,7 +80,7 @@ const normalRouter = [
       },
       {
         path: 'editDev',
-        name: 'hissDevProcessEdit',
+        name: 'itxinfeiDevProcessEdit',
         component: () => import('@/pages/process/bis/editDev.vue'),
         meta: {
           title: '流程设计',
@@ -89,7 +89,7 @@ const normalRouter = [
       },
       {
         path: 'newDev',
-        name: 'hissDevProcessAdd',
+        name: 'itxinfeiDevProcessAdd',
         component: () => import('@/pages/process/bis/newDev.vue'),
         meta: {
           title: '流程设计',
@@ -117,7 +117,7 @@ const normalRouter = [
       },
       {
         path: 'handle',
-        name: 'hissProcessHandle',
+        name: 'itxinfeiProcessHandle',
         component: () => import('@/pages/process/instance/handle.vue'),
         meta: {
           title: '流程设计',

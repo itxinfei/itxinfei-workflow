@@ -13,7 +13,7 @@
        <div class="c1">条件</div><div class="c2">值1</div><div class="c3">值2</div>
       </div>
     </div>
-    <div :class="{line : true,'hiss-bg':idx%2==0 }" v-for="(field,idx) in form.fields">
+    <div :class="{line : true,'itxinfei-workflow-bg':idx%2==0 }" v-for="(field,idx) in form.fields">
       <div class="line-title">{{field.fieldLabel}}</div>
       <div class="line-body">
         <div class="c1"><el-select
@@ -164,7 +164,7 @@ export default {
   float: right;
   font-size: 12px;
 }
-.hiss-bg {
+.itxinfei-workflow-bg {
   background-color: #efefef;
 }
 </style>

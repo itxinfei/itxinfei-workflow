@@ -4,7 +4,7 @@ import Constants from "@/components/business/constants";
 const component = {
   id: 'singleApproveUserType',
   component: FieldCommonSelect,
-  filedName:Constants.hissBusinessSingleUserType,
+  filedName:Constants.itxinfeiBusinessSingleUserType,
   filedType:'string',
   defaultValue:Constants.values.singleUserTypeDirectLeader,
   getOptions :function(translate) {

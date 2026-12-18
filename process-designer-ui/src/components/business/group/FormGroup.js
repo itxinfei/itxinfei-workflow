@@ -34,8 +34,8 @@ function FormGroupProps(props) {
         return;
     }
     let businessObject = getBusinessObject(element);
-    let hissType = businessObject.get('hissType');
-    let hissConf = businessConfig[hissType]
+    let itxinfeiType = businessObject.get('itxinfeiType');
+    let itxinfeiConf = businessConfig[itxinfeiType]
     const bpmnFactory = injector.get('bpmnFactory'),
         commandStack = injector.get('commandStack');
     const translate = injector.get('translate');
@@ -46,7 +46,7 @@ function FormGroupProps(props) {
     const forms = getRootElementProperties(rootElement,'formConfig')
     // 判断节点是否可以新增
     let addFun;
-    if(canAddForm(hissType)){
+    if(canAddForm(itxinfeiType)){
         addFun = addFactoryProperty({
             bpmnFactory,
             commandStack,
@@ -65,7 +65,7 @@ function FormGroupProps(props) {
         // 如果不是自己添加的表单，则不能删
         let remove;
         // 设置默认的表单权限，如果是自己添加的，则为编辑，或者按照节点类型来设置
-        let defaultFormAuthValue = hissConf.defaultFormAuth
+        let defaultFormAuthValue = itxinfeiConf.defaultFormAuth
         if(formData.node == element.id){
             defaultFormAuthValue = Constants.values.formFieldAuthEdit
             remove =  removeFactoryProperty({

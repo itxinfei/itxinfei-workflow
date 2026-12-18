@@ -49,10 +49,10 @@ export default class CustomBisContextPadProvider extends ContextPadProvider {
 
       function appendStart(event, element) {
         var shape = elementFactory.createShape(assign({ type: type }, options));
-        if(options&&options.hissType){
-          shape.di.bpmnElement.$attrs['hissType' ] = options.hissType;
-          shape.di.bpmnElement.$attrs['hissTypeName' ] = businessConfig[options.hissType]['name'];
-          shape.di.bpmnElement.$attrs['hissColor' ] = businessConfig[options.hissType]['bgColor'];
+        if(options&&options.itxinfeiType){
+          shape.di.bpmnElement.$attrs['itxinfeiType' ] = options.itxinfeiType;
+          shape.di.bpmnElement.$attrs['itxinfeiTypeName' ] = businessConfig[options.itxinfeiType]['name'];
+          shape.di.bpmnElement.$attrs['itxinfeiColor' ] = businessConfig[options.itxinfeiType]['bgColor'];
         }
         create.start(event, shape, {
           source: element
@@ -61,10 +61,10 @@ export default class CustomBisContextPadProvider extends ContextPadProvider {
 
       var append = function(event, element) {
         var shape = elementFactory.createShape(assign({ type: type }, options));
-        if(options&&options.hissType){
-          shape.di.bpmnElement.$attrs['hissType' ] = options.hissType;
-          shape.di.bpmnElement.$attrs['hissTypeName' ] = businessConfig[options.hissType]['name'];
-          shape.di.bpmnElement.$attrs['hissColor' ] = businessConfig[options.hissType]['bgColor'];
+        if(options&&options.itxinfeiType){
+          shape.di.bpmnElement.$attrs['itxinfeiType' ] = options.itxinfeiType;
+          shape.di.bpmnElement.$attrs['itxinfeiTypeName' ] = businessConfig[options.itxinfeiType]['name'];
+          shape.di.bpmnElement.$attrs['itxinfeiColor' ] = businessConfig[options.itxinfeiType]['bgColor'];
         }
         _autoPlace.append(element, shape);
       };
@@ -83,49 +83,49 @@ export default class CustomBisContextPadProvider extends ContextPadProvider {
     assign(actions, {
       'append.starter' : appendAction(
           'bpmn:UserTask',
-          'hiss-task-p-starter',
+          'itxinfei-workflow-task-p-starter',
           translate('Append starterTask'),
-          {hissType:'starter' }
+          {itxinfeiType:'starter' }
       )})
 
     assign(actions, {
       'append.single' : appendAction(
           'bpmn:UserTask',
-          'hiss-task-p-single',
+          'itxinfei-workflow-task-p-single',
           translate('Append singleTask'),
-          {hissType:'singleApprove' }
+          {itxinfeiType:'singleApprove' }
       )})
 
     assign(actions, {
       'append.multiple' : appendAction(
           'bpmn:UserTask',
-          'hiss-task-p-multiple',
+          'itxinfei-workflow-task-p-multiple',
           translate('Append multipleTask'),
-          {hissType:'multipleApprove' }
+          {itxinfeiType:'multipleApprove' }
       )})
 
     assign(actions, {
       'append.notifier' : appendAction(
           'bpmn:UserTask',
-          'hiss-task-p-notifier',
+          'itxinfei-workflow-task-p-notifier',
           translate('Append notifierTask'),
-          {hissType:'notifier' }
+          {itxinfeiType:'notifier' }
       )})
 
     assign(actions, {
       'append.condition' : appendAction(
           'bpmn:UserTask',
-          'hiss-task-p-condition',
+          'itxinfei-workflow-task-p-condition',
           translate('Append conditionTask'),
-          {hissType:'condition' }
+          {itxinfeiType:'condition' }
       )})
 
     assign(actions, {
       'append.cc' : appendAction(
           'bpmn:UserTask',
-          'hiss-task-p-cc',
+          'itxinfei-workflow-task-p-cc',
           translate('Append ccTask'),
-          {hissType:'cc' }
+          {itxinfeiType:'cc' }
       )})
 
     return actions;

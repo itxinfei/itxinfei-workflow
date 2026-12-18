@@ -1,0 +1,60 @@
+package com.itxinfei.workflow.process.activiti.handler.processinstance;
+
+import cn.hutool.core.bean.BeanUtil;
+import com.itxinfei.workflow.cmd.handler.CmdHandler;
+import com.itxinfei.workflow.handler.HandlerIdClientEnum;
+import com.itxinfei.workflow.message.Message;
+import com.itxinfei.workflow.message.MessageContext;
+import com.itxinfei.workflow.message.sender.processinstance.WorkflowProcessInstanceMessage;
+import com.itxinfei.workflow.process.activiti.dto.processinstance.VariableInstanceDTO;
+import org.activiti.api.model.shared.model.VariableInstance;
+import org.activiti.api.process.model.builders.ProcessPayloadBuilder;
+import org.activiti.api.process.runtime.ProcessRuntime;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.concurrent.ConcurrentHashMap;
+
+;
+
+/**
+ * ProcessInstanceVariables
+ *
+ * @author: itxinfei
+ * @describe: 流程实例变量
+ * @date: 2022/12/28 10:10
+ */
+
+@Component
+public class PI_VariablesHandler implements CmdHandler<WorkflowProcessInstanceMessage> {
+
+    @Autowired
+    private ProcessRuntime processRuntime;
+
+    @Override
+    public void invoke(Message params, MessageContext messageContext) {
+        WorkflowProcessInstanceMessage palyload = (WorkflowProcessInstanceMessage) params.getPalyload();
+        List<VariableInstance> variableInstance = processRuntime.variables(ProcessPayloadBuilder
+                .variables()
+                .withProcessInstanceId(palyload.getId())
+                .build());
+        List<VariableInstanceDTO> res = new ArrayList<>();
+        for (VariableInstance index : variableInstance) {
+            VariableInstanceDTO variableInstanceDTO = new VariableInstanceDTO();
+            BeanUtil.copyProperties(index, variableInstanceDTO);
+            res.add(variableInstanceDTO);
+        }
+        messageContext.setResult(new ConcurrentHashMap<>() {
+            {
+                put("variable", res);
+            }
+        });
+    }
+
+    @Override
+    public String getId() {
+        return HandlerIdClientEnum.PI_VARIABLES.getId();
+    }
+}

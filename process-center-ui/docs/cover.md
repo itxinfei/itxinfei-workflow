@@ -1,10 +1,10 @@
 ![logo](_media/icon.png)
 
-> czri-admin 是由传智研究院研发的基于vue3.x+vite的一套后台基础架构
-- 使用vue最新技术栈：Vue3.x + TypeScript + Vite + pinia
+> itxinfei-workflow 流程中心前端，基于 Vue 3 + Vite 的低代码流程平台界面
+- 使用 Vue 最新技术栈：Vue 3 + TypeScript + Vite + Pinia
 - Prettier 统一代码格式
-- ESlint 检查代码质量和风格问题。
+- ESLint 检查代码质量和风格问题
 
-[Git](http://git.itcast.cn/development/czri-admin)
-[预览](https://czri-admin.itheima.net/)
+[源码仓库](https://gitee.com/itxinfei/itxinfei-workflow)
+[在线预览](https://itxinfei-workflow.pages.dev/)
 [快速开始](/zh-cn/)

@@ -3,7 +3,7 @@ import Constants from "@/components/business/constants";
 const component = {
   id: 'starterFixedPeople',
   component: FieldProps,
-  filedName:Constants.hissBusinessStarterFixedUser,
+  filedName:Constants.itxinfeiBusinessStarterFixedUser,
   filedType:'string'
 }
 

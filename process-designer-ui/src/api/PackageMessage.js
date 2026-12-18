@@ -4,7 +4,7 @@ export function packageMessage(messageId,data,messageAuth) {
     return {
         id: messageId,
         messageAuth: {
-            tenant: 'tenant_hiss',
+            tenant: 'tenant_itxinfei',
             ...auth
         },
         palyload: data

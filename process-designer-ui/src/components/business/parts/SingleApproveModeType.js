@@ -4,7 +4,7 @@ import Constants from "@/components/business/constants";
 const component = {
   id: 'singleApproveModeType',
   component: FieldCommonSelect,
-  filedName:Constants.hissBusinessSingleMode,
+  filedName:Constants.itxinfeiBusinessSingleMode,
   filedType:'string',
   defaultValue:Constants.values.singleModeManual,
   getOptions :function(translate) {

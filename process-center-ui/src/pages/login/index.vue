@@ -7,7 +7,7 @@
         <div class="login-container">
           <div class="title-container">
             <h1 class="title">
-              <img src="@/assets/test-img/hiss_logo.png" alt="" class="logo" />
+              <img src="@/assets/test-img/itxinfei_logo.png" alt="" class="logo" />
             </h1>
           </div>
           <login2 v-if="type === 'login'" />

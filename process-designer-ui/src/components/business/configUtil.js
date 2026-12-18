@@ -1,4 +1,4 @@
 
-export function canAddForm(hissType){
-    return hissType=='starter'||hissType=='singleApprove'||hissType=='multipleApprove'
+export function canAddForm(itxinfeiType){
+    return itxinfeiType=='starter'||itxinfeiType=='singleApprove'||itxinfeiType=='multipleApprove'
 }

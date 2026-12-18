@@ -38,7 +38,7 @@ app.request = request
 app.use(ElementPlus)
 app.use(hljsVuePlugin)
 app.use(router)
-window['hissProcess'] = app
+window['itxinfeiProcess'] = app
 
 export default app
 app.mount('#app')

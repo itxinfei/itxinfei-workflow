@@ -4,7 +4,7 @@ import Constants from "@/components/business/constants";
 const component = {
   id: 'singleApproveDesignatedList',
   component: FieldProps,
-  filedName:Constants.hissBusinessSingleUserList,
+  filedName:Constants.itxinfeiBusinessSingleUserList,
   filedType:'string',
 }
 

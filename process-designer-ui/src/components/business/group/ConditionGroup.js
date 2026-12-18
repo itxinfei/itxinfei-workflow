@@ -29,8 +29,8 @@ function ConditionGroupProps(props) {
         return;
     }
     let businessObject = getBusinessObject(element);
-    let hissType = businessObject.get('hissType');
-    let hissConf = businessConfig[hissType]
+    let itxinfeiType = businessObject.get('itxinfeiType');
+    let itxinfeiConf = businessConfig[itxinfeiType]
     const bpmnFactory = injector.get('bpmnFactory'),
         commandStack = injector.get('commandStack');
     const translate = injector.get('translate');

@@ -5,7 +5,7 @@ import messauthManager from './user'
 axios.defaults.headers['Content-Type'] = 'application/json;charset=utf-8'
 
 const getBaseURL = () => {
-    const BASEURL = window['HISS_URL'] || 'http://localhost:8081/';
+    const BASEURL = window['ITXINFEI_URL'] || 'http://localhost:8081/';
     console.log('初始化服务器地址：',BASEURL)
     return BASEURL
 }

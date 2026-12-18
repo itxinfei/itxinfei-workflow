@@ -1,0 +1,21 @@
+package com.itxinfei.workflow.message.sys;
+
+import com.itxinfei.workflow.message.Message;
+import com.itxinfei.workflow.message.MessageAuth;
+import com.itxinfei.workflow.message.MessageConfig;
+import com.itxinfei.workflow.message.sys.pojo.ProcessCategory;
+import com.itxinfei.workflow.message.sys.pojo.ProcessModel;
+import lombok.Data;
+
+/**
+ *
+ * @author: itxinfei
+ * @date: 2022/12/28 10:10
+ */
+@Data
+public class ProcessModelMessage implements Message<ProcessModel> {
+    private String id;
+    private MessageAuth messageAuth;
+    private ProcessModel palyload;
+    private MessageConfig messageConfig;
+}

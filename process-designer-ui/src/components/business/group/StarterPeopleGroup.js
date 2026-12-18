@@ -32,7 +32,7 @@ function StarterPeopleGroupProps(props) {
         commandStack = injector.get('commandStack');
     const translate = injector.get('translate');
     const businessObject = getBusinessObject(element);
-    let fieldType = getExtensionElementsAndName(businessObject,'activiti:Field',Constants.hissBusinessStarterUserType);
+    let fieldType = getExtensionElementsAndName(businessObject,'activiti:Field',Constants.itxinfeiBusinessStarterUserType);
     if(fieldType&&fieldType.length){
         fieldType = fieldType[0].string || fieldType[0].stringValue || fieldType[0].expression;
     }

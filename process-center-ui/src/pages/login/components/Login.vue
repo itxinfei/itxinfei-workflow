@@ -72,7 +72,7 @@ const loadSt = ref(false)
 const INITIAL_DATA = {
   phone: '',
   account: 'demo',
-  password: '888itcast.CN764%...',
+  password: '888itxinfei.CN764%...',
   verifyCode: '',
   checked: false
 }

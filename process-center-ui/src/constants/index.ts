@@ -1,5 +1,5 @@
 import proxy from '@/config/proxy'
-export const getHissBaseUrl = () => {
+export const getWorkflowBaseUrl = () => {
   const env = import.meta.env.MODE || 'development'
   // 如果是mock模式 或 没启用直连代理 就不配置host 会走本地Mock拦截 或 Vite 代理
   const host = env === 'mock' || !proxy.isRequestProxy ? '' : proxy[env].host

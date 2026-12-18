@@ -1,11 +1,11 @@
 const CUSTORM_FIELDS = {
     'xxxFunction':'xxxFunction',//是否显示的按钮
     'xxxFunctionText':'xxxFunctionText',//按钮上显示的文字
-    'hissBusinessStarterUserType': 'hissBusinessStarterUserType',//'发起人的类型',
-    'hissBusinessStarterFixedUser': 'hissBusinessStarterFixedUser',//'固定的发起人或表达式',
-    'hissBusinessFormType':'hissBusinessFormType',// 表单类型，内外部的
+    'itxinfeiBusinessStarterUserType': 'itxinfeiBusinessStarterUserType',//'发起人的类型',
+    'itxinfeiBusinessStarterFixedUser': 'itxinfeiBusinessStarterFixedUser',//'固定的发起人或表达式',
+    'itxinfeiBusinessFormType':'itxinfeiBusinessFormType',// 表单类型，内外部的
     // =================== 单节点审批 ========================
-    'hissBusinessSingleMode':'hissBusinessSingleMode',// 办理类型，人工办理、自动通过、自动拒绝
+    'itxinfeiBusinessSingleMode':'itxinfeiBusinessSingleMode',// 办理类型，人工办理、自动通过、自动拒绝
     /**
      * 办理人类型：
      * 1、直属领导
@@ -16,12 +16,12 @@ const CUSTORM_FIELDS = {
      * 6、发起人自选
      * 7、发起人自己
      */
-    'hissBusinessSingleUserType':'hissBusinessSingleUserType',
-    'hissBusinessSingleUserList':'hissBusinessSingleUserList',// 指定人员、角色、部门、自选范围的存储值
+    'itxinfeiBusinessSingleUserType':'itxinfeiBusinessSingleUserType',
+    'itxinfeiBusinessSingleUserList':'itxinfeiBusinessSingleUserList',// 指定人员、角色、部门、自选范围的存储值
     // =================== 单节点审批 ========================
     'multipleApproveOrderType':'multipleApproveOrderType', // 多人审批模式
     // =================== 条件节点 ========================
-    'hissBusinessConditionType':'hissBusinessConditionType', // 条件类型，默认条件，普通条件
+    'itxinfeiBusinessConditionType':'itxinfeiBusinessConditionType', // 条件类型，默认条件，普通条件
 
 
     values:{

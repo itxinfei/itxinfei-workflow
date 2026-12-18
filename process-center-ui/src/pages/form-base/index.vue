@@ -43,7 +43,7 @@ const getInfo = async () => {
   const params = {
     id: 'GET_MY_FORM',
     messageAuth: {
-      tenant: 'tenant_hiss',
+      tenant: 'tenant_itxinfei',
       currentUser: {
         userId: '1',
         userName: '张三',
@@ -67,7 +67,7 @@ const submitHandle = async (tg?: string) => {
   const params = {
     id: 'CREATE_FORM_DIFINITION',
     messageAuth: {
-      tenant: 'tenant_hiss',
+      tenant: 'tenant_itxinfei',
       currentUser: {
         userId: '1',
         userName: '张三',

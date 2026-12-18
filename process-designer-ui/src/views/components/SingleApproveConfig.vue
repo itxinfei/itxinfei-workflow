@@ -17,7 +17,7 @@
             <b>单人办理方式</b>
             <span>流程走到当前节点时，采取什么行为进行处理</span>
           </div>
-          <el-radio-group v-model="hissBusinessSingleMode">
+          <el-radio-group v-model="itxinfeiBusinessSingleMode">
             <el-radio label="manual">人工审批</el-radio>
             <el-radio label="approval">自动通过</el-radio>
             <el-radio label="rejection">自动拒绝</el-radio>
@@ -29,7 +29,7 @@
             <b>多人办理方式</b>
             <span>流程走到当前节点时，采取什么行为进行处理</span>
           </div>
-          <el-radio-group v-model="hissBusinessMultipleMode">
+          <el-radio-group v-model="itxinfeiBusinessMultipleMode">
             <el-radio label="sequential">串签（按顺序以此审批）</el-radio>
             <el-radio label="parallel">并签（需要所有审批人同意）</el-radio>
             <el-radio label="or1">或签1（一人同意即可）</el-radio>
@@ -38,12 +38,12 @@
             <el-radio label="or5">或签5（>50%的人同意即可）</el-radio>
           </el-radio-group><br/>
         </div>
-        <div v-if="hissBusinessSingleMode=='manual'">
+        <div v-if="itxinfeiBusinessSingleMode=='manual'">
           <div class="title top30">
             <b>审批人为空时</b>
             <span>没有审批人、候选人时处理逻辑</span>
           </div>
-          <el-radio-group v-model="hissBusinessNullNodeMode">
+          <el-radio-group v-model="itxinfeiBusinessNullNodeMode">
             <el-radio label="1">直接通过</el-radio>
             <el-radio label="0">挂起</el-radio>
           </el-radio-group><br/>
@@ -51,7 +51,7 @@
             <b>办理人对象</b>
             <span>常用的办理人</span>
           </div>
-          <el-radio-group v-model="hissBusinessSingleUser" @change="singleUserChange">
+          <el-radio-group v-model="itxinfeiBusinessSingleUser" @change="singleUserChange">
             <el-radio v-for="item in singleUserVariableList" :label="item.key">{{item.description}}</el-radio>
           </el-radio-group>
           <br/>
@@ -143,10 +143,10 @@ export default {
       name:'',
       showTab:'base',
       drawer:false,
-      hissBusinessSingleMode:'manual',
-      hissBusinessMultipleMode:'sequential',
-      hissBusinessNullNodeMode:'0',// 节点为空时对应的处理方式
-      hissBusinessSingleUser: '',
+      itxinfeiBusinessSingleMode:'manual',
+      itxinfeiBusinessMultipleMode:'sequential',
+      itxinfeiBusinessNullNodeMode:'0',// 节点为空时对应的处理方式
+      itxinfeiBusinessSingleUser: '',
       singleUserVariableList:[],// 可用的自定变量
       singleUserVariableTypeList:[],// 自定义的变量类型
       // 当前是那种模式
@@ -235,11 +235,11 @@ export default {
         return
       }
       let nodeConfig = this.config.nodeConfig[this.id]||{};
-      nodeConfig.hissBusinessSingleUser=this.hissBusinessSingleUser
-      nodeConfig.hissBusinessSingleMode=this.hissBusinessSingleMode
-      nodeConfig.hissBusinessMultipleMode=this.hissBusinessMultipleMode
-      nodeConfig.hissBusinessNullNodeMode=this.hissBusinessNullNodeMode
-      if(this.hissBusinessSingleMode=='manual'){
+      nodeConfig.itxinfeiBusinessSingleUser=this.itxinfeiBusinessSingleUser
+      nodeConfig.itxinfeiBusinessSingleMode=this.itxinfeiBusinessSingleMode
+      nodeConfig.itxinfeiBusinessMultipleMode=this.itxinfeiBusinessMultipleMode
+      nodeConfig.itxinfeiBusinessNullNodeMode=this.itxinfeiBusinessNullNodeMode
+      if(this.itxinfeiBusinessSingleMode=='manual'){
         nodeConfig.selectMode=JSON.parse(JSON.stringify(this.selectMode))
       }else{
         delete nodeConfig.selectMode
@@ -266,10 +266,10 @@ export default {
     async initPanel() {
       let nodeConfig = this.config.nodeConfig[this.id] || {};
       this.name = this.businessObject.get('name')
-      this.hissBusinessSingleUser = nodeConfig.hissBusinessSingleUser || ''
-      this.hissBusinessSingleMode = nodeConfig.hissBusinessSingleMode || 'manual'
-      this.hissBusinessMultipleMode = nodeConfig.hissBusinessMultipleMode || 'sequential'
-      this.hissBusinessMultipleMode=nodeConfig.hissBusinessMultipleMode||'1'
+      this.itxinfeiBusinessSingleUser = nodeConfig.itxinfeiBusinessSingleUser || ''
+      this.itxinfeiBusinessSingleMode = nodeConfig.itxinfeiBusinessSingleMode || 'manual'
+      this.itxinfeiBusinessMultipleMode = nodeConfig.itxinfeiBusinessMultipleMode || 'sequential'
+      this.itxinfeiBusinessMultipleMode=nodeConfig.itxinfeiBusinessMultipleMode||'1'
       if (this.drawer) {
         this.$nextTick(() => {
           this.$refs.fConfig.initForm(this.id)
@@ -295,7 +295,7 @@ export default {
       this.selectMode={}
       for (let i = 0; i < this.singleUserVariableList.length; i++) {
         let temp = this.singleUserVariableList[i];
-        if(temp.key==this.hissBusinessSingleUser){
+        if(temp.key==this.itxinfeiBusinessSingleUser){
           let modeName = temp.methodType.type;
           for (let j = 0; j < this.singleUserVariableTypeList.length; j++) {
             let tempType = this.singleUserVariableTypeList[j]

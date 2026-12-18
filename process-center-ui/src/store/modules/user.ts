@@ -27,13 +27,13 @@ export const useUserStore = defineStore('user', {
       this.token = token
     },
     async setUserInfo(data: any) {
-      const hissProcessUser = {
+      const itxinfeiProcessUser = {
         userId: data.uid,
         userName: data.username,
-        appId: 'tenant_hiss',
+        appId: 'tenant_itxinfei',
         admin: data.admin
       }
-      localStorage.setItem(PROCESS_AUTH_USER, JSON.stringify(hissProcessUser))
+      localStorage.setItem(PROCESS_AUTH_USER, JSON.stringify(itxinfeiProcessUser))
       this.userInfo = data
     },
     async getUserInfo() {

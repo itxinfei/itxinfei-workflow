@@ -34,8 +34,8 @@
     </div>
     <div
       :class="{
-        'hiss-show': currentStep === 1,
-        'hiss-hide': currentStep != 1
+        'itxinfei-workflow-show': currentStep === 1,
+        'itxinfei-workflow-hide': currentStep != 1
       }"
     >
       <t-enhanced-table
@@ -126,7 +126,7 @@
         </t-space>
       </t-card>
     </div>
-    <div class="hiss-step-button">
+    <div class="itxinfei-workflow-step-button">
       <t-space size="24px">
         <t-button
           v-if="currentStep > 0 && !loadSt"
@@ -330,18 +330,18 @@ export default {
 </script>
 
 <style scoped>
-.hiss-step-button {
+.itxinfei-workflow-step-button {
   width: 100%;
   text-align: center;
   margin: 30px auto;
   color: #ffffff;
 }
 
-.hiss-show {
+.itxinfei-workflow-show {
   display: block;
 }
 
-.hiss-hide {
+.itxinfei-workflow-hide {
   display: none;
 }
 .config p {

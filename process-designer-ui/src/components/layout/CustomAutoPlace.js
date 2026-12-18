@@ -67,7 +67,7 @@ export default function CustomAutoPlace(eventBus,modeling,canvas) {
         //     x: sourceTrbl.right + distance + element.width / 2,
         //     y: sourceMid.y
         // };
-        if(window['hiss_bis_dir']){
+        if(window['itxinfei_bis_dir']){
             var position = {
                 y: sourceTrbl.bottom + distance + element.height / 2,
                 x: sourceMid.x

@@ -1,0 +1,20 @@
+[
+  {
+    type:"menu",
+    menu: {
+      path: '/itxinfei-workflow-#itxinfei{groupId}',
+      component: "^Layout^",
+      meta: { title: '#itxinfei{groupName}', icon: 'excel', "noCache": false},
+      children: [
+        {
+          path: 'data-#itxinfei{dataId}',
+          component: "^() => import('@/views/form/FormSdk')^",
+          name: 'Data-#itxinfei{dataId}',
+          meta: { title: '#itxinfei{dataName}', icon: 'dashboard', affix: true, "noCache": false,
+            params: { id: '#itxinfei{dataId}', appId: '#itxinfei{app}' }
+          }
+        }
+      ]
+    }
+  }
+]

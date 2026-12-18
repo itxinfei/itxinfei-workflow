@@ -33,7 +33,7 @@ const config = {
 }
 
 function createDesign(config){
-    window['HISS_URL'] = config.serverUrl
+    window['ITXINFEI_URL'] = config.serverUrl
     const app = createApp(App)
     for (const [key, component] of Object.entries(ElementPlusIconsVue)) {
         app.component(key, component)
@@ -61,7 +61,7 @@ function createDesign(config){
         history,
         routes
     })
-    app.hissConfig = config
+    app.itxinfeiConfig = config
     app.request = request
     app.use(ElementPlus)
     app.use(hljsVuePlugin)

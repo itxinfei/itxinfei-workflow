@@ -579,7 +579,7 @@ const getFromDataDetails = async () => {
   const params = {
     id: 'GET_MY_FORM',
     messageAuth: {
-      tenant: 'tenant_hiss',
+      tenant: 'tenant_itxinfei',
       currentUser: {
         userId: '1',
         userName: '张三',
@@ -876,7 +876,7 @@ const cacheHandle = () => {
     const params = {
       id: 'SUBMIT_FORM_DATA',
       messageAuth: {
-        tenant: 'tenant_hiss',
+        tenant: 'tenant_itxinfei',
         currentUser: {
           userId: '1',
           userName: '张三',
@@ -900,7 +900,7 @@ const onSubmit = () => {
     const params = {
       id: 'SUBMIT_FORM_DATA',
       messageAuth: {
-        tenant: 'tenant_hiss',
+        tenant: 'tenant_itxinfei',
         currentUser: {
           userId: '1',
           userName: '张三',
@@ -934,7 +934,7 @@ const getFromInteDataes = () => {
     const params = {
       id: 'SUBMIT_FORM_DATA',
       messageAuth: {
-        tenant: 'tenant_hiss',
+        tenant: 'tenant_itxinfei',
         currentUser: {
           userId: '1',
           userName: '张三',
@@ -974,7 +974,7 @@ const updateFromData = () => {
     const params = {
       id: 'SUBMIT_FORM_DATA',
       messageAuth: {
-        tenant: 'tenant_hiss',
+        tenant: 'tenant_itxinfei',
         currentUser: {
           userId: '1',
           userName: '张三',

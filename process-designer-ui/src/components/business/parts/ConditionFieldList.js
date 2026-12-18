@@ -120,5 +120,5 @@ function FieldInjection(props) {
 
 
 function getFiledName(field,type,formData){
-  return field.id+'#hiss#'+formData.id+type.replace('conditionField','#hiss#')
+  return field.id+'#itxinfei#'+formData.id+type.replace('conditionField','#itxinfei#')
 }

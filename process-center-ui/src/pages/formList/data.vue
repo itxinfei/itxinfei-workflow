@@ -4,10 +4,10 @@
   </div>
 </template>
 <script setup>
-import '/public/hiss.js'
+import '/public/itxinfei.js'
 import { onMounted, ref } from 'vue'
 import { useRouter } from 'vue-router'
-import { getHissBaseUrl } from '@/constants'
+import { getWorkflowBaseUrl } from '@/constants'
 
 const createDesign = window.createDesign
 
@@ -41,7 +41,7 @@ const config = {
     tenant: params.appId,
     currentRoutePath: currentRoutePath.value
   },
-  serverUrl: getHissBaseUrl()
+  serverUrl: getWorkflowBaseUrl()
 }
 let app = null
 onMounted(() => {
@@ -82,7 +82,7 @@ onMounted(() => {
 #pane-form {
   height: 80vh;
 }
-.hiss-handler-button {
+.itxinfei-workflow-handler-button {
   color: #ffffff;
   border: none;
   background: #00b799;

@@ -84,7 +84,7 @@ const transform: AxiosTransform = {
     }
     // 自动拼接头信息
     // if (config.url === '/api/v1/receiver') {
-    //   const messageAuth = { tenant: 'tenant_hiss' }
+    //   const messageAuth = { tenant: 'tenant_itxinfei' }
     //   let temp = localStorage.getItem('user')
     //   try {
     //     temp = eval(`(${temp})`)
@@ -99,7 +99,7 @@ const transform: AxiosTransform = {
     //         userName: userInfo.username || '智慧养老',
     //         userGroups: ''
     //       }
-    //       messageAuth.tenant = 'tenant_hiss'
+    //       messageAuth.tenant = 'tenant_itxinfei'
     //     }
     //   }
     //   data.messageAuth = messageAuth

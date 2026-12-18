@@ -2,10 +2,10 @@
   <div id="flow" :key="flowKey" style="margin-top: -25px"></div>
 </template>
 <script setup>
-import '/public/hiss.js'
+import '/public/itxinfei.js'
 import { onMounted,onUnmounted, ref } from 'vue'
 import { useRouter } from 'vue-router'
-import { getHissBaseUrl } from '@/constants'
+import { getWorkflowBaseUrl } from '@/constants'
 
 const createDesign = window.createDesign
 
@@ -48,7 +48,7 @@ const config = {
       handleDev: '/#/flowInstance/handle?id=:id'
     }
   },
-  serverUrl: getHissBaseUrl()
+  serverUrl: getWorkflowBaseUrl()
 }
 let app = null
 onMounted(() => {
@@ -57,7 +57,7 @@ onMounted(() => {
 })
 </script>
 <style scoped>
-#flow .hiss-main {
+#flow .itxinfei-workflow-main {
   background-color: white !important;
 }
 .top .topBox .t-layout__sider .czri-sidebar-layout .czri-side-nav {
@@ -89,7 +89,7 @@ onMounted(() => {
 #pane-form {
   height: 80vh;
 }
-.hiss-handler-button {
+.itxinfei-workflow-handler-button {
   color: #ffffff;
   border: none;
   background: #00b799;

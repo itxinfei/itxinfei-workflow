@@ -71,7 +71,7 @@ export default defineConfig(({ mode }: ConfigEnv): UserConfig => {
     }
     // ,
     // build: {
-    //   // outDir: '../process-designer-ui/public', // '/Users/zhangjian/Desktop/hiss/process-designer-ui/public/',
+    //   // outDir: '../process-designer-ui/public', // '/Users/zhangjian/Desktop/itxinfei/process-designer-ui/public/',
     //   rollupOptions: {
     //     input: './src/build.ts',
     //     output: {

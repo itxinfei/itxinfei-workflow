@@ -2,9 +2,9 @@
 <template>
 </template>
 <script>
-import '/public/hiss.js'
+import '/public/itxinfei.js'
 
-const processApp = window.hissProcess
+const processApp = window.itxinfeiProcess
 const processRouter = processApp.config.globalProperties.$router
 
 //

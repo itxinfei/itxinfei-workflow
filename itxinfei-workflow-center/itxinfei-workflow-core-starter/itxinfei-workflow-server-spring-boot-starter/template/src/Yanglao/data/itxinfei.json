@@ -1,0 +1,26 @@
+[
+  {
+    type:"menu",
+    menu:{
+    path: '/flow',
+    name: 'flow',
+    component: "^Layout^",
+    redirect: '/flow/index',
+    meta: {
+      title: '流程中心',
+      single: true
+    },
+    children: [
+      {
+        path: 'data-#itxinfei{dataId}',
+        name: 'Data-#itxinfei{dataId}',
+        component: "^() => import('@/pages/form/FormSdk.vue')^",
+        meta: {
+          title: '#itxinfei{dataName}',
+          params: { id: '#itxinfei{dataId}', appId: '#itxinfei{app}' }
+        }
+      }
+    ]
+  }
+  }
+]

@@ -120,7 +120,7 @@ const fetchData = async (val) => {
   const params = {
     id: 'GET_MY_FORM',
     messageAuth: {
-      tenant: 'tenant_hiss',
+      tenant: 'tenant_itxinfei',
       currentUser: {
         userId: '1',
         userName: '张三',

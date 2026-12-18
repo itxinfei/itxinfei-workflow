@@ -111,36 +111,36 @@ export default class CustomBisRenderer extends BaseRenderer {
       svgRemove(shape);
       clearChildren(pNode)
       const width = 200,height=40;
-      const hissType = element.businessObject.get('hissType')
-      const hissColor = element.businessObject.get('hissColor')
-      let fun = this[hissType+"Icon"];
+      const itxinfeiType = element.businessObject.get('itxinfeiType')
+      const itxinfeiColor = element.businessObject.get('itxinfeiColor')
+      let fun = this[itxinfeiType+"Icon"];
       if(fun){
         let icon = fun.call(this,element,pNode,5,2,'#fff')
         prependTo(icon, pNode);
       }
-      const hissConf = businessConfig[hissType]
-      let hissTypeName = element.businessObject.get('hissTypeName')
-      if(hissConf&&hissConf.bindTitleField){
-        // let tempValue = getFieldValue(element.businessObject,hissConf.bindTitleField)
+      const itxinfeiConf = businessConfig[itxinfeiType]
+      let itxinfeiTypeName = element.businessObject.get('itxinfeiTypeName')
+      if(itxinfeiConf&&itxinfeiConf.bindTitleField){
+        // let tempValue = getFieldValue(element.businessObject,itxinfeiConf.bindTitleField)
         let tempValue;
         let windowConfig = window['bisConfig'];
         if(windowConfig){
           let config = windowConfig();
           let nodeConfigElement = config.nodeConfig[element.businessObject.get('id')];
           if(nodeConfigElement){
-            tempValue=nodeConfigElement[hissConf.bindTitleField]
+            tempValue=nodeConfigElement[itxinfeiConf.bindTitleField]
           }
         }
         let translate = window['translate']||element['translate']
         if(tempValue&&translate){
-          tempValue = hissTypeName+": "+translate(tempValue+"Node")
+          tempValue = itxinfeiTypeName+": "+translate(tempValue+"Node")
         }
-        hissTypeName = tempValue||hissTypeName
+        itxinfeiTypeName = tempValue||itxinfeiTypeName
       }
-      const rectTitle = drawRect(pNode, width, height, TASK_BORDER_RADIUS, hissColor,0,0);
+      const rectTitle = drawRect(pNode, width, height, TASK_BORDER_RADIUS, itxinfeiColor,0,0);
       const rectBoby = drawRect(pNode, width, height, TASK_BORDER_RADIUS, '#f8f8f8',0,40);
       const rectCover = drawRect(pNode, width, height, 0, '#f8f8f8',0,30);
-      const typeText = drawText(pNode,30,20,hissTypeName,'#fff')
+      const typeText = drawText(pNode,30,20,itxinfeiTypeName,'#fff')
       let name = element.businessObject.get('name')
       let y = 50
       if(name && name.length<=10){

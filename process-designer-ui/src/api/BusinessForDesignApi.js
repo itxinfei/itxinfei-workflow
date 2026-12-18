@@ -148,7 +148,7 @@ export function searchSelectVariableTree(data) {
  * @param data
  * @return {*}
  */
-export function searchHissForm(data) {
+export function searchWorkflowForm(data) {
     return new Promise((resolve,reject)=>{
         request({
             url: url.commonMessageURL,

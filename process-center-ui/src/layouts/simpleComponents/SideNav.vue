@@ -17,7 +17,7 @@
           <img
             v-if="!collapsed"
             class="logofull"
-            src="@/assets/test-img/hiss_logo.png"
+            src="@/assets/test-img/itxinfei_logo.png"
           />
           <img v-if="collapsed" class="logo" src="@/assets/test-img/logo.png" />
         </span>

@@ -1,0 +1,12 @@
+
+itxinfei:
+  message:
+    tcp:
+      host: #itxinfei{host}
+      port: #itxinfei{tcpPort}
+      sender:
+        sources:
+          #itxinfei{app}:
+            encrypt: false
+            authType: NONE
+            read-timeout: 10000

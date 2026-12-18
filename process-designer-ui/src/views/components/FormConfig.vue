@@ -1,5 +1,5 @@
 <template>
-  <div v-if="canAdd"><el-button class="newButton" @click="this.$refs.hissForm.show()">新增表单</el-button></div>
+  <div v-if="canAdd"><el-button class="newButton" @click="this.$refs.itxinfeiForm.show()">新增表单</el-button></div>
 <!--  <div v-if="canAdd"><el-button class="newButton" @click="this.$refs.externalForm.show()">新增外部表单</el-button></div>-->
   <div v-if="!forms||forms.length==0" style="width: 100%;clear: both"><el-empty description="点击上面的按钮新增表单配置" /></div>
   <el-card v-else class="form-card" v-for="(form,index) in forms" style="margin-bottom: 15px;padding-bottom: 15px">
@@ -19,7 +19,7 @@
         </el-radio-group>
       </div>
     </div>
-    <div :class="{line : true,'hiss-bg':idx%2==0 }" v-for="(field,idx) in form.fields">
+    <div :class="{line : true,'itxinfei-workflow-bg':idx%2==0 }" v-for="(field,idx) in form.fields">
       <div class="line-title">{{field.fieldLabel}}</div>
       <div class="line-body">
         <el-radio-group v-model="field['type']">
@@ -30,15 +30,15 @@
       </div>
     </div>
   </el-card>
-  <add-hiss-form-dialog ref="hissForm" :tenant="tenant" :ok="addFormDialog"/>
+  <add-itxinfei-workflow-form-dialog ref="itxinfeiForm" :tenant="tenant" :ok="addFormDialog"/>
 </template>
 
 <script>
-import AddHissFormDialog from './AddHissFormDialog'
+import AddWorkflowFormDialog from './AddWorkflowFormDialog'
 
 export default {
   name: "FormConfig",
-  components:{AddHissFormDialog},
+  components:{AddWorkflowFormDialog},
   props:{
     tenant:{
       type:String,
@@ -183,7 +183,7 @@ export default {
   font-family:'微软雅黑 Bold', '微软雅黑 Regular', '微软雅黑', sans-serif;
   font-size: 13px;
 }
-.hiss-bg {
+.itxinfei-workflow-bg {
   background-color: #efefef;
 }
 </style>

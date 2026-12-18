@@ -56,7 +56,7 @@ The Chinese README keeps the full course text (learning outcomes, business/techn
 
 - **36** BPMN diagram elements, **22** Activiti handling functions (countersign / CC / reject / etc.).
 - **3** flow-chart modes: developer view, business horizontal view, business vertical view.
-- **526 Java files** in `hiss-center` (1 boot application class, 24 Mappers), **260 Vue components** and 484 JS/TS files.
+- **526 Java files** in `itxinfei-workflow-center` (1 boot application class, 24 Mappers), **260 Vue components** and 484 JS/TS files.
 - **3 static demo clients**: admin console, process designer, mobile approval.
 - Baseline: **JDK 25 / Spring Boot 4.0.10 / Activiti 8.8.2 / Node 24.16.0 / Vue 3.5 / Vite 8 / MySQL 8.0+ / Redis 5.6+**.
 
@@ -68,20 +68,20 @@ The Chinese README keeps the full course text (learning outcomes, business/techn
 | Workflow engine | Activiti 8.8.2 (`activiti-dependencies`) |
 | Persistence | MyBatis-Plus (`mybatis-plus-spring-boot4-starter` + jsqlparser), MySQL |
 | Cache | Redis |
-| Backend modules | `hiss-core-common`, `hiss-core-components` (activiti / form), `hiss-core-starter`, `hiss-api-web`, `hiss-api-appearance` |
+| Backend modules | `itxinfei-workflow-core-common`, `itxinfei-workflow-core-components` (activiti / form), `itxinfei-workflow-core-starter`, `itxinfei-workflow-api-web`, `itxinfei-workflow-api-appearance` |
 | Frontend | Vue 3.5.46 + Vite 8.4.1 (three apps: `process-center-ui`, `process-designer-ui`, `process-form-ui`) |
 | Flow diagram | bpmn-js (custom designer), `properties-panel` (@bpmn-io/properties-panel) |
 | Node baseline | 24.16.0 (root `.nvmrc`) |
 
-> Some course text in the Chinese README still mentions older versions (JDK 11 / node 16 / Activiti 7). Those are the versions used at teaching time; the actual build follows `hiss-center/pom.xml`, each frontend `package.json` and the root `.nvmrc`.
+> Some course text in the Chinese README still mentions older versions (JDK 11 / node 16 / Activiti 7). Those are the versions used at teaching time; the actual build follows `itxinfei-workflow-center/pom.xml`, each frontend `package.json` and the root `.nvmrc`.
 
 ## Quick start
 
 The project is a separated frontend/backend setup. Prepare JDK 25, MySQL 8.0+, Redis 5.6+ and Node 24.16.0, then:
 
 ```bash
-# Backend: build hiss-center and start the hiss-server boot class
-cd hiss-center && mvn clean install
+# Backend: build itxinfei-workflow-center and start the itxinfei-workflow-server boot class
+cd itxinfei-workflow-center && mvn clean install
 
 # Frontend (three apps, install and start separately)
 cd process-center-ui   && npm install && npm run dev   # admin console

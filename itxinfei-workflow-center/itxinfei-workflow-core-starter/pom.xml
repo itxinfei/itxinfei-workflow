@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modules>
+        <module>itxinfei-workflow-message-http-sender-spring-boot-starter</module>
+        <module>itxinfei-workflow-message-http-receiver-spring-boot-starter</module>
+        <module>itxinfei-workflow-message-tcp-server-spring-boot-starter</module>
+        <module>itxinfei-workflow-message-tcp-client-spring-boot-starter</module>
+        <module>itxinfei-workflow-server-spring-boot-starter</module>
+    </modules>
+    <parent>
+        <artifactId>itxinfei-workflow-center</artifactId>
+        <groupId>com.itxinfei</groupId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.itxinfei</groupId>
+    <artifactId>itxinfei-workflow-core-starter</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+</project>

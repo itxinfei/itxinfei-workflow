@@ -1,0 +1,47 @@
+package com.itxinfei.workflow.client.handler.sys;
+
+import cn.hutool.core.util.ObjectUtil;
+import com.itxinfei.workflow.api.server.common.UserInfo;
+import com.itxinfei.workflow.client.annocations.WorkflowVariables;
+import com.itxinfei.workflow.client.handler.sys.methods.SysDirectLeaderMethod;
+import com.itxinfei.workflow.client.service.UserInfoService;
+import com.itxinfei.workflow.client.variables.VariablesHandler;
+import com.itxinfei.workflow.cmd.handler.CmdHandler;
+import com.itxinfei.workflow.handler.HandlerIdServerEnum;
+import com.itxinfei.workflow.message.Message;
+import com.itxinfei.workflow.message.MessageContext;
+import com.itxinfei.workflow.message.sender.common.UserInfoMessage;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.context.annotation.Lazy;
+import org.springframework.stereotype.Component;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+import java.util.concurrent.ConcurrentHashMap;
+
+/**
+ * yrdyHandler
+ *
+ * @author: itxinfei
+ * @describe: 直属领导handler
+ * @date: 2022/12/28 10:10
+ */
+@WorkflowVariables(key="client.leader",value = "itxinfei_client_leader", description = "直属领导",methodType = SysDirectLeaderMethod.class)
+@Component
+@Slf4j
+public class SysDirectLeaderHandler  implements VariablesHandler {
+
+    @Autowired(required = false)
+    private UserInfoService userInfoService;
+
+    @Override
+    public List<String> invoke(UserInfo userInfo) {
+        List<String> names = new ArrayList<>();
+        if(ObjectUtil.isNotNull(userInfoService)){
+            names = userInfoService.getDirectLeader(userInfo);
+        }
+        return names;
+    }
+}

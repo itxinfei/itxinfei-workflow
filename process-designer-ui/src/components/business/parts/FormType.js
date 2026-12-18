@@ -7,7 +7,7 @@ import {jsx} from "@bpmn-io/properties-panel/preact/jsx-runtime";
 const component = {
   id: 'formType',
   component: FormType,
-  filedName:Constants.hissBusinessFormType,
+  filedName:Constants.itxinfeiBusinessFormType,
   filedType:'string',
 }
 

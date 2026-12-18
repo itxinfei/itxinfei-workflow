@@ -17,7 +17,7 @@
 
 ## 本地验证
 
-准备好 JDK 11 / MySQL 8.0+ / Redis 5.6+ / node 16+，启动后端 `hiss-center` 与前端 `process-center-ui`，验证改动的流程能跑通再提交 PR。
+准备好 JDK 11 / MySQL 8.0+ / Redis 5.6+ / node 16+，启动后端 `itxinfei-workflow-center` 与前端 `process-center-ui`，验证改动的流程能跑通再提交 PR。
 
 ## 约定
 

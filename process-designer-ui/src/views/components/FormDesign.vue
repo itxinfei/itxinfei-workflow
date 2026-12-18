@@ -42,7 +42,7 @@ export default {
             : "/handler-bis/:id",
         },
         baseURL: {
-          host: window["HISS_URL"] || "http://localhost:8081",
+          host: window["ITXINFEI_URL"] || "http://localhost:8081",
           urlPrefix: "",
           url: "",
         },
@@ -55,21 +55,21 @@ export default {
   },
   mounted() {
     console.log("表单的模式：", this);
-    let hissConfig = this["_"];
-    if (hissConfig) {
-      console.log("表单的模式1：", hissConfig);
-      hissConfig = hissConfig.appContext;
-      if (hissConfig) {
-        console.log("表单的模式2：", hissConfig);
-        hissConfig = hissConfig.app;
-        if (hissConfig && hissConfig.hissConfig) {
-          console.log("表单的模式3：", hissConfig);
-          hissConfig = hissConfig.hissConfig;
-          this.paramsData.history = hissConfig.history;
+    let itxinfeiConfig = this["_"];
+    if (itxinfeiConfig) {
+      console.log("表单的模式1：", itxinfeiConfig);
+      itxinfeiConfig = itxinfeiConfig.appContext;
+      if (itxinfeiConfig) {
+        console.log("表单的模式2：", itxinfeiConfig);
+        itxinfeiConfig = itxinfeiConfig.app;
+        if (itxinfeiConfig && itxinfeiConfig.itxinfeiConfig) {
+          console.log("表单的模式3：", itxinfeiConfig);
+          itxinfeiConfig = itxinfeiConfig.itxinfeiConfig;
+          this.paramsData.history = itxinfeiConfig.history;
         }
       }
     }
-    console.log("表单的模式：", hissConfig, this.paramsData);
+    console.log("表单的模式：", itxinfeiConfig, this.paramsData);
     this.formApp = ctFromApp(this.paramsData);
     this.renderComp();
   },

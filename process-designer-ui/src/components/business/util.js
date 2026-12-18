@@ -634,7 +634,7 @@ export function getRootElement(element) {
  * @param prefix
  * @returns {*[]}
  */
-export function getRootElementProperties(businessObject,name = 'hiss') {
+export function getRootElementProperties(businessObject,name = 'itxinfei') {
   if(businessObject==undefined){
     return [];
   }
@@ -668,7 +668,7 @@ export function BusinessPeopleGroupProps(props) {
       commandStack = injector.get('commandStack');
   const translate = injector.get('translate');
   const businessObject = getBusinessObject(element);
-  let fieldType = getExtensionElementsAndName(businessObject,'activiti:Field',Constants.hissBusinessSingleUserType);
+  let fieldType = getExtensionElementsAndName(businessObject,'activiti:Field',Constants.itxinfeiBusinessSingleUserType);
   if(fieldType&&fieldType.length){
     fieldType = fieldType[0].string || fieldType[0].stringValue || fieldType[0].expression;
   }

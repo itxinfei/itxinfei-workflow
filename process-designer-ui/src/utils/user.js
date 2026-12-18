@@ -1,5 +1,5 @@
-const HEADER_TOKEN_NAME = 'hiss_token'
-const AUTH_USER = 'hiss_user'
+const HEADER_TOKEN_NAME = 'itxinfei_token'
+const AUTH_USER = 'itxinfei_user'
 // let user
 // localStorage.setItem(HEADER_TOKEN_NAME,"iamtoken")
 //  user = {appId:'zhyl_app',userId:'1671403256519077891',userName:'高老师'}
@@ -10,7 +10,7 @@ const AUTH_USER = 'hiss_user'
 //  user = {appId:'zhyl_app',userId:'888',userName:'小罗'}
 // user = {"userId":"1671403256519078010","userName":"李刚","appId":"zhyl_app"}
 // user = {"userId":"1671403256519078009","userName":"李海","appId":"zhyl_app"}
-// user = {"userId":"42376301c89b238420a7365bdf4f9797","userName":"智慧养老","appId":"tenant_hiss"}
+// user = {"userId":"42376301c89b238420a7365bdf4f9797","userName":"智慧养老","appId":"tenant_itxinfei"}
 // user = {"userId":"1671403256519078069","userName":"哈哈静","appId":"zhyl_app"}
 // localStorage.setItem(AUTH_USER,JSON.stringify(user))
 

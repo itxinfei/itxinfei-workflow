@@ -190,9 +190,9 @@ const handlerDevProcess = (id) => {
   const params = { category: props.categoryId, tenant: props.appId }
   if (id) {
     params.id = id
-    router.push({ name: 'hissDevProcessEdit', query: params })
+    router.push({ name: 'itxinfeiDevProcessEdit', query: params })
   } else {
-    router.push({ name: 'hissDevProcessAdd', query: params })
+    router.push({ name: 'itxinfeiDevProcessAdd', query: params })
   }
 }
 
@@ -200,9 +200,9 @@ const handlerCreateProcess = (id) => {
   const params = { category: props.categoryId, tenant: props.appId }
   if (id) {
     params.id = id
-    router.push({ name: 'hissBisProcessEdit', query: params })
+    router.push({ name: 'itxinfeiBisProcessEdit', query: params })
   } else {
-    router.push({ name: 'hissBisProcessAdd', query: params })
+    router.push({ name: 'itxinfeiBisProcessAdd', query: params })
   }
   // const queryString = new URLSearchParams(params).toString()
   // const routeUrl = '/#/flowBis/edit'

@@ -252,9 +252,9 @@
 
 ### 环境要求：
 
-> 以下为当前根 POM 与前端工程的实测基线（2026-12 复核）；下方课程正文中若出现 JDK 11 / node 16 等旧版本描述，为课程教学当时版本，实际构建以本节与 `hiss-center/pom.xml`、各前端 `package.json` / `.nvmrc` 为准。
+> 以下为当前根 POM 与前端工程的实测基线（2026-12 复核）；下方课程正文中若出现 JDK 11 / node 16 等旧版本描述，为课程教学当时版本，实际构建以本节与 `itxinfei-workflow-center/pom.xml`、各前端 `package.json` / `.nvmrc` 为准。
 
-- JDK：25（`hiss-center/pom.xml` 中 `java.version=25`、`maven.compiler.release=25`）
+- JDK：25（`itxinfei-workflow-center/pom.xml` 中 `java.version=25`、`maven.compiler.release=25`）
 - Spring Boot：4.0.10（`spring-boot-starter-parent`）
 - Activiti：8.8.2（`activiti.version`）
 - 前端：Node.js 24.16.0（根 `.nvmrc`）、Vue 3.5.46、Vite 8.4.1
@@ -268,7 +268,7 @@
 - **36 种** BPMN 图例，**22 个** Activiti 办理功能（加签 / 抄送 / 驳回等）
 - **9 项**学习收获，覆盖流程图、条件 / 网关 / 协同分支、表单、XML 解析
 - **3 种**流程图绘制模式：开发版、业务横版、业务竖版
-- 工程规模（实测）：**526 个 Java 文件**（`hiss-center`，1 个启动类、24 个 Mapper）、**260 个 Vue 组件**、484 个 JS/TS 文件；**3 个演示端**（admin / design / mobile）
+- 工程规模（实测）：**526 个 Java 文件**（`itxinfei-workflow-center`，1 个启动类、24 个 Mapper）、**260 个 Vue 组件**、484 个 JS/TS 文件；**3 个演示端**（admin / design / mobile）
 - 环境基线：**JDK 25 / Spring Boot 4.0.10 / Activiti 8.8.2 / Node 24.16.0 / Vue 3.5 / Vite 8 / MySQL 8.0+ / Redis 5.6+**
 
 ## 启动命令
@@ -277,7 +277,7 @@
 
 ```bash
 # 环境：JDK 25 / MySQL 8.0+ / Redis 5.6+ / Node 24.16.0
-# 后端：cd hiss-center && mvn clean install，再启动 hiss-server 启动类（Spring Boot 4.0.10）
+# 后端：cd itxinfei-workflow-center && mvn clean install，再启动 itxinfei-workflow-server 启动类（Spring Boot 4.0.10）
 # 前端（三端，分别安装启动）：
 #   cd process-center-ui  && npm install && npm run dev   # 运营后台（object-admin-pure）
 #   cd process-designer-ui && npm install && npm run dev   # 流程设计器
