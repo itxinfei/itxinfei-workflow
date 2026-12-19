@@ -278,7 +278,7 @@ public class ActivitiServiceImpl implements ActivitiService {
      * @Description: 判断当前节点是否为会签节点
      * @param: processDefinitionId 流程定义id
      * @param: taskDefinitionKey 当前节点id
-     * @return: com.ruoyi.workflow.domain.vo.MultiInstanceVo
+     * @return: com.itxinfei.workflow.process.activiti.vo.MultiInstanceVo
      * @author: itxinfei
      * @Date: 2022/4/16 13:31
      */

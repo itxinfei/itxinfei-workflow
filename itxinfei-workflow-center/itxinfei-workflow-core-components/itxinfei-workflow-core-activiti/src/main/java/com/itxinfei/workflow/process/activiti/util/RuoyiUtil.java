@@ -354,11 +354,12 @@ public class RuoyiUtil {
     }
 
     public static void main(String[] args) {
-        File src= new File("C:\\Users\\lenovo\\Downloads\\RuoYi-Vue-v3.8.6");
-        File arm = new File("E:\\111111\\ruoyi");
+        // 演示入口：源模板目录与导出目录从命令行传入，不写死本机路径
+        File src = new File(args.length > 0 ? args[0] : "template/src/RuoYi-Vue");
+        File arm = new File(args.length > 1 ? args[1] : "target/ruoyi-export");
 //        Map<String,String> parms = new HashMap<>();
 //        parms.put("#itxinfei{app}","zhyl-app");
-//        parms.put("#itxinfei{host}","172.16.43.97");
+//        parms.put("#itxinfei{host}","localhost");
 //        parms.put("#itxinfei{version}","1.0-SNAPSHOT");
 //        StringBuilder desc = new StringBuilder();
 //        Map<String,JSONObject> menus = new HashMap<>();

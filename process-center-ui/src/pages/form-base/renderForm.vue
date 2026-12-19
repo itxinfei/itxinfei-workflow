@@ -483,7 +483,7 @@ const initDataHandle = () => {
     //   // console.log(78,formValidatorStatus.value.offsetWidth, formValidatorStatus.value.clientHeight)
     //   parent.window.postMessage(
     //     { type: 'setSize', width: '500px', height: '800px' },
-    //     'http://172.16.43.97:8080/'
+    //     'http://localhost:8080/'
     //   )
     // }
     window.addEventListener(

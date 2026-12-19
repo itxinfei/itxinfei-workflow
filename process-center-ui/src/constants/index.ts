@@ -7,7 +7,7 @@ export const getWorkflowBaseUrl = () => {
   console.log(111, env)
   if (env === 'development' || env === 'mock') {
     return 'http://localhost:8081'
-    // return 'http://172.16.43.97:8081/'
+    // return 'http://localhost:8081/'
   } else {
     return host || 'http://localhost:8081/api/'
   }

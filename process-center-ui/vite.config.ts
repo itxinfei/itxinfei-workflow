@@ -57,7 +57,7 @@ export default defineConfig(({ mode }: ConfigEnv): UserConfig => {
       proxy: {
         '/api/v1/receiver': {
           target: 'http://localhost:8081',
-          // target: 'http://172.16.43.97:8081/', // 罗的IP
+          // target: 'http://localhost:8081/',
           // target: 'http://localhost:8081/',
           changeOrigin: true,
           rewrite: (path) => path.replace(/^\/api/, '')
