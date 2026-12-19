@@ -8,7 +8,7 @@ import java.util.List;
 /**
  * WorkflowSubmitHandlerManager
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 客户端表达式处理器管理类
  * @date: 2022/12/28 10:10
  */

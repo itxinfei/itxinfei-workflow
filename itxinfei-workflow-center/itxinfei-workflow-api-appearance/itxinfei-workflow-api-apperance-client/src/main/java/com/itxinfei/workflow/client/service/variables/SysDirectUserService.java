@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * SysDirectUserService
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 系统指定用户service
  * @date: 2022/12/28 10:10
  */

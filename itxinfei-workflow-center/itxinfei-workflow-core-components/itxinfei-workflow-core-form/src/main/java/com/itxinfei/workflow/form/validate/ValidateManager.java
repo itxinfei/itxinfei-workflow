@@ -8,7 +8,7 @@ import java.util.Map;
 /**
  * ValidateManager
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 参数校验管理器
  * @date: 2022/12/28 10:10
  */

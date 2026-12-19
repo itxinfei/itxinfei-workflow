@@ -28,7 +28,7 @@ import java.util.*;
 
 /**
  * AddMultiInstanceExecutionCmd
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 并行加签处理
  * @date: 2023/6/4 10:16
  **/

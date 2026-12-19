@@ -5,7 +5,7 @@ import com.itxinfei.workflow.api.client.form.FormDefinition;
 /**
  * FormDefinition
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 流程定义业务层
  * @date: 2022/12/28 10:10
  */

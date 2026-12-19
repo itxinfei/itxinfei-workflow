@@ -14,7 +14,7 @@ import java.util.stream.Collectors;
 /**
  * SysVariableManager
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 系统变量管理类
  * @date: 2022/12/28 10:10
  */

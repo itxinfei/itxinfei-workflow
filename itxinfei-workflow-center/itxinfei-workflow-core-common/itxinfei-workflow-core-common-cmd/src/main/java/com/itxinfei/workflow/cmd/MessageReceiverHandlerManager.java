@@ -11,7 +11,7 @@ import java.util.Map;
 /**
  * MessageReceiverHandlerManager
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 消息接受者管理器，项目启动的时候会自动扫描所有的流程处理器并添加到处理器管理类中
  * @date: 2023/5/13 22:35
  **/

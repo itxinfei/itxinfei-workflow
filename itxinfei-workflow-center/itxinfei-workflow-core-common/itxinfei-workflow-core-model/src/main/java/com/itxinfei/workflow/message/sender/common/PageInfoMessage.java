@@ -9,7 +9,7 @@ import lombok.Data;
 /**
  * PageInfoMessage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 分页消息
  * @date: 2022/12/28 10:10
  */

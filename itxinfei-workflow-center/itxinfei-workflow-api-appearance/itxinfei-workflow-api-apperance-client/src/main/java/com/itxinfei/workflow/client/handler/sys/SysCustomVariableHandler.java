@@ -17,7 +17,7 @@ import java.util.List;
 /**
  * SysCustomVariableHandler
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 自定义变量
  * @date: 2022/12/28 10:10
  */

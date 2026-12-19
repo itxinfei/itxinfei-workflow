@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * SysDirectDepartmentLaderService
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 直属部门领导service
  * @date: 2022/12/28 10:10
  */

@@ -10,7 +10,7 @@ import lombok.Data;
 /**
  * ProcessDesignModelMessage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 流程定义上传消息
  * @date: 2022/12/28 10:10
  */

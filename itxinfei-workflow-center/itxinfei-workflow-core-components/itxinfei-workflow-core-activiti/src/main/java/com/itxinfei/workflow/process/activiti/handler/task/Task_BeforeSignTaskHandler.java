@@ -24,7 +24,7 @@ import java.util.concurrent.ConcurrentHashMap;
 /**
  * Task_BeforeSignTaskHandler
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 前加签任务处理器
  * @date: 2022/12/28 10:10
  */

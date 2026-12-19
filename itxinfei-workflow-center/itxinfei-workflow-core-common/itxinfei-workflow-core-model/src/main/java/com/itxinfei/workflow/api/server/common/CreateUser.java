@@ -8,7 +8,7 @@ import java.util.Date;
 /**
  * CreateUser
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 创建人
  * @date: 2022/12/28 10:10
  */

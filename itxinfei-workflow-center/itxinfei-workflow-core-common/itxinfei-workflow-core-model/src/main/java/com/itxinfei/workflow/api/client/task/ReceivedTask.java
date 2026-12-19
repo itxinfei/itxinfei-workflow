@@ -8,7 +8,7 @@ import java.util.Map;
 /**
  * ReceivedTask
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 触发任务
  * @date: 2022/12/28 10:10
  */

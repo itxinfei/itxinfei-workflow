@@ -7,7 +7,7 @@ import java.util.Date;
 /**
  * DeploymentDTO
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 流程部署的DTO
  * @date: 2022/12/28 10:10
  */

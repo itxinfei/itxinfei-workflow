@@ -9,7 +9,7 @@ import org.springframework.stereotype.Component;
 /**
  * NoneArgValidate
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 不校验
  * @date: 2022/12/28 10:10
  */

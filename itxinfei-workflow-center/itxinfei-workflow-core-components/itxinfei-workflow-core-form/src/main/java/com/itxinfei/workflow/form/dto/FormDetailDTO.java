@@ -7,7 +7,7 @@ import java.util.List;
 /**
  * FormDetail
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 表单结构数据
  * @date: 2022/12/28 10:10
  */

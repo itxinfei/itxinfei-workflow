@@ -10,7 +10,7 @@ import lombok.Data;
 /**
  * TaskAssignedMessage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 任务指派, 归还，交办消息
  * @date: 2022/12/28 10:10
  */

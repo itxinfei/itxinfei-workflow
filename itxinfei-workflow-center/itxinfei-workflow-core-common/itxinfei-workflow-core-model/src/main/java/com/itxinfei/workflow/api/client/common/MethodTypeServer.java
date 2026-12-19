@@ -6,7 +6,7 @@ import lombok.Data;
 /**
  * MethodTypeServer
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 服务端存储的方法类型
  * @date: 2022/12/28 10:10
  */

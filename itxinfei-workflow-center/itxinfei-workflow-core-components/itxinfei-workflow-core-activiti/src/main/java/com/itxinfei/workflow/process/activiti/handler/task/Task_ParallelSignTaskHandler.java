@@ -14,7 +14,7 @@ import org.springframework.stereotype.Component;
 /**
  * Task_ParallelSignTaskHandler
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 并行加签任务
  * @date: 2022/12/28 10:10
  */

@@ -5,7 +5,7 @@ import lombok.Data;
 /**
  * VariablesTreeDTO
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 变量树DTO
  * @date: 2022/12/28 10:10
  */

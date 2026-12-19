@@ -13,7 +13,7 @@ import java.util.regex.Pattern;
 /**
  * VariableUtil
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 变量工具类
  * @date: 2022/12/28 10:10
  */

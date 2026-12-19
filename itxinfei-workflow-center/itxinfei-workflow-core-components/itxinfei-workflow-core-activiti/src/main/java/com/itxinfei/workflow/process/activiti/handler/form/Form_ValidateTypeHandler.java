@@ -15,7 +15,7 @@ import java.util.concurrent.ConcurrentHashMap;
 /**
  * Form_ValidateTypeHandler
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 获取系统所有校验类型
  * @date: 2022/12/28 10:10
  */

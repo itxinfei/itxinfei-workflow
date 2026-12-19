@@ -22,7 +22,7 @@ import java.util.List;
 /**
  * SysDesignateRoleMethod
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 指定角色
  * @date: 2022/12/28 10:10
  */

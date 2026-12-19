@@ -15,7 +15,7 @@ import org.springframework.context.annotation.Configuration;
 /**
  * 客户端的外观类
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 发送消息的自动配置类
  * @date: 2022/12/28 10:10
  */

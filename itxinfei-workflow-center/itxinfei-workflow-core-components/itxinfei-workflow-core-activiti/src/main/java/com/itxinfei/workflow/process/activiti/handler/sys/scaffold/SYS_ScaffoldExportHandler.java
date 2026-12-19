@@ -30,7 +30,7 @@ import java.util.Map;
 
 /**
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 脚手架导出功能
  * @date: 2022/12/28 10:10
  */

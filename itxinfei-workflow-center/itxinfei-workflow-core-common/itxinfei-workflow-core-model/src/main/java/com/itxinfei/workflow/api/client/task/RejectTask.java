@@ -7,7 +7,7 @@ import java.util.Map;
 /**
  * RejectTask
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 拒绝任务
  * @date: 2022/12/28 10:10
  */

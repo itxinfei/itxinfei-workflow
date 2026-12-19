@@ -23,7 +23,7 @@ import java.util.UUID;
 /**
  * ServerTcpSender
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 服务端Tcp消息发送器
  * @date: 2022/12/28 10:10
  */

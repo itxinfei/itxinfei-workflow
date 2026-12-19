@@ -5,7 +5,7 @@ import lombok.Data;
 /**
  * 知会
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 知会
  * @date: 2022/12/28 10:10
  */

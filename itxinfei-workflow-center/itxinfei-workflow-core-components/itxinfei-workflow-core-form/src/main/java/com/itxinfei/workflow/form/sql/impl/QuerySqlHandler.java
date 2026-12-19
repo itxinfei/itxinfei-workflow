@@ -14,7 +14,7 @@ import java.util.List;
 /**
  * QuerySqlHandler
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: sql查询sql转换器
  * @date: 2022/12/28 10:10
  */

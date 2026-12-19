@@ -18,7 +18,7 @@ import java.util.concurrent.ConcurrentHashMap;
 /**
  * SYS_BisVariableFromClientHandler
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 服务端获取客户端变量的方法
  * @date: 2022/12/28 10:10
  */

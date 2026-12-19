@@ -14,7 +14,7 @@ import org.springframework.stereotype.Component;
 
 /**
  * 抄送某个人
- * @author: itxinfei
+ * @author itxinfei
  * @date: 2022/12/28 10:10
  */
 @Component

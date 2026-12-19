@@ -7,7 +7,7 @@ import lombok.NoArgsConstructor;
 /**
  * PageInfo
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 分页参数
  * @date: 2022/12/28 10:10
  */

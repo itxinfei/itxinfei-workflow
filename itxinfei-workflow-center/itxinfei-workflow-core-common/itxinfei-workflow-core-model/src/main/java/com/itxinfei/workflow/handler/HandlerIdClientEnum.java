@@ -12,7 +12,7 @@ import java.time.ZoneId;
 /**
  * CommonHandlerIdEnum
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 公共的处理器ID整合枚举类
  * @date: 2022/12/28 10:10
  */

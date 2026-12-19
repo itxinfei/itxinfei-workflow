@@ -10,7 +10,7 @@ import lombok.Data;
 /**
  * SignTaskMessage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 信号任务标志位
  * @date: 2022/12/28 10:10
  */

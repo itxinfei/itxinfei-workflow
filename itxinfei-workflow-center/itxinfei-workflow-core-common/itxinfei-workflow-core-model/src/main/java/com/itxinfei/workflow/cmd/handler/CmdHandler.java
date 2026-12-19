@@ -8,7 +8,7 @@ import com.itxinfei.workflow.message.MessageContext;
 /**
  * FlowHandlerTemplate
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 流程处理器模板
  * @date: 2023/5/13 18:31
  **/

@@ -11,7 +11,7 @@ import lombok.Data;
 /**
  * FormSubmitDataMessage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 表单提交数据
  * @date: 2022/12/28 10:10
  */

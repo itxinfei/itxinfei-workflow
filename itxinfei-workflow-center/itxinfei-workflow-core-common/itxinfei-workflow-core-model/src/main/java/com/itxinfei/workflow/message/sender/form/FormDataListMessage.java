@@ -10,7 +10,7 @@ import lombok.Data;
 
 /**
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 表单列表数据
  * @date: 2022/12/28 10:10
  */

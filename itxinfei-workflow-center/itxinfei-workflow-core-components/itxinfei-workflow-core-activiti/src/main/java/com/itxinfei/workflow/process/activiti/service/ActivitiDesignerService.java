@@ -7,7 +7,7 @@ import com.itxinfei.workflow.message.sender.processdefinition.ProcessDesignModel
 /**
  * 业务模式的实现
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: activiti
  * @date: 2022/12/28 10:10
  */

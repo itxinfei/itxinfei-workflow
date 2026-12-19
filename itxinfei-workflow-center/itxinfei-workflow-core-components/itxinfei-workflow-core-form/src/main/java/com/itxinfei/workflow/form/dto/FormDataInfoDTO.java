@@ -8,7 +8,7 @@ import java.util.List;
 /**
  * FormDataInfo
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 表单数据项详情
  * @date: 2022/12/28 10:10
  */

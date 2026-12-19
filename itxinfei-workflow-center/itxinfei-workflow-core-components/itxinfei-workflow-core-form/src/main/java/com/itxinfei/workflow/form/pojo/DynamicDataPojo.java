@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * DynamicDataPojo
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 动态数据
  * @date: 2022/12/28 10:10
  */

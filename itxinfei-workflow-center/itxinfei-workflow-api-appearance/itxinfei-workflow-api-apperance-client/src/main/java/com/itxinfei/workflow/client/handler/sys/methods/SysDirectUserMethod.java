@@ -19,7 +19,7 @@ import java.util.List;
 /**
  * SysDirectUserMethod
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 注意：指定用户审批是用户必须要实现的service，否则会报错 无法启动
  * @date: 2022/12/28 10:10
  */

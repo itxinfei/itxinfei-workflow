@@ -5,7 +5,7 @@ import lombok.Data;
 /**
  * TaskAssigned
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 任务指派
  * @date: 2022/12/28 10:10
  */

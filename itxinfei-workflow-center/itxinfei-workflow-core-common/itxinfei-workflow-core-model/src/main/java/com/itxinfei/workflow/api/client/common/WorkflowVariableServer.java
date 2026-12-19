@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * WorkflowVariableServer
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 服务端变量
  * @date: 2022/12/28 10:10
  */

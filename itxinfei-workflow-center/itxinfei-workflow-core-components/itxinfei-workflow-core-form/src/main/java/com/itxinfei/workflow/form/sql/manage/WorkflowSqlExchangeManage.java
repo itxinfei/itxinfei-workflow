@@ -14,7 +14,7 @@ import java.util.Map;
 /**
  * SqlExchangeManage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: sql转换管理器
  * @date: 2022/12/28 10:10
  */

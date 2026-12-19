@@ -9,7 +9,7 @@ import lombok.Data;
 /**
  * WorkflowProcessInstanceMessage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 流程实例消息
  * @date: 2022/12/28 10:10
  */

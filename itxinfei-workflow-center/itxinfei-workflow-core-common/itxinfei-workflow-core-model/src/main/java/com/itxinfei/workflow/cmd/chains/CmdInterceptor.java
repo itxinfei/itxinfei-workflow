@@ -6,7 +6,7 @@ import com.itxinfei.workflow.message.MessageContext;
 /**
  * FlowReceiverChains
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 流程处理器链路
  * @date: 2022/12/28 10:10
  */

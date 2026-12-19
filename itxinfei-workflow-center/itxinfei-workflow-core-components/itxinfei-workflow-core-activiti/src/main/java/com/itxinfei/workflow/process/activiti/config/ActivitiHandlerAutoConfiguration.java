@@ -24,7 +24,7 @@ import java.util.List;
 /**
  * ActivitiHandlerAutoConfiguration
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 流程自动装配类
  * @date: 2022/12/28 10:10
  */

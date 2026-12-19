@@ -19,7 +19,7 @@ import org.springframework.stereotype.Component;
 
 /**
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 用户应用删除
  * @date: 2022/12/28 10:10
  */

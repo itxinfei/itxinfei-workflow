@@ -18,7 +18,7 @@ import java.util.stream.Collectors;
 /**
  * MessageChainsManager
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 流程责任链初始化管理器
  * @date: 2022/12/28 10:10
  */

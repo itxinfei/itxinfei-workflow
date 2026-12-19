@@ -17,7 +17,7 @@ import java.util.stream.Collectors;
 /**
  * MessageSourceFactory
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 客户端连接体工厂类
  * @date: 2022/12/28 10:10
  */

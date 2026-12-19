@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * FormDetailPojo
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 表名构建器
  * @date: 2022/12/28 10:10
  */

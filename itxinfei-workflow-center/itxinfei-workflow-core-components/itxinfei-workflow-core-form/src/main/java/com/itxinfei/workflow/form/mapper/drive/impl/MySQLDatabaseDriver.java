@@ -20,7 +20,7 @@ import java.util.List;
 /**
  * MysqlDatabaseDriver
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: mysql连接驱动
  * @date: 2022/12/28 10:10
  */

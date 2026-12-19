@@ -5,7 +5,7 @@ import lombok.Data;
 /**
  * BaseFromData
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 表单基础信息
  * @date: 2022/12/28 10:10
  */

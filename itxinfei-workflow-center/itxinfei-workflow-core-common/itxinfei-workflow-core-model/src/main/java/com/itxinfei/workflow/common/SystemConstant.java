@@ -3,7 +3,7 @@ package com.itxinfei.workflow.common;
 /**
  * SystemConstant
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 系统常量
  * @date: 2022/12/28 10:10
  */

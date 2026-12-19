@@ -14,7 +14,7 @@ import java.util.List;
 /**
  * CreateSqlHandler
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 创建表字段sql的转换器
  * @date: 2022/12/28 10:10
  */

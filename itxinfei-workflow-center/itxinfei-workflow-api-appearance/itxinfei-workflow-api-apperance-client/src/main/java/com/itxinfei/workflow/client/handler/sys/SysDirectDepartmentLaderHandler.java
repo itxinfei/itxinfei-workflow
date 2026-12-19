@@ -23,7 +23,7 @@ import java.util.concurrent.ConcurrentHashMap;
 /**
  * yrdyHandler
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 直属部门领导handler
  * @date: 2022/12/28 10:10
  */

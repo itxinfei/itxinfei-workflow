@@ -10,7 +10,7 @@ import lombok.Data;
 /**
  * UserInfoMessage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 获取用户信息的消息
  * @date: 2022/12/28 10:10
  */

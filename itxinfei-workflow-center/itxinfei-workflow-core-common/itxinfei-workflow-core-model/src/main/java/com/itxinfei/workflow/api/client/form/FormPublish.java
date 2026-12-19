@@ -5,7 +5,7 @@ import lombok.Data;
 /**
  * FormPublisk
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 表单发布
  * @date: 2022/12/28 10:10
  */

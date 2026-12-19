@@ -7,7 +7,7 @@ import java.util.List;
 /**
  * CurrentUser
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 当前操作用户
  * @date: 2022/12/28 10:10
  */

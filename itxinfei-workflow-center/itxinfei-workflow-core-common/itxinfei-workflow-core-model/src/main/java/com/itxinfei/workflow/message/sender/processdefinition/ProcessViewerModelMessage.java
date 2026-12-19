@@ -11,7 +11,7 @@ import lombok.Data;
 /**
  * ProcessViewerModelMessage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 流程预览模式，显示流程状态
  * @date: 2022/12/28 10:10
  */

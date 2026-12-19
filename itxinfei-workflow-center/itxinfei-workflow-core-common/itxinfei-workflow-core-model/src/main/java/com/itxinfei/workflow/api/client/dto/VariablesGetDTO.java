@@ -8,7 +8,7 @@ import java.util.List;
 /**
  * VariablesGetDTO
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 基础变量
  * @date: 2022/12/28 10:10
  */

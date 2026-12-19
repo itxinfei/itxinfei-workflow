@@ -9,7 +9,7 @@ import java.lang.annotation.Target;
 /**
  * TableName
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 表名
  * @date: 2022/12/28 10:10
  */

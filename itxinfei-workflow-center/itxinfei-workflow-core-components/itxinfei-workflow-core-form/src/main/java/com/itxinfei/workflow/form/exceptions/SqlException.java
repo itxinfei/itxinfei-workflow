@@ -3,7 +3,7 @@ package com.itxinfei.workflow.form.exceptions;
 /**
  * SqlException
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 数据库连接异常
  * @date: 2022/12/28 10:10
  */

@@ -21,7 +21,7 @@ import java.util.List;
 /**
  * SysDesignateDepartmentMethod
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 指定部门
  * @date: 2022/12/28 10:10
  */

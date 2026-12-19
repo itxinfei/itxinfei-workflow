@@ -8,7 +8,7 @@ import java.lang.annotation.Target;
 /**
  * FieldName
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 字段名
  * @date: 2022/12/28 10:10
  */

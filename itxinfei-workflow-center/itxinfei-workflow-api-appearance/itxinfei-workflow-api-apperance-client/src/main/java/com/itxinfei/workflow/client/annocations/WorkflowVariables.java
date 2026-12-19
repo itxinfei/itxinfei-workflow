@@ -8,7 +8,7 @@ import java.lang.annotation.*;
 /**
  * WorkflowSpelVariables
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 客户端用来处理自定义变量的注解
  * @date: 2022/12/28 10:10
  */

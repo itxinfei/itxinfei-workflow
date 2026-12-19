@@ -5,7 +5,7 @@ import lombok.Data;
 /**
  * BaseDTO
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 变量基础DTO
  * @date: 2022/12/28 10:10
  */

@@ -19,7 +19,7 @@ import java.util.stream.Collectors;
 /**
  * WorkflowSpelHandlerManager
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 用戶编写的所有的Spel处理类管理器
  * @date: 2022/12/28 10:10
  */

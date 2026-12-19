@@ -14,7 +14,7 @@ import org.springframework.context.annotation.Configuration;
 /**
  * WorkflowFormAutoConfiguration
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: itxinfei表单自动配置类
  * @date: 2022/12/28 10:10
  */

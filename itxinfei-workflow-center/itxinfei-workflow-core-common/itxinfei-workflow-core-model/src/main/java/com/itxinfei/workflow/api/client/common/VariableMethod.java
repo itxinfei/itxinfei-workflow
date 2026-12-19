@@ -6,7 +6,7 @@ import lombok.Data;
 /**
  * VariableMethod
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 变量消息方法  服务端向客户端获取变量内容时需要传递的参数
  * @date: 2022/12/28 10:10
  */

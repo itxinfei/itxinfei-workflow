@@ -3,7 +3,7 @@ package com.itxinfei.workflow.form.sql.enums;
 /**
  * FunctionEnum
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: Sql类型构建器
  * @date: 2022/12/28 10:10
  */

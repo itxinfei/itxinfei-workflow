@@ -10,7 +10,7 @@ import lombok.Data;
 /**
  * AddExecutionTaskMessage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 加签任务消息
  * @date: 2022/12/28 10:10
  */

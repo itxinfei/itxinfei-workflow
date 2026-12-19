@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 /**
  * EmailArgsValidate
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 邮箱地址校验
  * @date: 2022/12/28 10:10
  */

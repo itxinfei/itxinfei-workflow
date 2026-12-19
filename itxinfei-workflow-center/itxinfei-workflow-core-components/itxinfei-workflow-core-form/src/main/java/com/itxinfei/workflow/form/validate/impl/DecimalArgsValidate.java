@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 /**
  * DecimalArgsValidate
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 小数校验
  * @date: 2022/12/28 10:10
  */

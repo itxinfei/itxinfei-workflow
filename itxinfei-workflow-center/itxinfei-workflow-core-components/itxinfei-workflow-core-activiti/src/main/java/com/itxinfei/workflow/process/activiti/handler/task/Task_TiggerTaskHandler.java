@@ -15,7 +15,7 @@ import org.springframework.stereotype.Component;
 /**
  * Task_SignalEventReceivedTaskHandler
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 触发
  * @date: 2022/12/28 10:10
  */

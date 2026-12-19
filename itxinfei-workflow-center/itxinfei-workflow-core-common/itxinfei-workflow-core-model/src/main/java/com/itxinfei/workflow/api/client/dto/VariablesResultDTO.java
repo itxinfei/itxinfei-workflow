@@ -8,7 +8,7 @@ import java.util.List;
 /**
  * VariablesResultDTO
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 变量结果集返回结果
  * @date: 2022/12/28 10:10
  */

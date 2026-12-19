@@ -14,7 +14,7 @@ import org.springframework.stereotype.Component;
 /**
  * PD_ModelDeplomentHandler
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 把设计部署
  * @date: 2022/12/28 10:10
  */

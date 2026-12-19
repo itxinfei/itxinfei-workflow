@@ -5,7 +5,7 @@ import lombok.Data;
 /**
  * FormDefinition
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 表单定义
  * @date: 2022/12/28 10:10
  */

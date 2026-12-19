@@ -19,7 +19,7 @@ import java.util.Map;
 /**
  * WorkflowSpelHandlerApplicationAware
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 客户端表达式处理器预加载类
  * @date: 2022/12/28 10:10
  */

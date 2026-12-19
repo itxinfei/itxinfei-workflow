@@ -19,7 +19,7 @@ import java.util.concurrent.ConcurrentHashMap;
 /**
  * SYS_UELVariableHandler
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 系统的UEL表达式变量处理器
  * @date: 2022/12/28 10:10
  */

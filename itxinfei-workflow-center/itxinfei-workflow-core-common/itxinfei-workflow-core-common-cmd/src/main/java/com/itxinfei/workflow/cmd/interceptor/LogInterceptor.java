@@ -11,7 +11,7 @@ import org.springframework.stereotype.Component;
 /**
  * LogInterceptor
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 异步插入数据库
  * @date: 2022/12/28 10:10
  */

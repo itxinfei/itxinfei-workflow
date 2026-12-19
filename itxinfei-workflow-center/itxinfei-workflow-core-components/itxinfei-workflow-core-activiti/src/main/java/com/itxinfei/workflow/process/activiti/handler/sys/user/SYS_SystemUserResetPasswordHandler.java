@@ -20,7 +20,7 @@ import java.util.Date;
 
 /**
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 重置用户密码
  * @date: 2022/12/28 10:10
  */

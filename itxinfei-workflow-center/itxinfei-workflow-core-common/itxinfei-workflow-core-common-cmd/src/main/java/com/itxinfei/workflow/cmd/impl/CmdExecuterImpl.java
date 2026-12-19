@@ -21,7 +21,7 @@ import java.util.concurrent.TimeUnit;
 /**
  * CmdExecuterImpl
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 拦截器统一入口
  * @date: 2022/12/28 10:10
  */

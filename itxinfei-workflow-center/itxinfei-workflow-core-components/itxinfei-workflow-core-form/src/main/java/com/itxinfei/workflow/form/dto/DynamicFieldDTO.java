@@ -8,7 +8,7 @@ import lombok.NoArgsConstructor;
 /**
  * DynamicFieldDTO
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: TODO
  * @date: 2022/12/28 10:10
  */

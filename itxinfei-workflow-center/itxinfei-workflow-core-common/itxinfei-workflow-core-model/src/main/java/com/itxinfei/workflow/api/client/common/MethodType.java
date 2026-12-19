@@ -12,7 +12,7 @@ import java.util.List;
 /**
  * MethodType
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 方法类型
  * @date: 2022/12/28 10:10
  */

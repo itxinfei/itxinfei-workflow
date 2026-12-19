@@ -10,7 +10,7 @@ import lombok.Data;
 /**
  * CreateFormDefinitionMessage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 创建表单定义消息类
  * @date: 2022/12/28 10:10
  */

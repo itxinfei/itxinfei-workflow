@@ -22,7 +22,7 @@ import java.util.Map;
 /**
  * AddSequenceMultiInstanceCmd
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 串行加签
  * @date: 2022/12/28 10:10
  */

@@ -10,7 +10,7 @@ import lombok.Data;
 /**
  * CreateProcessInstanceMessage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 创建流程实例消息对象
  * @date: 2022/12/28 10:10
  */

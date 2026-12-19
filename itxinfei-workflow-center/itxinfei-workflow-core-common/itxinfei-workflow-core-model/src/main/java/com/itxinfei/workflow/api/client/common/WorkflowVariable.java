@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * WorkflowVariable
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: UEL表达式变量
  * @date: 2022/12/28 10:10
  */

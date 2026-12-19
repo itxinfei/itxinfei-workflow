@@ -10,7 +10,7 @@ import lombok.Data;
 /**
  * RejectTaskMessage
  *
- * @author: itxinfei
+ * @author itxinfei
  * @describe: 拒绝消息
  * @date: 2022/12/28 10:10
  */
