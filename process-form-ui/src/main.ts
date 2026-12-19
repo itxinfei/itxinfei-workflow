@@ -75,12 +75,12 @@ createForm({
   // request: request,  // 解决跨域问题 使用外部的
   baseData: { formId: '475c7298c7689aeb7d4efdc46ed31fed' },
   uploadConf: {
-    url: 'http://172.16.43.97:9995/form/upload',
+    url: 'http://localhost:9995/form/upload',
     headers: {}
   },
   departMentQueryData: {
     // 部门控件列表数据请求
-    url: 'http://172.16.43.97:9995/dept', // 请求地址
+    url: 'http://localhost:9995/dept', // 请求地址
     method: 'post', // 请求方式 get post
     params: {
       type: 'query'
@@ -88,7 +88,7 @@ createForm({
   },
   memberQueryData: {
     // 部门控件列表数据请求
-    url: 'http://172.16.43.97:9995/user', // 请求地址
+    url: 'http://localhost:9995/user', // 请求地址
     method: 'post', // 请求方式 get post
     params: {
       type: 'query'

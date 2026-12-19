@@ -38,7 +38,7 @@
 		type: 'replaceFile',
 		file:'/project-zhyl-admin-vue3-java/src/constants/index.ts',
 		src:'// 合同状态枚举',
-		rep:"export const ITXINFEI_BASE_URL = 'http://172.16.43.97:8081/'
+		rep:"export const ITXINFEI_BASE_URL = 'http://localhost:8081/'
 // 合同状态枚举"
 	},
 	{
