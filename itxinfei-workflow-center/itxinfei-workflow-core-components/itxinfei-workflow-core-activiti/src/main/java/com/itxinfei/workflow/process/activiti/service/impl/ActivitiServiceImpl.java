@@ -279,7 +279,7 @@ public class ActivitiServiceImpl implements ActivitiService {
      * @param: processDefinitionId 流程定义id
      * @param: taskDefinitionKey 当前节点id
      * @return: com.ruoyi.workflow.domain.vo.MultiInstanceVo
-     * @author: gssong
+     * @author: itxinfei
      * @Date: 2022/4/16 13:31
      */
     public MultiInstanceVo isMultiInstance(String processDefinitionId, String taskDefinitionKey) {
