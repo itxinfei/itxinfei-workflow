@@ -4,13 +4,13 @@
     <parent>
         <artifactId>itxinfei-workflow-center</artifactId>
         <groupId>com.itxinfei</groupId>
-        <version>1.0-SNAPSHOT</version>
+        <version>1.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.itxinfei</groupId>
     <artifactId>itxinfei-workflow-core-components</artifactId>
     <packaging>pom</packaging>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.0</version>
     <modules>
         <module>itxinfei-workflow-core-activiti</module>
         <module>itxinfei-workflow-core-form</module>
@@ -23,7 +23,7 @@
         <dependency>
             <groupId>com.itxinfei</groupId>
             <artifactId>itxinfei-workflow-core-common-cmd</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0</version>
         </dependency>
     </dependencies>
 </project>

@@ -4,17 +4,17 @@
     <parent>
         <artifactId>itxinfei-workflow-core-message</artifactId>
         <groupId>com.itxinfei</groupId>
-        <version>1.0-SNAPSHOT</version>
+        <version>1.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.itxinfei</groupId>
     <artifactId>itxinfei-workflow-core-message-sender</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.0</version>
     <dependencies>
         <dependency>
             <groupId>com.itxinfei</groupId>
             <artifactId>itxinfei-workflow-core-model</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0</version>
         </dependency>
     </dependencies>
 </project>

@@ -4,12 +4,12 @@
     <parent>
         <artifactId>itxinfei-workflow-core-starter</artifactId>
         <groupId>com.itxinfei</groupId>
-        <version>1.0-SNAPSHOT</version>
+        <version>1.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.itxinfei</groupId>
     <artifactId>itxinfei-workflow-server-spring-boot-starter</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.0</version>
     <dependencies>
         <dependency>
             <groupId>com.mysql</groupId>
@@ -22,27 +22,27 @@
         <dependency>
             <groupId>com.itxinfei</groupId>
             <artifactId>itxinfei-workflow-core-activiti</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0</version>
         </dependency>
         <dependency>
             <groupId>com.itxinfei</groupId>
             <artifactId>itxinfei-workflow-message-tcp-server-spring-boot-starter</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0</version>
         </dependency>
         <dependency>
             <groupId>com.itxinfei</groupId>
             <artifactId>itxinfei-workflow-api-apperance-server</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0</version>
         </dependency>
         <dependency>
             <groupId>com.itxinfei</groupId>
             <artifactId>itxinfei-workflow-message-http-receiver-spring-boot-starter</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0</version>
         </dependency>
         <dependency>
             <groupId>com.itxinfei</groupId>
             <artifactId>itxinfei-workflow-message-http-sender-spring-boot-starter</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0</version>
         </dependency>
         <dependency>
             <groupId>org.jsoup</groupId>

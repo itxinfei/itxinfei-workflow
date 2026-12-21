@@ -3,7 +3,7 @@
     <parent>
         <artifactId>itxinfei-workflow-api-web</artifactId>
         <groupId>com.itxinfei</groupId>
-        <version>1.0-SNAPSHOT</version>
+        <version>1.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
@@ -17,19 +17,19 @@
         <dependency>
             <groupId>com.itxinfei</groupId>
             <artifactId>itxinfei-workflow-message-tcp-client-spring-boot-starter</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0</version>
         </dependency>
         <!-- 导出sdk第一层外观模块 -->
         <dependency>
             <groupId>com.itxinfei</groupId>
             <artifactId>itxinfei-workflow-api-apperance-client</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0</version>
         </dependency>
         <!-- 通信发送摸 -->
         <dependency>
             <groupId>com.itxinfei</groupId>
             <artifactId>itxinfei-workflow-core-message-sender</artifactId>
-            <version>1.0-SNAPSHOT</version>
+            <version>1.0</version>
         </dependency>
     </dependencies>
 </project>
