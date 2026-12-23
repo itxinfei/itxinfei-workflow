@@ -5,7 +5,7 @@
 ## 提交 Issue
 
 - 说明问题场景、复现步骤、期望行为与实际行为。
-- 缺陷请附环境信息（JDK、Activiti7 版本、node、MySQL / Redis 版本）。
+- 缺陷请附环境信息（JDK、Activiti 8.8.2 版本、node、MySQL / Redis 版本）。
 - 功能建议请说明要解决的具体审批 / 流程场景问题。
 
 ## 提交 Pull Request
