@@ -4,7 +4,7 @@ import ProcessInstanceIcon from '@/assets/icon_lcsl_nor.svg'
 import FormIcon from '@/assets/test-img/icon_bdgl_nor.svg'
 import AppIcon from '@/assets/test-img/icon_yygl_nor.svg'
 import UserIcon from '@/assets/icon_yhgl_nor.svg'
-import Ruoyi from '@/assets/icon_ry_nor.svg'
+import ScaffoldIcon from '@/assets/icon_scaffold_nor.svg'
 import Yanglao from '@/assets/icon_yl_nor.svg'
 
 const normalRouter = [
@@ -166,15 +166,15 @@ const normalRouter = [
     path: '/scaffold-js',
     name: 'scaffold-js',
     component: Layout,
-    redirect: '/scaffold-js/ruoyi',
-    meta: { title: '若依集成', icon: Ruoyi, single: true },
+    redirect: '/scaffold-js/scaffold',
+    meta: { title: '脚手架集成', icon: ScaffoldIcon, single: true },
     children: [
       {
-        path: 'ruoyi',
-        name: 'scaffoldRuoyi',
-        component: () => import('@/pages/scaffold/ruoyi.vue'),
+        path: 'scaffold',
+        name: 'scaffoldIndex',
+        component: () => import('@/pages/scaffold/scaffold.vue'),
         meta: {
-          title: '若依集成',
+          title: '脚手架集成',
           singles: true
         }
       }

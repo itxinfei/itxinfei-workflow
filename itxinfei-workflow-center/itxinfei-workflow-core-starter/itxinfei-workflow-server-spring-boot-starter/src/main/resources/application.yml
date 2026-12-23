@@ -69,9 +69,9 @@ itxinfei:
             token-key: $2a$10$PVtHnkj86mJgf6li/yron.LRx/cQAlaiZkBJ9BeogCNTryXJRT1YC
   scaffold:
     systems:
-      ruoyi:
+      itxinfei:
         templatePath: ${basedir}/template/src
-        tempPath: ${basedir}/template/version/ruoyi
+        tempPath: ${basedir}/template/version/itxinfei
       yanglao:
         templatePath: ${basedir}/template/src
         tempPath: ${basedir}/template/version/yanglao

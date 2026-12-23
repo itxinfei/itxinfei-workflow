@@ -15,7 +15,7 @@ import com.itxinfei.workflow.process.activiti.mapper.WorkflowUserAppMapper;
 import com.itxinfei.workflow.process.activiti.pojo.ActReModel;
 import com.itxinfei.workflow.process.activiti.properties.ScaffoldInfo;
 import com.itxinfei.workflow.process.activiti.properties.ScaffoldProperties;
-import com.itxinfei.workflow.process.activiti.util.RuoyiUtil;
+import com.itxinfei.workflow.process.activiti.util.ScaffoldExportUtil;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.core.toolkit.Wrappers;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
@@ -51,7 +51,7 @@ public class SYS_ScaffoldExportHandler implements CmdHandler<ScaffoldMessage> {
             log.info("1:{}",systems);
             log.info("2:{}",scaffoldInfo);
             if(scaffoldInfo!=null) {
-                File file = RuoyiUtil.exportRuoyi(scaffoldDto, new File(scaffoldInfo.getTemplatePath()), new File(scaffoldInfo.getTempPath()));
+                File file = ScaffoldExportUtil.exportScaffold(scaffoldDto, new File(scaffoldInfo.getTemplatePath()), new File(scaffoldInfo.getTempPath()));
                 messageContext.addResultAndCount("download",file);
                 messageContext.addResultAndCount("downloadName",scaffoldDto.getVersion()+".zip");
             }else{

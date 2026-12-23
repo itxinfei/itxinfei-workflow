@@ -138,10 +138,10 @@ import { getFormList } from '@/api/form'
 import { getApplicationList } from '@/api/application'
 import { scaffoldExport } from '@/api/scaffold'
 import { MessagePlugin } from "tdesign-vue-next";
-import { RUOYI_CONFIG } from "./ruoyi.js";
+import { SCAFFOLD_CONFIG } from "./scaffold.js";
 
 export default {
-  name: 'Ruoyi',
+  name: 'Yanglao',
   components: { ArrowRightIcon, ArrowLeftIcon, DownloadIcon },
   data() {
     return {

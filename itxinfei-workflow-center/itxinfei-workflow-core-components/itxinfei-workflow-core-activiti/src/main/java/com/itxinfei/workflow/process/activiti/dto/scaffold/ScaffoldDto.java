@@ -15,9 +15,9 @@ import java.util.Map;
 public class ScaffoldDto {
 
     // 框架名称
-    String name="RuoYi-Vue";
+    String name="itxinfei-vue";
     // 模板名称
-    String templateName="ruoyi";
+    String templateName="itxinfei";
     String host;
     String httpPort;
     String tcpPort;
