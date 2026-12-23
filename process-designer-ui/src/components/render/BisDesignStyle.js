@@ -43,7 +43,7 @@ export const STYLE_CONFIG = {
             strokeLinecap:'round',// 线的两端线帽,butt: round 圆形， square
             strokeLinejoin:'round',//两条先的交点外观 miter | round | bevel | inherit
             strokeDasharray:'',//虚线设置 5,5 表示实线5，空白线5
-            fontFamily: "Arial, sans-serif, 阿里巴巴普惠体 Light,微软雅黑",
+            fontFamily: "Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif",
             fontSize: '12px',
             fontWeight: 'normal'
         }
@@ -92,7 +92,7 @@ export const STYLE_CONFIG = {
             strokeLinecap:'round',// 线的两端线帽,butt: round 圆形， square
             strokeLinejoin:'round',//两条先的交点外观 miter | round | bevel | inherit
             strokeDasharray:'',//虚线设置 5,5 表示实线5，空白线5
-            fontFamily: "Arial, sans-serif, 阿里巴巴普惠体 Light,微软雅黑",
+            fontFamily: "Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif",
             fontSize: '12px',
             fontWeight: 'normal'
         }
@@ -141,7 +141,7 @@ export const STYLE_CONFIG = {
             strokeLinecap:'round',// 线的两端线帽,butt: round 圆形， square
             strokeLinejoin:'round',//两条先的交点外观 miter | round | bevel | inherit
             strokeDasharray:'',//虚线设置 5,5 表示实线5，空白线5
-            fontFamily: "Arial, sans-serif, 阿里巴巴普惠体 Light,微软雅黑",
+            fontFamily: "Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif",
             fontSize: '12px',
             fontWeight: 'normal'
         }
@@ -190,7 +190,7 @@ export const STYLE_CONFIG = {
             strokeLinecap:'round',// 线的两端线帽,butt: round 圆形， square
             strokeLinejoin:'round',//两条先的交点外观 miter | round | bevel | inherit
             strokeDasharray:'',//虚线设置 5,5 表示实线5，空白线5
-            fontFamily: "Arial, sans-serif, 阿里巴巴普惠体 Light,微软雅黑",
+            fontFamily: "Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif",
             fontSize: '12px',
             fontWeight: 'normal'
         }
@@ -239,7 +239,7 @@ export const STYLE_CONFIG = {
             strokeLinecap:'round',// 线的两端线帽,butt: round 圆形， square
             strokeLinejoin:'round',//两条先的交点外观 miter | round | bevel | inherit
             strokeDasharray:'',//虚线设置 5,5 表示实线5，空白线5
-            fontFamily: "Arial, sans-serif, 阿里巴巴普惠体 Light,微软雅黑",
+            fontFamily: "Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif",
             fontSize: '12px',
             fontWeight: 'normal'
 }

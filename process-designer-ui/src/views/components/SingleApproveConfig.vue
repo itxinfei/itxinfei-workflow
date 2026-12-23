@@ -321,7 +321,7 @@ export default {
 }
 #tab-base,#tab-form {
   font-size: 16px;
-  font-family:'微软雅黑 Bold', '微软雅黑 Regular', '微软雅黑', sans-serif;
+  font-family: 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
 }
 .pane{
   text-align: left;
@@ -331,7 +331,7 @@ export default {
 }
 .title b{
   font-size:14px;
-  font-family:'微软雅黑 Bold', '微软雅黑 Regular', '微软雅黑', sans-serif;
+  font-family: 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
   font-weight:700;
   color: #000;
   display: block;
@@ -339,7 +339,7 @@ export default {
 }
 .title span{
   font-size:13px;
-  font-family:'微软雅黑', sans-serif;
+  font-family: 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
   font-weight:400;
   color:#999999;
   display: block;

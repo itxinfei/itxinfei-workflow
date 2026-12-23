@@ -158,7 +158,7 @@ export default {
   margin-bottom: 10px;
 }
 .line{
-  font-family:'微软雅黑 Bold', '微软雅黑 Regular', '微软雅黑', sans-serif;
+  font-family: 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
   line-height: 32px;
 }
 .line-body .el-radio{
@@ -180,7 +180,7 @@ export default {
   margin-bottom: 15px;
   display: block;
   margin-left: 15px;
-  font-family:'微软雅黑 Bold', '微软雅黑 Regular', '微软雅黑', sans-serif;
+  font-family: 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
   font-size: 13px;
 }
 .itxinfei-workflow-bg {

@@ -104,7 +104,7 @@ export default {
   font-size: 14px;
 }
 .line{
-  font-family:'微软雅黑 Bold', '微软雅黑 Regular', '微软雅黑', sans-serif;
+  font-family: 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
   line-height: 32px;
   clear: both;
 }
