@@ -30,8 +30,8 @@
         <maven.compiler.release>25</maven.compiler.release>
         <mybatis.plus.version>3.5.18.1</mybatis.plus.version>
         <activiti.version>8.8.2</activiti.version>
-        <hutool_all_version>5.8.18</hutool_all_version>
-        <fastjson_version>2.0.58</fastjson_version>
+        <hutool_all_version>5.8.48</hutool_all_version>
+        <fastjson_version>2.0.66</fastjson_version>
     </properties>
 
     <dependencyManagement>
