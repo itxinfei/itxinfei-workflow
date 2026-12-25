@@ -9,10 +9,10 @@
 
 <p align="center">
   <b>GitHub Pages</b>　
-  <a href="https://itxinfei.github.io/itxinfei-workflow/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-workflow/demo/admin/"><b>🖥 运营后台演示</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-workflow/demo/design/"><b>🎨 流程设计端演示</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-workflow/demo/mobile/"><b>📱 移动审批演示</b></a>
+  <a href="https://itxinfei-workflow.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-workflow.pages.dev/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei-workflow.pages.dev/demo/design/"><b>🎨 流程设计端演示</b></a> ·
+  <a href="https://itxinfei-workflow.pages.dev/demo/mobile/"><b>📱 移动审批演示</b></a>
 </p>
 
 <p align="center">
