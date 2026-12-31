@@ -74,9 +74,6 @@
       />
       <l-content />
     </t-content>
-    <!-- <div class="companyFooter">
-      Copyright @ 2019-2020 Tencent. All Rights Reserved
-    </div> -->
   </t-layout>
 </template>
 
