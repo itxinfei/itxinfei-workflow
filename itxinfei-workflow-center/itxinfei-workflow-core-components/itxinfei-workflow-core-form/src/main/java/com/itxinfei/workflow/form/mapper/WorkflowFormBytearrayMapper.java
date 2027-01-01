@@ -14,7 +14,7 @@ import java.util.List;
 * itxinfei_form_bytearray Mapper 接口
 * </p>
 *
-* @author itxinfei
+* @author itxinfei（心飞为你飞）
 * @since 2023-06-26 14:25:21
 */
 public interface WorkflowFormBytearrayMapper extends BaseMapper<WorkflowFormBytearray> {

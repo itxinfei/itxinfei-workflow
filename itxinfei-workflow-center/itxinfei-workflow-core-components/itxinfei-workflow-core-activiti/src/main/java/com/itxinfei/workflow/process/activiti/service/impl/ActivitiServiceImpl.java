@@ -81,7 +81,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.stream.Collectors;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 流程办理各功能实现
  * @date 2023/6/3 11:19
  * @version 1.0
@@ -279,7 +279,7 @@ public class ActivitiServiceImpl implements ActivitiService {
      * @param: processDefinitionId 流程定义id
      * @param: taskDefinitionKey 当前节点id
      * @return: com.itxinfei.workflow.process.activiti.vo.MultiInstanceVo
-     * @author itxinfei
+     * @author itxinfei（心飞为你飞）
      * @Date: 2022/4/16 13:31
      */
     public MultiInstanceVo isMultiInstance(String processDefinitionId, String taskDefinitionKey) {

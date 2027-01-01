@@ -7,7 +7,7 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 验证Http请求是否合法
  * @date 2023/5/13 16:01
  * @version 1.0

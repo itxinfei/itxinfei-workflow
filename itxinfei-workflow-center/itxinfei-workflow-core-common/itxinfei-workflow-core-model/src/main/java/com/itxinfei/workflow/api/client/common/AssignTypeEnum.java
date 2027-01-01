@@ -6,7 +6,7 @@ import lombok.Getter;
 /**
  * AssignTypeEnum
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 候选类型
  * @date: 2022/12/28 10:10
  */

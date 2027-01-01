@@ -16,7 +16,7 @@ import java.util.UUID;
 /**
  * MessageTcpSender
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: tcp流程中心消息发送器
  * @date: 2023/5/15 15:44
  **/

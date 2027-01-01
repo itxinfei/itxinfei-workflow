@@ -20,7 +20,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 import java.util.stream.Collectors;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 单机节点连接器
  * @date 2023/7/19 20:43
  * @version 1.0

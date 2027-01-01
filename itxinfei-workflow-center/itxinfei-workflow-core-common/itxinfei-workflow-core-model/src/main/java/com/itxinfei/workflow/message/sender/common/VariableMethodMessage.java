@@ -9,7 +9,7 @@ import lombok.Data;
 /**
  * VariableMethodMessage
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 服务变量消息方法
  * @date: 2022/12/28 10:10
  */

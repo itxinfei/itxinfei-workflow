@@ -14,7 +14,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 推送到客户端执行的消息构建器
  * @date 2023/5/27 16:12
  * @version 1.0

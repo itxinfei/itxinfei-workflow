@@ -23,7 +23,7 @@ import java.util.LinkedList;
 import java.util.List;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 邮件的发送，支持推送给客户端发送，和服务器发送两种配置
  *  1、没有配置，则推送到客户端执行
  *  2、有配置则服务器帮发送

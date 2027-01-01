@@ -7,7 +7,7 @@ import java.util.Map;
 /**
  * BasePojo
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 父类
  * @date: 2022/12/28 10:10
  */

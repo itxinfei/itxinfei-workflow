@@ -7,7 +7,7 @@ import com.itxinfei.workflow.tcp.TcpMessage;
 
 /**
  * TcpSenderService
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: tcp协议消息发送器
  * @date: 2023/5/15 15:45
  **/

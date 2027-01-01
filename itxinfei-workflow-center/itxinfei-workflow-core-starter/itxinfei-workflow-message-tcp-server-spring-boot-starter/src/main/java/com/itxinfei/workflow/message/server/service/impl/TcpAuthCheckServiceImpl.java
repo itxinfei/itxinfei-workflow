@@ -18,7 +18,7 @@ import java.util.Map;
 /**
  * TcpAuthCheckServiceImpl
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: TCP权限校验实现类
  * @date: 2023/5/15 11:47
  **/

@@ -16,7 +16,7 @@ import java.util.List;
 import java.util.Map;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description JavaClass执行的动作，放到远程执行,多列执行
  * @date 2023/5/26 10:53
  * @version 1.0

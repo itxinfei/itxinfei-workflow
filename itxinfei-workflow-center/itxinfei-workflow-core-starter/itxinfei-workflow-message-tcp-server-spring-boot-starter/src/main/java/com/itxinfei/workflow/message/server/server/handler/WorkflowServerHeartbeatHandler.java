@@ -16,7 +16,7 @@ import lombok.extern.slf4j.Slf4j;
 import java.net.InetSocketAddress;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 处理心跳信息
  * @date 2023/5/27 9:06
  * @version 1.0

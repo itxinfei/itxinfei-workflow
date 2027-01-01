@@ -4,7 +4,7 @@ import lombok.Data;
 import org.springframework.boot.context.properties.ConfigurationProperties;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 读取tcp配置
  * @date 2023/5/13 15:32
  * @version 1.0

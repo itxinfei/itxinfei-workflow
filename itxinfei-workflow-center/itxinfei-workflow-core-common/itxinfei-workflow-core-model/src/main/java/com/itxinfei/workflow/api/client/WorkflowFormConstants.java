@@ -1,7 +1,7 @@
 package com.itxinfei.workflow.api.client;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 流程内使用到的常量
  * @date 2023/6/3 11:23
  * @version 1.0

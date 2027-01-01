@@ -4,7 +4,7 @@ import com.itxinfei.workflow.message.Message;
 import lombok.Data;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 包装TCP通信的消息
  * @date 2023/5/26 20:04
  * @version 1.0

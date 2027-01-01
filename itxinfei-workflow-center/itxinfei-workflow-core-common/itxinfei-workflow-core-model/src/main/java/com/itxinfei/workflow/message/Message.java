@@ -14,7 +14,7 @@ import java.util.Map;
 
 /**
  * 可以用在消息发送和接收之间的消息超类
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface Message<T> {
     // 默认是不授权的通信消息

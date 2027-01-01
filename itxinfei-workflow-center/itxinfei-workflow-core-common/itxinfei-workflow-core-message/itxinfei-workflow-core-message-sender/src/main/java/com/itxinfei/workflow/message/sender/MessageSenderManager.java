@@ -13,7 +13,7 @@ import java.util.Map;
 import java.util.stream.Collectors;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 消息发送者管理器，负责从IOC容器中去查找形成责任链
  * @date 2023/5/12 21:58
  * @version 1.0

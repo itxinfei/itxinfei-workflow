@@ -4,7 +4,7 @@ import org.apache.ibatis.annotations.Delete;
 import org.apache.ibatis.annotations.Param;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 活动信息表
  * @date 2023/6/5 11:04
  * @version 1.0

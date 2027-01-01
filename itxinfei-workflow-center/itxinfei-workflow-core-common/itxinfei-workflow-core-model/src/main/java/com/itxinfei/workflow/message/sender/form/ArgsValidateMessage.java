@@ -10,7 +10,7 @@ import lombok.Data;
 /**
  * ArgsValidateMessage
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 参数校验消息类
  * @date: 2022/12/28 10:10
  */

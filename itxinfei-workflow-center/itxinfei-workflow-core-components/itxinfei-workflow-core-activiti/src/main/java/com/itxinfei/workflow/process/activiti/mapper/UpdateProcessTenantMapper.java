@@ -5,7 +5,7 @@ import org.apache.ibatis.annotations.Select;
 import org.apache.ibatis.annotations.Update;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 动态修改一些基本信息（知会、抄送使用）
  * @date 2023/7/9 10:04
  * @version 1.0

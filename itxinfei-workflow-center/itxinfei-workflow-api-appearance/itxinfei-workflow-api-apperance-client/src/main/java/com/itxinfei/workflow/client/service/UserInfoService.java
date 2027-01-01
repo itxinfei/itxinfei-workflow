@@ -7,7 +7,7 @@ import java.util.List;
 /**
  * UserInfoService
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 获取用户信息Service--需要用户自己实现
  * @date: 2022/12/28 10:10
  */

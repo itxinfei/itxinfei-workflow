@@ -10,7 +10,7 @@ import jakarta.el.FunctionMapper;
 import java.lang.reflect.Method;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 注册hutool的字符串和时间工具类工具类
  * @date 2023/6/6 15:07
  * @version 1.0

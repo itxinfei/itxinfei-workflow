@@ -4,7 +4,7 @@ import lombok.Data;
 
 /**
  * 消息授权信息
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class MessageAuth {

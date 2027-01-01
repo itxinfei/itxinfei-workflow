@@ -15,7 +15,7 @@ import java.sql.Timestamp;
 * act_ru_event_subscr 实体类
 * </p>
 *
-* @author itxinfei
+* @author itxinfei（心飞为你飞）
 * @since 2023-06-20 12:37:18
 */
 @Getter

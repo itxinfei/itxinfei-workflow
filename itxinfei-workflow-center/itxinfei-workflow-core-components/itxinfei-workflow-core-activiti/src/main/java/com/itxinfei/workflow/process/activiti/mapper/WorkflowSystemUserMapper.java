@@ -11,7 +11,7 @@ import org.apache.ibatis.annotations.Select;
 * itxinfei_user_app Mapper 接口
 * </p>
 *
-* @author itxinfei
+* @author itxinfei（心飞为你飞）
 * @since 2023-06-21 20:33:40
 */
 public interface WorkflowSystemUserMapper extends BaseMapper<WorkflowSystemUser> {

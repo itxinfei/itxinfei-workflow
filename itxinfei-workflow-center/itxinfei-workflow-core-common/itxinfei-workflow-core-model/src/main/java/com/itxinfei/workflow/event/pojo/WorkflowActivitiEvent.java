@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.Map;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 通知到客户端的事件信息
  * @date 2023/5/26 13:09
  * @version 1.0

@@ -4,7 +4,7 @@ import com.itxinfei.workflow.message.Message;
 import com.itxinfei.workflow.message.MessageContext;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 消息发送器发送对象
  * @date 2023/5/12 22:00
  * @version 1.0

@@ -14,7 +14,7 @@ import java.util.Map;
 
 /**
  * HttpAuthServiceImpl
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 服务端-》客户端消息权限认证
  * @date: 2023/5/26 17:27
  **/

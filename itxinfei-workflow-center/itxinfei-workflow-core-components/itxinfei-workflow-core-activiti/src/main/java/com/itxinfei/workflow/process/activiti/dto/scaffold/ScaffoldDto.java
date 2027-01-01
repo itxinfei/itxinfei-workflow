@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Map;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 若依导出脚手架配置类
  * @date 2023/7/13 16:22
  * @version 1.0

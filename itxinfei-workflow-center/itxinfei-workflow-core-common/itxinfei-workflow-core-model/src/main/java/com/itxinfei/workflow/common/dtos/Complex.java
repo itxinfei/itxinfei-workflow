@@ -4,7 +4,7 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 复合对象
  * @date 2023/5/28 11:29
  * @version 1.0

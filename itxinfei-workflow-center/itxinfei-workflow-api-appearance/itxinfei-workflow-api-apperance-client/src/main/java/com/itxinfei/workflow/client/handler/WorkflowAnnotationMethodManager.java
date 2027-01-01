@@ -16,7 +16,7 @@ import java.lang.reflect.Method;
 import java.util.*;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 统一扫描所有的bean的注解方法
  * @date 2023/5/28 17:20
  * @version 1.0

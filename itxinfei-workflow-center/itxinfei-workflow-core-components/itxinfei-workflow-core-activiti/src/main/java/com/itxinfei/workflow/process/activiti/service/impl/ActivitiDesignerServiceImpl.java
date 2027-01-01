@@ -22,7 +22,7 @@ import java.util.UUID;
 
 /**
  * 业务模式的实现
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description
  * @date 2023/6/6 10:28
  * @version 1.0

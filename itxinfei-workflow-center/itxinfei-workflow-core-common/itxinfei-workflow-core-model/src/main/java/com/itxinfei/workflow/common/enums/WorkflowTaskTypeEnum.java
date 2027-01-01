@@ -4,7 +4,7 @@ import lombok.AllArgsConstructor;
 import lombok.Getter;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 标记每个task的类型
  * @date 2023/6/3 11:27
  * @version 1.0

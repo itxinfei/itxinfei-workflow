@@ -12,7 +12,7 @@ import java.util.Objects;
 /**
  * MessageSource
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 客户端连接体
  * @date: 2022/12/28 10:10
  */

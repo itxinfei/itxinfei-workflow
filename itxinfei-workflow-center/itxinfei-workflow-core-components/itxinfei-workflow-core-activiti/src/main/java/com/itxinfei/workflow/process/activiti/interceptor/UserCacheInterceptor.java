@@ -12,7 +12,7 @@ import org.springframework.core.annotation.Order;
 import org.springframework.stereotype.Component;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 异步去缓存当前请求头中的用户信息
  * @date 2023/7/5 20:56
  * @version 1.0

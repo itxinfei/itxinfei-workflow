@@ -23,7 +23,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 实现自定义扩展配置
  * @date 2023/5/26 9:23
  * @version 1.0

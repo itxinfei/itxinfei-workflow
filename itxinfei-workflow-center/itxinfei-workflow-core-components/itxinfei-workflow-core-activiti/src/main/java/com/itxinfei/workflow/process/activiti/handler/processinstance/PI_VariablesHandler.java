@@ -22,7 +22,7 @@ import java.util.concurrent.ConcurrentHashMap;
 /**
  * ProcessInstanceVariables
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 流程实例变量
  * @date: 2022/12/28 10:10
  */

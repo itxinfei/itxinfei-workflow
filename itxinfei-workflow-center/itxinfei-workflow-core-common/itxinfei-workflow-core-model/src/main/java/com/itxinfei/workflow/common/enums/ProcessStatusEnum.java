@@ -3,7 +3,7 @@ package com.itxinfei.workflow.common.enums;
 import lombok.AllArgsConstructor;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 流程状态设计
  * @date 2023/5/25 16:55
  * @version 1.0

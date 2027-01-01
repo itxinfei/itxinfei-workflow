@@ -13,7 +13,7 @@ import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 用于同步发送结果的实现
  * @date 2023/5/26 20:01
  * @version 1.0

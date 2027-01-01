@@ -17,7 +17,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 服务器发送给客户端的事件执行器
  * @date 2023/5/26 15:00
  * @version 1.0

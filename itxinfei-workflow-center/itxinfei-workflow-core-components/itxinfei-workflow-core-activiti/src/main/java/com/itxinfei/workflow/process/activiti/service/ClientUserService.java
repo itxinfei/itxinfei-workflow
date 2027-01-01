@@ -1,7 +1,7 @@
 package com.itxinfei.workflow.process.activiti.service;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 对客户端用户的信息进行查询或者缓存
  * @date 2023/7/5 20:19
  * @version 1.0

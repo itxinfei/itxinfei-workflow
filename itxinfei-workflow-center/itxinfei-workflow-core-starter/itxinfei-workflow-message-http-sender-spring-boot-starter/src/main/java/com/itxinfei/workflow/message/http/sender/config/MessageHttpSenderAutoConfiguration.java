@@ -13,7 +13,7 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.web.client.RestTemplate;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 在发送器启动后，自动转配http发送器
  * @date 2023/5/13 15:40
  * @version 1.0

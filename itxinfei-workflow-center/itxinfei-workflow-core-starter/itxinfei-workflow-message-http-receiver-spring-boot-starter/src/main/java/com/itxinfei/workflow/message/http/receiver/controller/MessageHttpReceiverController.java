@@ -28,7 +28,7 @@ import java.net.URLEncoder;
 import java.util.concurrent.ConcurrentHashMap;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 封装统一的http接收
  * @date 2023/5/13 21:46
  * @version 1.0

@@ -7,7 +7,7 @@ import com.itxinfei.workflow.message.sender.Sender;
 import org.springframework.beans.factory.annotation.Autowired;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description Http消息发送器实现
  * @date 2023/5/13 15:34
  * @version 1.0

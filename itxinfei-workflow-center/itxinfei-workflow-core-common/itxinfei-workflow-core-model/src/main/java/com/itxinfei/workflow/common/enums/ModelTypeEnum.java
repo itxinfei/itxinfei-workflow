@@ -1,7 +1,7 @@
 package com.itxinfei.workflow.common.enums;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 设计模型
  * @date 2023/6/6 13:03
  * @version 1.0

@@ -4,7 +4,7 @@ import com.itxinfei.workflow.common.enums.ProcessNodeStatusEnum;
 import lombok.Data;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 流程节点，悬浮提示内容
  * @date 2023/5/31 16:02
  * @version 1.0

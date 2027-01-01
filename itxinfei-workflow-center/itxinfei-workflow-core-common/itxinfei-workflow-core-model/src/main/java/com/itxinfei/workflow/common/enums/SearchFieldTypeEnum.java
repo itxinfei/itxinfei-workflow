@@ -4,7 +4,7 @@ import lombok.AllArgsConstructor;
 import lombok.Getter;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 搜索字段的搜索类型
  * @date 2023/5/26 15:07
  * @version 1.0

@@ -13,7 +13,7 @@ import org.activiti.engine.task.Task;
 import java.util.List;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 跳出多实例节点，到指定节点
  * @date 2023/7/5 14:14
  * @version 1.0

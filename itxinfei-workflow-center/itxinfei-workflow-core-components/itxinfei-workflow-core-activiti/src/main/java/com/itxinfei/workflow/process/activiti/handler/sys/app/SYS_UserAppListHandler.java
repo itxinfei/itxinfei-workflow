@@ -24,7 +24,7 @@ import org.springframework.stereotype.Component;
 /**
  * SYS_UserAppListHandler
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 用户应用列表查询处理器
  * @date: 2022/12/28 10:10
  */

@@ -6,7 +6,7 @@ import lombok.Data;
 import java.util.Map;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 流程节点，激活节点的信息
  * @date 2023/5/31 16:02
  * @version 1.0

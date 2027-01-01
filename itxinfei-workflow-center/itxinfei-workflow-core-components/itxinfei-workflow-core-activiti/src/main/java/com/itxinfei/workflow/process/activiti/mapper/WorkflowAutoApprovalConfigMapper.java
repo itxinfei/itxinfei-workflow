@@ -16,7 +16,7 @@ import java.util.List;
 * itxinfei_auto_approval_config Mapper 接口
 * </p>
 *
-* @author itxinfei
+* @author itxinfei（心飞为你飞）
 * @since 2023-06-06 21:16:37
 */
 @Mapper

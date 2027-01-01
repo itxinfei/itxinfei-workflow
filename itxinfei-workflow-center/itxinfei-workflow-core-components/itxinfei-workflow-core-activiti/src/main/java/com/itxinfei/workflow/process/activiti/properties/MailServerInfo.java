@@ -3,7 +3,7 @@ package com.itxinfei.workflow.process.activiti.properties;
 import lombok.Data;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 邮件服务器配置类
  * @date 2023/5/29 19:59
  * @version 1.0

@@ -10,7 +10,7 @@ import lombok.Data;
 /**
  * AnyJumpTaskMessage
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 任意跳转对象，支持驳回、跳转、撤回、回退
  * @date: 2022/12/28 10:10
  */

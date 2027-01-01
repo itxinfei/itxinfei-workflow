@@ -21,7 +21,7 @@ import java.util.Map;
 /**
  * MessageHttpSender
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 消息发送器
  * @date: 2022/12/28 10:10
  */

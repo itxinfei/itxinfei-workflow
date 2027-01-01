@@ -6,7 +6,7 @@ import com.itxinfei.workflow.message.Message;
 
 /**
  * 消息发送器: 暴露给外部模块调用，进行消息的发送
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 public interface MessageSenderExecuter {
 

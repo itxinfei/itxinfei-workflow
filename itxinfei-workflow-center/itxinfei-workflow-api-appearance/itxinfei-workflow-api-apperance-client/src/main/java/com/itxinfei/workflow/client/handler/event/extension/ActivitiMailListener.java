@@ -3,7 +3,7 @@ package com.itxinfei.workflow.client.handler.event.extension;
 import com.itxinfei.workflow.event.pojo.WorkflowActivitiEvent;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 监听发送邮件的事件
  * @date 2023/5/26 15:38
  * @version 1.0

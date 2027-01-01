@@ -4,7 +4,7 @@ import org.springframework.context.annotation.ComponentScan;
 import org.springframework.stereotype.Component;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 自动装配OA相关接口
  * @date 2023/7/12 10:48
  * @version 1.0

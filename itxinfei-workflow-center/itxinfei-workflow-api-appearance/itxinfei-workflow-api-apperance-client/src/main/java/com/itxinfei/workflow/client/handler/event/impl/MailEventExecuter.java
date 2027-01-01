@@ -18,7 +18,7 @@ import java.util.Map;
 import java.util.Set;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 回调发邮件
  * @date 2023/5/26 15:20
  * @version 1.0

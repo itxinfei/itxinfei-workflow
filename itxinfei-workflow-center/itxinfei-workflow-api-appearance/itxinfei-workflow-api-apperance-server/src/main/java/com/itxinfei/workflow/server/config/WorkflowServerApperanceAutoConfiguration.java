@@ -8,7 +8,7 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 服务端的外观自动转配类
  * @date 2023/5/24 19:44
  * @version 1.0

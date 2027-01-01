@@ -17,7 +17,7 @@ import org.springframework.util.Assert;
 import java.util.concurrent.*;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 默认的消息发送器实现类
  * @date 2023/5/12 21:56
  * @version 1.0

@@ -10,7 +10,7 @@ import java.util.Set;
 
 /**
  * 构建默认的消息，注意消息的授权信息由消息自身的收发者自行处理和验证
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  */
 @Data
 public class MessageBuilder<T> implements Message<T> {

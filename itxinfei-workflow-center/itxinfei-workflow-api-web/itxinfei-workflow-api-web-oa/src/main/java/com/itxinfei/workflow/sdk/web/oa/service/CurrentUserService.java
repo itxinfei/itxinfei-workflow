@@ -3,7 +3,7 @@ package com.itxinfei.workflow.sdk.web.oa.service;
 import com.itxinfei.workflow.message.CurrentUser;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 获取当前登录人接口
  * @date 2023/7/12 10:43
  * @version 1.0

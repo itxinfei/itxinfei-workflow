@@ -1,7 +1,7 @@
 package com.itxinfei.workflow.tcp;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description TCP 用到的常量类
  * @date 2023/5/29 11:17
  * @version 1.0

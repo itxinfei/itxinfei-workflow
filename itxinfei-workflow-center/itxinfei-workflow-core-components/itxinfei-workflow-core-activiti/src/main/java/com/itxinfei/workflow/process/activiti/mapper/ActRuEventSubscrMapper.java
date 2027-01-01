@@ -12,7 +12,7 @@ import java.util.List;
 * act_ru_event_subscr Mapper 接口
 * </p>
 *
-* @author itxinfei
+* @author itxinfei（心飞为你飞）
 * @since 2023-06-20 12:36:12
 */
 public interface ActRuEventSubscrMapper  {

@@ -7,7 +7,7 @@ import org.activiti.engine.impl.interceptor.CommandContext;
 import java.io.Serializable;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 删除流程实例
  * @date 2023/7/2 17:50
  * @version 1.0

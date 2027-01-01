@@ -20,7 +20,7 @@ import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 远程事件通知
  * @date 2023/5/28 9:41
  * @version 1.0

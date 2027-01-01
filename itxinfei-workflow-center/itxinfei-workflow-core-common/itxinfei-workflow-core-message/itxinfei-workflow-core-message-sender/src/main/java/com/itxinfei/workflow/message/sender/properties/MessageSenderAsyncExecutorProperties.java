@@ -9,7 +9,7 @@ import lombok.Data;
 import org.springframework.boot.context.properties.ConfigurationProperties;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 异步发送消息线程池
  * @date 2023/5/12 23:55
  * @version 1.0

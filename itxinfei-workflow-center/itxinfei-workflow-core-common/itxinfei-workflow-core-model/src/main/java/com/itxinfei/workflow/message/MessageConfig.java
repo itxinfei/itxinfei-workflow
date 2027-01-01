@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Set;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 消息的配置
  * @date 2023/5/12 21:41
  * @version 1.0

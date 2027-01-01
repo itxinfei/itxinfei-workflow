@@ -19,4 +19,7 @@ jobs:
           java-version: '25'
           cache: maven
       - name: 编译全模块（跳过测试）
-        run: mvn -B -DskipTests compile
+        # 构建根在子目录：仓库根无 pom.xml，直接 mvn 会报 MissingProjectException
+        run: mvn -B -DskipTests -f itxinfei-workflow-center/pom.xml compile
+      - name: 单元测试门禁
+        run: mvn -B -f itxinfei-workflow-center/pom.xml test

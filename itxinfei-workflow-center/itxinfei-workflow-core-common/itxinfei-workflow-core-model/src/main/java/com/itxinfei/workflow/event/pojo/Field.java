@@ -3,7 +3,7 @@ package com.itxinfei.workflow.event.pojo;
 import lombok.Data;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 定义的字段信息
  * @date 2023/5/27 16:01
  * @version 1.0

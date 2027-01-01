@@ -9,7 +9,7 @@ import java.lang.reflect.Method;
 /**
  * VariableFunctionProvider
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 系统内置变量函数
  * @date: 2022/12/28 10:10
  */

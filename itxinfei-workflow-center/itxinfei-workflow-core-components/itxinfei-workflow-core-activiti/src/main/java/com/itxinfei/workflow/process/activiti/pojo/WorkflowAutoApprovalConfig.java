@@ -14,7 +14,7 @@ import java.util.Date;
 * itxinfei_auto_approval_config 实体类
 * </p>
 *
-* @author itxinfei
+* @author itxinfei（心飞为你飞）
 * @since 2023-06-06 21:15:58
 */
 @Getter

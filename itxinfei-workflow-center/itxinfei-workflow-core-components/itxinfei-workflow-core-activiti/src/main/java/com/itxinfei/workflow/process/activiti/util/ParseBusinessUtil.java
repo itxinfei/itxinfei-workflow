@@ -28,7 +28,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.*;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 把业务模式转成开发者模式
  * @date 2023/6/6 10:33
  * @version 1.0

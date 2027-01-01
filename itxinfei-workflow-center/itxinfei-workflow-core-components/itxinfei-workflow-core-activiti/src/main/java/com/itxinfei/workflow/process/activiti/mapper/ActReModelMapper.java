@@ -12,7 +12,7 @@ import org.springframework.security.core.parameters.P;
 * act_re_model Mapper 接口
 * </p>
 *
-* @author itxinfei
+* @author itxinfei（心飞为你飞）
 * @since 2023-06-29 15:45:46
 */
 public interface ActReModelMapper extends BaseMapper<ActReModel> {

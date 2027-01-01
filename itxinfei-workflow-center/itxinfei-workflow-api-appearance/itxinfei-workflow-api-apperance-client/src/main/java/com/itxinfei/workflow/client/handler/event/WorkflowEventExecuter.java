@@ -6,7 +6,7 @@ import com.itxinfei.workflow.message.Message;
 import com.itxinfei.workflow.message.MessageContext;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 服务器事件执行器
  * @date 2023/5/26 15:11
  * @version 1.0

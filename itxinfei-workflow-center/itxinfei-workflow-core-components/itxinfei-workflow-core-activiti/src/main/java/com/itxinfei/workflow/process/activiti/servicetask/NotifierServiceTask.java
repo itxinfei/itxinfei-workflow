@@ -10,7 +10,7 @@ import org.activiti.engine.delegate.JavaDelegate;
 import org.activiti.engine.impl.el.FixedValue;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 知会节点自动处理
  * @date 2023/6/9 10:01
  * @version 1.0

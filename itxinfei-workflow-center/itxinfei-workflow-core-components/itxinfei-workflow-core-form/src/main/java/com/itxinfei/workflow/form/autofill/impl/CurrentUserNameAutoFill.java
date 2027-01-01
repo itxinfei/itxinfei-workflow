@@ -5,7 +5,7 @@ import com.itxinfei.workflow.form.autofill.AutoFillTypeEnum;
 import com.itxinfei.workflow.message.CurrentUser;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 填充当前登录人名称
  * @date 2023/6/27 9:10
  * @version 1.0

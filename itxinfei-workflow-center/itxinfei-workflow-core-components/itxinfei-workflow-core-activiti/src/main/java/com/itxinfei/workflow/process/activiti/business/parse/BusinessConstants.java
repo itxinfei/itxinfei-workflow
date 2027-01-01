@@ -1,7 +1,7 @@
 package com.itxinfei.workflow.process.activiti.business.parse;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 业务模式xml中用到的固定变量值
  * @date 2023/6/6 13:11
  * @version 1.0

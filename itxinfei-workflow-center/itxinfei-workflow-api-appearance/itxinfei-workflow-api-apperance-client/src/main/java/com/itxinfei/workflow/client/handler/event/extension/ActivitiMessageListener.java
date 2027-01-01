@@ -5,7 +5,7 @@ import com.itxinfei.workflow.event.pojo.WorkflowActivitiEvent;
 import java.util.List;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 监听流程抛出的消息
  * @date 2023/5/26 15:38
  * @version 1.0

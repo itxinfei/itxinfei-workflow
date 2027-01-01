@@ -6,7 +6,7 @@ import lombok.Data;
 import java.util.Map;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 远程调用的http地址
  * @date 2023/5/13 15:37
  * @version 1.0

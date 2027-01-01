@@ -11,7 +11,7 @@ import java.util.UUID;
 * act_hi_comment 实体类
 * </p>
 *
-* @author itxinfei
+* @author itxinfei（心飞为你飞）
 * @since 2023-06-05 11:48:39
 */
 @Data

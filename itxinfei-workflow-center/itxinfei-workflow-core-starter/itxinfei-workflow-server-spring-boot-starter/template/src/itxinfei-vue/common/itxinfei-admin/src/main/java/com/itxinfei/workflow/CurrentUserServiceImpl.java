@@ -8,7 +8,7 @@ import com.itxinfei.common.utils.SecurityUtils;
 import org.springframework.stereotype.Service;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 获取当前登录用户
  * @date 2023/7/12 10:53
  * @version 1.0

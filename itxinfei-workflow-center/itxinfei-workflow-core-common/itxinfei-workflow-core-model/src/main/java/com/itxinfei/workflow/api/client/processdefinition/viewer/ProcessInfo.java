@@ -6,7 +6,7 @@ import com.itxinfei.workflow.common.enums.ProcessStatusEnum;
 import lombok.Data;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 流程基本信息
  * @date 2023/5/31 16:02
  * @version 1.0

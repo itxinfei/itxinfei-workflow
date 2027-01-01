@@ -3,7 +3,7 @@ package com.itxinfei.workflow.client.exception;
 import lombok.Data;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 用于抛出错误异常，给流程传入错误状态码
  * @date 2023/6/20 14:20
  * @version 1.0

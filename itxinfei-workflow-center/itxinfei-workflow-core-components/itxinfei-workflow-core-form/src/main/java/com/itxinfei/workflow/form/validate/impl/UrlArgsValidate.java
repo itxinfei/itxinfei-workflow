@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 /**
  * UrlArgsValidate
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: URL校验
  * @date: 2022/12/28 10:10
  */

@@ -9,7 +9,7 @@ import org.springframework.core.annotation.Order;
 /**
  * AuthPreInterceptor
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 前置身份拦截器--优先级最高
  * @date: 2022/12/28 10:10
  */

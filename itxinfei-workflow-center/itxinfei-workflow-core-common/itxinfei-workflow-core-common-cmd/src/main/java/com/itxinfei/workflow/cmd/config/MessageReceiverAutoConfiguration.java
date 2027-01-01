@@ -24,7 +24,7 @@ import java.util.concurrent.TimeUnit;
 /**
  * MessageReceiverAutoConfiguration
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @describe: 消息接收者自动化配置类
  * @date: 2022/12/28 10:10
  */

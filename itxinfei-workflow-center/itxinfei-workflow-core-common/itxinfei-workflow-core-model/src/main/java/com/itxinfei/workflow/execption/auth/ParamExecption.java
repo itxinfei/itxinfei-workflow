@@ -4,7 +4,7 @@ import com.itxinfei.workflow.common.enums.AppHttpCodeEnum;
 import lombok.Data;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 一般的请求参数错误，具体的参数错误信息见message
  * @date 2023/5/13 22:05
  * @version 1.0

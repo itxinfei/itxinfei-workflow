@@ -16,7 +16,7 @@ import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 消息发送者自动化配置类
  * @date 2023/5/12 23:52
  * @version 1.0

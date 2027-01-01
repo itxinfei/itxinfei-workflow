@@ -2,9 +2,12 @@ package com.itxinfei.workflow.process.activiti.service.impl;
 
 import cn.hutool.core.util.StrUtil;
 import com.itxinfei.workflow.api.client.form.FormDataList;
+import com.itxinfei.workflow.api.client.form.FormSearchField;
 import com.itxinfei.workflow.common.dtos.PageResponseResult;
 import com.itxinfei.workflow.form.mapper.DynamicTableMapper;
+import com.itxinfei.workflow.form.mapper.WorkflowFormTableFieldsMapper;
 import com.itxinfei.workflow.form.mapper.WorkflowFormTablesMapper;
+import com.itxinfei.workflow.form.pojo.WorkflowFormTableFields;
 import com.itxinfei.workflow.form.pojo.WorkflowFormTables;
 import com.itxinfei.workflow.message.MessageContext;
 import com.itxinfei.workflow.message.sender.form.FormDataListMessage;
@@ -16,11 +19,13 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 /*
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @description 表单的CRUD
  * @date 2023/7/10 20:27
  * @version 1.0
@@ -41,6 +46,9 @@ public class FormManagerServiceImpl implements FormManagerService {
     @Autowired
     private WorkflowProcessFormMapper itxinfeiProcessFormMapper;
 
+    @Autowired
+    private WorkflowFormTableFieldsMapper itxinfeiFormTableFieldsMapper;
+
     /**
      * 查询一张表的列表数据
      * @param params
@@ -52,6 +60,27 @@ public class FormManagerServiceImpl implements FormManagerService {
         WorkflowFormTables itxinfeiFormTables = itxinfeiFormTablesMapper.selectById(palyload.getTableId());
         if(itxinfeiFormTables!=null){
             if(itxinfeiFormTables.getModelId().equals(palyload.getFormId())){
+                // 搜索字段白名单：fieldName 会被直接拼进动态 SQL 的列名位置（${val.fieldName}），
+                // 必须先限定在该表单已登记的物理列名内，防止 SQL 注入
+                List<WorkflowFormTableFields> fields = itxinfeiFormTableFieldsMapper.listByTableId(palyload.getTableId());
+                Set<String> allowedFields = new HashSet<>();
+                for (WorkflowFormTableFields field : fields) {
+                    if (StrUtil.isNotEmpty(field.getControlId())) {
+                        allowedFields.add("hf_" + field.getControlId());
+                    }
+                    if (StrUtil.isNotEmpty(field.getPhysicalName())) {
+                        allowedFields.add(field.getPhysicalName());
+                    }
+                }
+                List<FormSearchField> searchList = palyload.getSearch();
+                if (searchList != null) {
+                    for (FormSearchField searchField : searchList) {
+                        if (searchField.getFieldName() == null || !allowedFields.contains(searchField.getFieldName())) {
+                            messageContext.addError("msg", "非法的搜索字段: " + searchField.getFieldName());
+                            return;
+                        }
+                    }
+                }
                 palyload.checkParam();
                 Long current = palyload.getCurrent();
                 palyload.setCurrent((palyload.getCurrent()-1)*palyload.getPageSize());

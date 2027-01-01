@@ -16,7 +16,7 @@ import java.util.Date;
 * itxinfei_user_app 实体类
 * </p>
 *
-* @author itxinfei
+* @author itxinfei（心飞为你飞）
 * @since 2023-06-21 20:33:17
 */
 @Getter
