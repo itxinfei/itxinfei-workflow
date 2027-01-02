@@ -10,6 +10,11 @@ Copyright 2026 itxinfei（心飞为你飞）
    许可与版权声明不因本仓 LICENSE 而改变。
 2. 三个前端工程通过 npm 依赖使用腾讯 TDesign（tdesign-vue-next，MIT License，版权归
    腾讯所有）与 bpmn-js 生态组件（MIT License），本仓不分发其源码，权利归各自上游。
+3. 流程设计器模板与流程中心 UI 的已跟踪构建产物（template/src/**/public/build.js、
+   template/src/**/public/js/*.js、process-center-ui/public/assets/*.js）内含第三方前端依赖，
+   可辨识来源包括 sortablejs（MIT，© RubaXa、owenm）、date-format / express 生态（MIT，
+   © TJ Holowaychuk 等）、ieee754（BSD-3-Clause，© Feross Aboukhadijeh）；其余打包模块
+   未逐项溯源。各库版权归原权利人，随各自许可分发，本仓未改写这些构建产物。
 
 上游来源：
 
