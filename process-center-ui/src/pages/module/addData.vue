@@ -97,7 +97,7 @@ import TopNav from './components/TopNav.vue'
 import MenuLeft from './components/MenuLeft.vue'
 // 列表弹层
 // 动态增加数据 input
-import AddInput from '@/czriComponents/AddInput/index.vue'
+import AddInput from '@/xfComponents/AddInput/index.vue'
 // ------定义变量------
 
 const navData = ref(['示例', 'API'])

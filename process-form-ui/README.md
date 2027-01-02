@@ -143,7 +143,7 @@ Vue 3 + TypeScript +Tdesign + Vite + pinia
 │ │ │ ├──switchBar - tab切换 
 │ │ │ ├──switchBarindex - 首页tab切换 
 │ │ │ ├──switchBartop - 线条tab 
-│ ├──czriComponents - 组件包：常用，但是原有组件库实现不了，因此进行了二次开发 
+│ ├──xfComponents - 组件包：常用，但是原有组件库实现不了，因此进行了二次开发 
 │ │ ├──AddInput - 动态添加input组件 
 │ │ ├──CardListCollapse - 折叠列表 
 │ │ ├──CardListSort - 带排序的列表 
@@ -186,7 +186,7 @@ Vue 3 + TypeScript +Tdesign + Vite + pinia
 │ │ │ ├──step - 分步表单页 
 │ │ ├──login - 普通tab登录页 
 │ │ ├──login2 - 左右布局登录页 
-│ │ ├──module - 组件包调用入口页，调用的组件都在(czriComponents文件加中) 
+│ │ ├──module - 组件包调用入口页，调用的组件都在(xfComponents文件加中) 
 │ │ ├──user - 个人中心
 │ │ ├──list - 列表页 
 │ │ │ ├──base - 基础列表页 

@@ -387,28 +387,28 @@ import { getTransferList, getcardSortList, getDialogList } from '@/api/list'
 
 // 组件
 // 穿梭框
-import Transfer from '@/czriComponents/Transfer/index.vue'
+import Transfer from '@/xfComponents/Transfer/index.vue'
 // 卡片列表页(带排序)
-import CardListSort from '@/czriComponents/CardListSort/index.vue'
+import CardListSort from '@/xfComponents/CardListSort/index.vue'
 // 折叠数据组件
-import CollapseList from '@/czriComponents/CardListCollapse/index.vue'
+import CollapseList from '@/xfComponents/CardListCollapse/index.vue'
 
 // 列表弹层
-import ListDialog from '@/czriComponents/ListDialog/index.vue'
+import ListDialog from '@/xfComponents/ListDialog/index.vue'
 // 列表滚动分页弹层
-import ListScrollDialog from '@/czriComponents/ListScrollDialog/index.vue'
+import ListScrollDialog from '@/xfComponents/ListScrollDialog/index.vue'
 // 带tab的弹窗组件
-import TabDialog from '@/czriComponents/TabDialog/index.vue'
+import TabDialog from '@/xfComponents/TabDialog/index.vue'
 // 动态增加数据 input
-import AddInput from '@/czriComponents/AddInput/index.vue'
+import AddInput from '@/xfComponents/AddInput/index.vue'
 // 带tab的列表
-import TabList from '@/czriComponents/tabList/index.vue'
+import TabList from '@/xfComponents/tabList/index.vue'
 // 带单位的弹窗
-import UnitDialog from '@/czriComponents/UnitDialog/index.vue'
+import UnitDialog from '@/xfComponents/UnitDialog/index.vue'
 // 可下拉展开的列表
-import DropList from '@/czriComponents/dropList/index.vue'
+import DropList from '@/xfComponents/dropList/index.vue'
 // 树形列表
-import TreeList from '@/czriComponents/treeList/index.vue'
+import TreeList from '@/xfComponents/treeList/index.vue'
 // 禁用提示弹窗
 import ProdDisabled from '@/components/Message/ProdDisabled.vue' // 删除弹窗
 // ------定义变量------

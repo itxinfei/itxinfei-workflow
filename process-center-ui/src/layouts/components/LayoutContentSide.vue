@@ -103,7 +103,7 @@ const activeTabPath = ref('')
 onMounted(() => {
   // 监听页面滚动事件
   document
-    .querySelector('.czri-layout')
+    .querySelector('.xf-layout')
     .addEventListener('scroll', scrolling, true)
 })
 // 监控路由处理 表单页面不要页眉

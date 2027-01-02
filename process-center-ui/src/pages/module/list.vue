@@ -161,15 +161,15 @@ import TopNav from './components/TopNav.vue'
 // 左侧菜单
 import MenuLeft from './components/MenuLeft.vue'
 // 卡片列表页(带排序)
-import CardListSort from '@/czriComponents/CardListSort/index.vue'
+import CardListSort from '@/xfComponents/CardListSort/index.vue'
 // 折叠数据组件
-import CollapseList from '@/czriComponents/CardListCollapse/index.vue'
+import CollapseList from '@/xfComponents/CardListCollapse/index.vue'
 // 可下拉展开的列表
-import DropList from '@/czriComponents/dropList/index.vue'
+import DropList from '@/xfComponents/dropList/index.vue'
 // 带tab的列表
-import TabList from '@/czriComponents/tabList/index.vue'
+import TabList from '@/xfComponents/tabList/index.vue'
 // 树形列表
-import TreeList from '@/czriComponents/treeList/index.vue'
+import TreeList from '@/xfComponents/treeList/index.vue'
 // ------定义变量------
 // 卡片列表(带排序)
 const cardBaseData = ref([]) // 卡片列表数据

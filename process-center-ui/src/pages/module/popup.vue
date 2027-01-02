@@ -304,13 +304,13 @@ import TopNav from './components/TopNav.vue'
 // 左侧菜单
 import MenuLeft from './components/MenuLeft.vue'
 // 列表弹层
-import ListDialog from '@/czriComponents/ListDialog/index.vue'
+import ListDialog from '@/xfComponents/ListDialog/index.vue'
 // 列表滚动分页弹层
-import ListScrollDialog from '@/czriComponents/ListScrollDialog/index.vue'
+import ListScrollDialog from '@/xfComponents/ListScrollDialog/index.vue'
 // 带tab的弹窗组件
-import TabDialog from '@/czriComponents/TabDialog/index.vue'
+import TabDialog from '@/xfComponents/TabDialog/index.vue'
 // 带单位的弹窗
-import UnitDialog from '@/czriComponents/UnitDialog/index.vue'
+import UnitDialog from '@/xfComponents/UnitDialog/index.vue'
 // ------定义变量------
 // ------定义变量------
 

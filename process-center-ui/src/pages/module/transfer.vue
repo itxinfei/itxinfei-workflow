@@ -72,7 +72,7 @@ import TopNav from './components/TopNav.vue'
 import MenuLeft from './components/MenuLeft.vue'
 // 列表弹层
 // 穿梭框
-import Transfer from '@/czriComponents/Transfer/index.vue'
+import Transfer from '@/xfComponents/Transfer/index.vue'
 // ------定义变量------
 
 const navData = ref(['示例', 'API'])

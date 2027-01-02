@@ -213,7 +213,7 @@ const deleteClickOp = (e) => {
     font-size: 20px;
     font-weight: 500;
   }
-  .czri-link {
+  .xf-link {
     color: var(--color-main);
   }
 }

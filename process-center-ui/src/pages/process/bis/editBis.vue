@@ -60,7 +60,7 @@ onMounted(() => {
 .itxinfei-workflow-main {
   background-color: white !important;
 }
-.top .topBox .t-layout__sider .czri-sidebar-layout .czri-side-nav {
+.top .topBox .t-layout__sider .xf-sidebar-layout .xf-side-nav {
   position: relative;
 }
 .top .topBox .t-layout__sider .t-menu__item {
@@ -72,10 +72,10 @@ onMounted(() => {
 .top .topBox .t-layout__sider {
   margin-top: 40px;
 }
-.t-layout__sider .czri-sidebar-layout .czri-side-nav {
+.t-layout__sider .xf-sidebar-layout .xf-side-nav {
   width: 232px !important;
 }
-.top .topBox .czri-sidebar-layout .czri-side-nav .t-menu__operations {
+.top .topBox .xf-sidebar-layout .xf-side-nav .t-menu__operations {
   margin-bottom: 15px;
 }
 .hp-handler-body .hp-handler-header {

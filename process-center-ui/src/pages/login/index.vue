@@ -13,7 +13,7 @@
           <login2 v-if="type === 'login'" />
         </div>
         <footer class="copyright">
-          Copyright @ 2021-2022 czri. All Rights Reserved
+          Copyright (c) 2026 itxinfei（心飞为你飞）
         </footer>
       </div>
       <div class="right"></div>
